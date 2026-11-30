@@ -779,36 +779,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-11-30 11:10",
-   "items": 1333,
+   "last": "2026-11-30 13:40",
+   "items": 1360,
    "by_tier": {
-    "2": 928,
-    "4": 397,
-    "3": 4,
+    "2": 965,
+    "4": 386,
+    "3": 5,
     "1": 4
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 520,
-   "url_total": 521,
-   "time_suspect_detected": 28,
-   "time_fixed": 28,
+   "url_ok": 616,
+   "url_total": 616,
+   "time_suspect_detected": 26,
+   "time_fixed": 26,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-11-26",
-   "checked_at_taipei": "2026-11-30 11:10",
+   "checked_at_taipei": "2026-11-30 13:40",
    "items": 4
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-11-30 10:31",
-   "items": 140,
+   "last": "2026-11-30 13:07",
+   "items": 155,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-11-30 11:10"
+   "checked_at_taipei": "2026-11-30 13:40"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -860,22 +860,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-11-30 11:10",
+   "last": "2026-11-30 13:40",
    "days_available": 30,
    "rising_topic": "tariff",
    "rising_terms": [
     "選後",
-    "monday",
-    "starlink",
-    "iran",
-    "a14"
+    "彭金",
+    "金隆",
+    "價拉",
+    "拉至"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-11-30 11:10",
+   "checked_at_taipei": "2026-11-30 13:40",
    "items": 10
   }
  },
