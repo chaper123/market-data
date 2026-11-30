@@ -1,377 +1,380 @@
 {
- "generated_at_taipei": "2026-11-27 21:00",
+ "generated_at_taipei": "2026-11-30 08:20",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
- "days_available": 27,
+ "days_available": 30,
  "history_since": "2026-11-01",
  "topics": [
   {
    "topic": "fed",
    "label": "Fed／利率",
-   "count_1d": 29,
-   "count_7d": 127,
-   "count_30d": 534,
-   "rise": 0.92,
+   "count_1d": 28,
+   "count_7d": 124,
+   "count_30d": 570,
+   "rise": 0.93,
    "sample_ids": [
-    "137217fbade893d4",
-    "62496b2db1339ced",
-    "ad5344573c31ffaa",
-    "c783c68f48b080f4",
-    "050dbf28c798f065"
+    "37874e79b5412c28",
+    "6aca7b47afa777b8",
+    "06f2856ed2acd6e6",
+    "931011cb3772c5e8",
+    "d32099470d687ab9"
    ]
   },
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 45,
-   "count_7d": 245,
-   "count_30d": 438,
-   "rise": 2.16,
+   "count_1d": 28,
+   "count_7d": 267,
+   "count_30d": 469,
+   "rise": 2.44,
    "sample_ids": [
-    "aece4909f494c06f",
-    "c33deba7989bc2fa",
-    "bb6537d6a05be44a",
-    "afc24aebed825b5a",
-    "34b6dd4df7fbda84"
+    "f208b5e014a91b5a",
+    "a4b13316af3f9b06",
+    "e0cf5d829de5ce51",
+    "87ce1b15778d3979",
+    "8e8b08efab18c803"
    ]
   },
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 15,
-   "count_7d": 28,
-   "count_30d": 101,
-   "rise": 1.07,
+   "count_1d": 8,
+   "count_7d": 40,
+   "count_30d": 116,
+   "rise": 1.48,
    "sample_ids": [
-    "15852f05c0de0e46",
-    "9841cd7fedd0bc18",
-    "afc24aebed825b5a",
-    "a04bf9c6e5efbdf7",
-    "1e06ae43870e8969"
+    "b78b01b8343789fb",
+    "1535948a49ac5500",
+    "236a44017a49e89b",
+    "df92072c264d7418",
+    "4e20bb020afd1a0b"
    ]
   },
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 68,
-   "count_7d": 232,
-   "count_30d": 935,
+   "count_1d": 39,
+   "count_7d": 222,
+   "count_30d": 989,
    "rise": 0.96,
    "sample_ids": [
-    "736cffbddab9e265",
-    "6f0c2fc6144f56ca",
-    "dca43d0482e6dcae",
-    "d26596cabba7caae",
-    "9ef9eb22e966cc7c"
+    "f208b5e014a91b5a",
+    "35fcd0f1842729ab",
+    "61800a9945efbd1d",
+    "c295fb53129c4198",
+    "df86a22f063efeed"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 66,
-   "count_7d": 218,
-   "count_30d": 766,
-   "rise": 1.1,
+   "count_1d": 50,
+   "count_7d": 231,
+   "count_30d": 827,
+   "rise": 1.2,
    "sample_ids": [
-    "6cae25ddfff8f4fe",
-    "b07870a855a48327",
-    "dca43d0482e6dcae",
-    "ad5344573c31ffaa",
-    "9304dfff58568b1e"
+    "aa07f8532b8112b2",
+    "3bf816d7f90f80d0",
+    "f82bee36e4eff1d9",
+    "f6560546e569cb0d",
+    "baef8ac755cc44fd"
    ]
   },
   {
    "topic": "oil",
    "label": "油價",
-   "count_1d": 11,
-   "count_7d": 20,
-   "count_30d": 95,
-   "rise": 0.81,
+   "count_1d": 4,
+   "count_7d": 26,
+   "count_30d": 102,
+   "rise": 1.09,
    "sample_ids": [
-    "7cb5b062de1d1052",
-    "523f4a55419ef99a",
-    "582ca18a35761da3",
-    "8975d99c8f88c546",
-    "c92cca7dadddc705"
+    "bb62022626ea60c8",
+    "2bb058c035205bbe",
+    "29b136e377daf693",
+    "0729370e516a6ae0",
+    "ba50312955a5f3b5"
    ]
   },
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 14,
-   "count_7d": 27,
-   "count_30d": 116,
-   "rise": 0.9,
+   "count_1d": 1,
+   "count_7d": 22,
+   "count_30d": 118,
+   "rise": 0.8,
    "sample_ids": [
+    "eb36ad5af7853692",
     "3f6081e83e44d107",
-    "610eb06199513c0a",
     "ff9dc660346aadd4",
-    "455e507082d3fa2a",
-    "839fa1eb156e8b3c"
+    "839fa1eb156e8b3c",
+    "6c1407db9e38e837"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 5,
-   "count_7d": 41,
-   "count_30d": 165,
-   "rise": 0.96,
+   "count_1d": 6,
+   "count_7d": 37,
+   "count_30d": 171,
+   "rise": 0.93,
    "sample_ids": [
-    "e64c285df12e4c20",
-    "050dbf28c798f065",
-    "3067b6b725188563",
-    "46e0aaf8ca79b160",
-    "b052b7f8940bbe0a"
+    "431282c0e82e682c",
+    "37874e79b5412c28",
+    "5a1f884ccff9847d",
+    "809cddd9389697db",
+    "4051fe77e7d05e77"
    ]
   },
   {
    "topic": "jobs",
    "label": "就業",
-   "count_1d": 1,
-   "count_7d": 2,
-   "count_30d": 15,
-   "rise": 0.51,
+   "count_1d": 3,
+   "count_7d": 4,
+   "count_30d": 18,
+   "rise": 0.95,
    "sample_ids": [
-    "aa15e1cc7f522a22"
+    "57b30bc1a41fd951",
+    "228d884d59b0bfcd",
+    "44b35e816e672897"
    ]
   },
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 18,
-   "count_7d": 50,
-   "count_30d": 719,
-   "rise": 0.27,
+   "count_1d": 6,
+   "count_7d": 51,
+   "count_30d": 730,
+   "rise": 0.3,
    "sample_ids": [
-    "fccf861b13d4008e",
-    "47548c4aebdcbb30",
-    "4475bd2c44fef528",
-    "0c08a304c5696dc2",
-    "db75132b00f9759c"
+    "9abecae4779436e0",
+    "5986d89e55501fb2",
+    "489dec3bb01c5e62",
+    "ecc423fcc154ce33",
+    "ba50312955a5f3b5"
    ]
   },
   {
    "topic": "antitrust",
    "label": "反壟斷",
    "count_1d": 0,
-   "count_7d": 1,
-   "count_30d": 4,
-   "rise": 0.96,
+   "count_7d": 2,
+   "count_30d": 5,
+   "rise": 1.71,
    "sample_ids": [
-    "983c688001c21b91"
+    "cc9d6dccccb72c78",
+    "f9243f07b2c14cb2"
    ]
   },
   {
    "topic": "merger",
    "label": "併購",
-   "count_1d": 10,
-   "count_7d": 40,
-   "count_30d": 139,
-   "rise": 1.11,
+   "count_1d": 4,
+   "count_7d": 39,
+   "count_30d": 144,
+   "rise": 1.16,
    "sample_ids": [
+    "00c7cf98ae86cede",
+    "103f65bd17dc00cd",
+    "d8115dc564303f95",
     "145d9cd4d1150e29",
-    "4a825da9be28419d",
-    "a26d9a51713d5251",
-    "107a702eb638b31b",
-    "8571de8319939b08"
+    "4a825da9be28419d"
    ]
   }
  ],
  "rising_topic": "tariff",
  "rising_terms": [
   {
-   "term": "選前",
-   "count_1d": 23,
-   "count_30d": 28,
-   "score": 19.29,
+   "term": "monday",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
    "sample_ids": [
-    "ddf1049c43199527",
-    "d02c95f4611932bf",
-    "e173702bb2510854",
-    "9d5679f4ba7e1c86",
-    "36501166826a9313"
+    "8e7f1ff55ed69028",
+    "f7ae7d96a60d4adc",
+    "bb38f1e0c59cde94",
+    "27e362e2b28df38d",
+    "21d5296bf5767207"
    ]
   },
   {
-   "term": "black",
-   "count_1d": 19,
-   "count_30d": 23,
-   "score": 16.47,
-   "sample_ids": [
-    "201c33cb325dcc0f",
-    "e64c285df12e4c20",
-    "b42c84685fa4df3c",
-    "f3274b95b75a5968",
-    "8184605308e498ac"
-   ]
-  },
-  {
-   "term": "量縮",
-   "count_1d": 17,
-   "count_30d": 23,
-   "score": 13.81,
-   "sample_ids": [
-    "196ea4275bb1b052",
-    "8fec75638c9d970c",
-    "e173702bb2510854",
-    "4924b584ccc57d3e",
-    "5382169b35d5fa7c"
-   ]
-  },
-  {
-   "term": "億元違",
-   "count_1d": 15,
-   "count_30d": 18,
-   "score": 13.45,
-   "sample_ids": [
-    "7e3bdc9a86b11bf6",
-    "c4932c129dfa8ddf",
-    "9fa934a6b390f984",
-    "0bc6d08126cb61df",
-    "31334dbe8799bdc1"
-   ]
-  },
-  {
-   "term": "元違約",
-   "count_1d": 15,
-   "count_30d": 18,
-   "score": 13.45,
-   "sample_ids": [
-    "7e3bdc9a86b11bf6",
-    "c4932c129dfa8ddf",
-    "9fa934a6b390f984",
-    "0bc6d08126cb61df",
-    "31334dbe8799bdc1"
-   ]
-  },
-  {
-   "term": "國泰金",
-   "count_1d": 12,
-   "count_30d": 12,
-   "score": 12.0,
-   "sample_ids": [
-    "ad5344573c31ffaa",
-    "44cb2031e40f2dbe",
-    "0c08a304c5696dc2",
-    "06d4e6a13eb67d66",
-    "5c44c77a6ba2a081"
-   ]
-  },
-  {
-   "term": "taiwan's",
-   "count_1d": 11,
-   "count_30d": 11,
-   "score": 11.0,
-   "sample_ids": [
-    "52bd92d724c69311",
-    "faef145556be92a6",
-    "b8473c7ae700dee7",
-    "07aaa1edff40c667",
-    "b6f607b527a9e83f"
-   ]
-  },
-  {
-   "term": "約交割",
-   "count_1d": 28,
-   "count_30d": 73,
-   "score": 10.25,
-   "sample_ids": [
-    "0c08a304c5696dc2",
-    "06d4e6a13eb67d66",
-    "5c44c77a6ba2a081",
-    "7e3bdc9a86b11bf6",
-    "00153c775f37f2cd"
-   ]
-  },
-  {
-   "term": "違約交",
-   "count_1d": 28,
-   "count_30d": 73,
-   "score": 10.25,
-   "sample_ids": [
-    "0c08a304c5696dc2",
-    "06d4e6a13eb67d66",
-    "5c44c77a6ba2a081",
-    "7e3bdc9a86b11bf6",
-    "00153c775f37f2cd"
-   ]
-  },
-  {
-   "term": "firms",
-   "count_1d": 12,
-   "count_30d": 17,
-   "score": 10.06,
-   "sample_ids": [
-    "736cffbddab9e265",
-    "462a1b47dd4b530c",
-    "fc6b286f889d758c",
-    "fa9a1be83f15609e",
-    "d9349bab9938c08e"
-   ]
-  },
-  {
-   "term": "恩節",
-   "count_1d": 12,
-   "count_30d": 18,
-   "score": 9.75,
-   "sample_ids": [
-    "645b86749cc78934",
-    "186b309665a4a821",
-    "693fd49793f307c5",
-    "4a93268b7126bb18",
-    "60757fba01116b2f"
-   ]
-  },
-  {
-   "term": "感恩",
-   "count_1d": 12,
-   "count_30d": 18,
-   "score": 9.75,
-   "sample_ids": [
-    "645b86749cc78934",
-    "186b309665a4a821",
-    "693fd49793f307c5",
-    "4a93268b7126bb18",
-    "60757fba01116b2f"
-   ]
-  },
-  {
-   "term": "friday",
+   "term": "選後",
    "count_1d": 16,
-   "count_30d": 35,
-   "score": 9.24,
+   "count_30d": 37,
+   "score": 9.28,
    "sample_ids": [
-    "201c33cb325dcc0f",
-    "e64c285df12e4c20",
-    "b42c84685fa4df3c",
-    "8184605308e498ac",
-    "abc14d75ad7bb4ad"
+    "7a230443f50b52c2",
+    "a23442c6f9cbfb8a",
+    "f63c62b4a9dbe08d",
+    "850151dafb74c8dc",
+    "a3eee97fcd2827f6"
    ]
   },
   {
-   "term": "thanksgiving",
+   "term": "a14",
    "count_1d": 9,
    "count_30d": 9,
    "score": 9.0,
    "sample_ids": [
-    "9a10e8543958d64f",
-    "e1c4556d9ada8f5e",
-    "ff69f0c4f1955637",
-    "f0812ba346940655",
-    "0b7d837f58c81757"
+    "13cd346f211154c0",
+    "baef8ac755cc44fd",
+    "db4840ed95b50eda",
+    "3658b93290f2ec70",
+    "195bed4eed9d865d"
    ]
   },
   {
-   "term": "資連",
-   "count_1d": 10,
-   "count_30d": 13,
-   "score": 8.97,
+   "term": "市基",
+   "count_1d": 9,
+   "count_30d": 9,
+   "score": 9.0,
    "sample_ids": [
-    "c87be2c42e74a37e",
-    "6a141df46724b687",
-    "251e32aa8e00a09f",
-    "d02cd9395433586c",
-    "0738aee609ec9c55"
+    "f5b43592acf1ff9a",
+    "70466de74462b2ab",
+    "ef231efdf20e5ace",
+    "500c4a9186a4b770",
+    "dc1d90c8d87db69e"
+   ]
+  },
+  {
+   "term": "cyber",
+   "count_1d": 12,
+   "count_30d": 23,
+   "score": 8.7,
+   "sample_ids": [
+    "8e7f1ff55ed69028",
+    "f7ae7d96a60d4adc",
+    "bb38f1e0c59cde94",
+    "27e362e2b28df38d",
+    "21d5296bf5767207"
+   ]
+  },
+  {
+   "term": "iran",
+   "count_1d": 11,
+   "count_30d": 23,
+   "score": 7.78,
+   "sample_ids": [
+    "80c2130cd443874b",
+    "998d44e94c649380",
+    "3bd28360aff1e0b0",
+    "57f7ee5ac02d693c",
+    "562605b716ccd41d"
+   ]
+  },
+  {
+   "term": "後台股",
+   "count_1d": 8,
+   "count_30d": 9,
+   "score": 7.73,
+   "sample_ids": [
+    "7a29530f98ca6253",
+    "fce115874aa23e29",
+    "51187be4c91f00b9",
+    "7c15d38972b474c1",
+    "8e423244976f85b1"
+   ]
+  },
+  {
+   "term": "研究",
+   "count_1d": 8,
+   "count_30d": 9,
+   "score": 7.73,
+   "sample_ids": [
+    "e3272d9e82d875f4",
+    "0dc75b554941883c",
+    "eb7add7c962c9072",
+    "a6d008d4f3fabd16",
+    "e2c6dc0248467c59"
+   ]
+  },
+  {
+   "term": "elections",
+   "count_1d": 10,
+   "count_30d": 19,
+   "score": 7.63,
+   "sample_ids": [
+    "00bb3520910f940e",
+    "8e0f6cf32bf11a1d",
+    "6b0579fab9763878",
+    "b3efd1c9955b014f",
+    "7f410d3989503a6b"
+   ]
+  },
+  {
+   "term": "starlink",
+   "count_1d": 12,
+   "count_30d": 30,
+   "score": 7.4,
+   "sample_ids": [
+    "9abecae4779436e0",
+    "998d44e94c649380",
+    "3bd28360aff1e0b0",
+    "57f7ee5ac02d693c",
+    "562605b716ccd41d"
+   ]
+  },
+  {
+   "term": "post",
+   "count_1d": 7,
+   "count_30d": 9,
+   "score": 6.55,
+   "sample_ids": [
+    "998d44e94c649380",
+    "562605b716ccd41d",
+    "84f06a19e0869f46",
+    "911d19f14a7facc7",
+    "b0e92a68818d2a2a"
+   ]
+  },
+  {
+   "term": "斯克",
+   "count_1d": 10,
+   "count_30d": 27,
+   "score": 6.3,
+   "sample_ids": [
+    "ef7bec1068b51343",
+    "6aee313456dddec2",
+    "2a945decacc80f95",
+    "051a1670273f85e3",
+    "a5762aef589faee3"
+   ]
+  },
+  {
+   "term": "馬斯",
+   "count_1d": 10,
+   "count_30d": 27,
+   "score": 6.3,
+   "sample_ids": [
+    "ef7bec1068b51343",
+    "6aee313456dddec2",
+    "2a945decacc80f95",
+    "051a1670273f85e3",
+    "a5762aef589faee3"
+   ]
+  },
+  {
+   "term": "lucy",
+   "count_1d": 6,
+   "count_30d": 6,
+   "score": 6.0,
+   "sample_ids": [
+    "5d960af0cb640624",
+    "a14b7fd6afc11192",
+    "07a6cde062dc2e26",
+    "04640b05c7c69c05",
+    "41e1a39e67fcf19b"
+   ]
+  },
+  {
+   "term": "votes",
+   "count_1d": 6,
+   "count_30d": 6,
+   "score": 6.0,
+   "sample_ids": [
+    "56e67e26affc098b",
+    "c7841d64c41c55f9",
+    "7802bf045e29d0de",
+    "00bb3520910f940e",
+    "624896c318363583"
    ]
   }
  ]

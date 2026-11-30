@@ -779,36 +779,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-11-27 21:00",
-   "items": 2730,
+   "last": "2026-11-30 08:20",
+   "items": 1288,
    "by_tier": {
-    "4": 411,
-    "2": 2299,
-    "3": 7,
-    "1": 13
+    "2": 880,
+    "4": 401,
+    "3": 2,
+    "1": 5
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1135,
-   "url_total": 1159,
-   "time_suspect_detected": 28,
-   "time_fixed": 28,
-   "time_removed": 0
+   "url_ok": 404,
+   "url_total": 415,
+   "time_suspect_detected": 41,
+   "time_fixed": 38,
+   "time_removed": 3
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-11-26",
-   "checked_at_taipei": "2026-11-27 21:00",
-   "items": 8
+   "checked_at_taipei": "2026-11-30 08:20",
+   "items": 4
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-11-27 19:34",
-   "items": 399,
+   "last": "2026-11-30 07:29",
+   "items": 145,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-11-27 21:00"
+   "checked_at_taipei": "2026-11-30 08:20"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -860,22 +860,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-11-27 21:00",
-   "days_available": 27,
+   "last": "2026-11-30 08:20",
+   "days_available": 30,
    "rising_topic": "tariff",
    "rising_terms": [
-    "選前",
-    "black",
-    "量縮",
-    "億元違",
-    "元違約"
+    "monday",
+    "選後",
+    "a14",
+    "市基",
+    "cyber"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-11-27 21:00",
+   "checked_at_taipei": "2026-11-30 08:20",
    "items": 10
   }
  },
