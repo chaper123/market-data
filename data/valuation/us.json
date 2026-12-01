@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2026-12-02 02:05",
+ "fetched_at_taipei": "2026-12-02 06:15",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
@@ -21,19 +21,19 @@
   },
   "GOOGL": {
    "kind": "stock",
-   "fwd_pe": 21.61,
+   "fwd_pe": 21.8,
    "peg": 1.23,
-   "pe": 15.53,
-   "price": 297.54,
+   "pe": 15.66,
+   "price": 299.975,
    "price_date": "2026-12-01",
-   "price_time": "Dec 1, 2026, 10:33 AM EST",
-   "market_state": "open",
+   "price_time": "Dec 1, 2026, 4:00 PM EST",
+   "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/googl/statistics/",
-   "implied_eps": 13.7686,
+   "implied_eps": 13.7603,
    "week": {
     "ref_date": "2026-11-24",
     "ref_ratio": 20.14,
-    "eps_change_pct": 0.03
+    "eps_change_pct": -0.03
    },
    "earnings_dates": [
     "2027-02-03"
@@ -42,19 +42,19 @@
   },
   "NVDA": {
    "kind": "stock",
-   "fwd_pe": 10.88,
+   "fwd_pe": 10.79,
    "peg": 0.22,
-   "pe": 16.96,
-   "price": 157.88,
+   "pe": 16.84,
+   "price": 156.75,
    "price_date": "2026-12-01",
-   "price_time": "Dec 1, 2026, 10:03 AM EST",
-   "market_state": "open",
+   "price_time": "Dec 1, 2026, 4:00 PM EST",
+   "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/nvda/statistics/",
-   "implied_eps": 14.511,
+   "implied_eps": 14.5273,
    "week": {
     "ref_date": "2026-11-24",
     "ref_ratio": 10.68,
-    "eps_change_pct": -0.33
+    "eps_change_pct": -0.22
    },
    "earnings_dates": [
     "2027-02-24"
@@ -105,19 +105,19 @@
   },
   "AAPL": {
    "kind": "stock",
-   "fwd_pe": 37.58,
+   "fwd_pe": 37.28,
    "peg": 4.37,
-   "pe": 39.42,
-   "price": 354.0,
-   "price_date": "2026-11-30",
-   "price_time": "Nov 30, 2026, 4:00 PM EST",
-   "market_state": "closed",
+   "pe": 39.1,
+   "price": 351.14,
+   "price_date": "2026-12-01",
+   "price_time": "Dec 1, 2026, 3:06 PM EST",
+   "market_state": "open",
    "source": "https://stockanalysis.com/stocks/aapl/statistics/",
-   "implied_eps": 9.4199,
+   "implied_eps": 9.419,
    "week": {
-    "ref_date": "2026-11-23",
-    "ref_ratio": 37.06,
-    "eps_change_pct": 0.01
+    "ref_date": "2026-11-24",
+    "ref_ratio": 37.59,
+    "eps_change_pct": -0.0
    },
    "earnings_dates": [
     "2027-01-28"
