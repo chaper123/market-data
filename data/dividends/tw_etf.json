@@ -1,7 +1,7 @@
 {
- "generated_at_taipei": "2026-12-01 06:15",
+ "generated_at_taipei": "2026-12-02 00:37",
  "source": "FinMind TaiwanStockDividend（歷史、發放日）＋證交所 OpenAPI TWT48U_ALL（除權除息預告）",
- "since": "2022-12-01",
+ "since": "2022-12-02",
  "etfs": {
   "009816": {
    "events": [],
