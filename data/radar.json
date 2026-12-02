@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-03 01:48",
+ "tv_fetched_at_taipei": "2026-12-03 02:57",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -120,7 +120,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 293.51 ≠ 299.98（可能是盤中數字）"
+   "rating_skipped": "收盤 292.89 ≠ 299.98（可能是盤中數字）"
   },
   "NVDA": {
    "code": "NVDA",
@@ -178,7 +178,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 151.84 ≠ 156.67（可能是盤中數字）；SMA20 不一致"
+   "rating_skipped": "收盤 152.69 ≠ 156.67（可能是盤中數字）；SMA20 不一致"
   },
   "TSLA": {
    "code": "TSLA",
@@ -186,16 +186,17 @@
    "close": 424.46,
    "change_pct": 2.593476114553961,
    "rating": {
-    "all": "無資料",
-    "ma": "無資料",
-    "osc": "無資料",
-    "all_value": null
+    "all": "買進",
+    "ma": "強力買進",
+    "osc": "中立",
+    "all_value": 0.35454545454545455
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 10.6 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "12 條均線全數站上",
    "contradictions": [
-    "訊號一致"
+    "綜合評分買進，但 ADX 10.6 < 20 → 沒有趨勢支撐，突破容易失敗",
+    "綜合評分買進，但 StochRSI 99.7、W%R -1.5 超買 → 短線過熱，追高風險高"
    ],
    "support": [
     {
@@ -232,7 +233,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 422.15 ≠ 424.46（可能是盤中數字）"
+   "rating_skipped": null
   },
   "SPCX": {
    "code": "SPCX",
@@ -290,7 +291,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 119,
-   "rating_skipped": "收盤 138.41 ≠ 137.50（可能是盤中數字）"
+   "rating_skipped": "收盤 139.19 ≠ 137.50（可能是盤中數字）"
   },
   "AAPL": {
    "code": "AAPL",
@@ -403,7 +404,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 36.33 ≠ 35.96（可能是盤中數字）"
+   "rating_skipped": "收盤 36.41 ≠ 35.96（可能是盤中數字）"
   },
   "ARKK": {
    "code": "ARKK",
@@ -461,7 +462,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 74.50 ≠ 73.81（可能是盤中數字）"
+   "rating_skipped": "收盤 74.59 ≠ 73.81（可能是盤中數字）"
   },
   "ARKQ": {
    "code": "ARKQ",
@@ -469,10 +470,10 @@
    "close": 105.9,
    "change_pct": 2.715811413500391,
    "rating": {
-    "all": "無資料",
-    "ma": "無資料",
-    "osc": "無資料",
-    "all_value": null
+    "all": "中立",
+    "ma": "賣出",
+    "osc": "中立",
+    "all_value": -0.08787878787878788
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 39.1 > 25，空方主導）",
@@ -519,7 +520,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 105.35 ≠ 105.90（可能是盤中數字）"
+   "rating_skipped": null
   },
   "ARKX": {
    "code": "ARKX",
@@ -577,7 +578,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 28.14 ≠ 28.25（可能是盤中數字）"
+   "rating_skipped": "收盤 28.15 ≠ 28.25（可能是盤中數字）"
   },
   "009816": {
    "code": "009816",
