@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-01 21:00",
+ "generated_at_taipei": "2026-12-02 08:20",
  "days": 7,
  "feeds": [
   {
@@ -15,17 +15,25 @@
  ],
  "items": [
   {
+   "date": "2026-12-02",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "type": "press",
+   "published_taipei": "2026-12-02 05:00",
+   "published_utc": "2026-12-01T21:00:00Z"
+  },
+  {
    "date": "2026-11-26",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "type": "press",
    "published_taipei": "2026-11-26 04:00",
    "published_utc": "2026-11-25T20:00:00Z"
   },
   {
    "date": "2026-11-26",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
    "type": "press",
    "published_taipei": "2026-11-26 04:00",
    "published_utc": "2026-11-25T20:00:00Z"
@@ -37,14 +45,6 @@
    "type": "speech",
    "published_taipei": "2026-11-25 20:25",
    "published_utc": "2026-11-25T12:25:00Z"
-  },
-  {
-   "date": "2026-11-25",
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "type": "press",
-   "published_taipei": "2026-11-25 03:00",
-   "published_utc": "2026-11-24T19:00:00Z"
   }
  ]
 }
