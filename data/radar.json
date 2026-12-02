@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-03 06:00",
+ "tv_fetched_at_taipei": "2026-12-03 06:15",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -183,8 +183,8 @@
   "TSLA": {
    "code": "TSLA",
    "tv_symbol": null,
-   "close": 424.61,
-   "change_pct": 0.035341032828006824,
+   "close": 424.59,
+   "change_pct": 0.030629163534623416,
    "rating": {
     "all": "買進",
     "ma": "強力買進",
@@ -202,7 +202,7 @@
    "support": [
     {
      "name": "EMA10",
-     "price": 400.3
+     "price": 400.29
     },
     {
      "name": "EMA20",
@@ -225,9 +225,9 @@
     "S1": 362.25333658854163
    },
    "osc": {
-    "RSI": 62.66187913440046,
+    "RSI": 62.656973800140996,
     "StochRSI": 100.0,
-    "W%R": -3.8908170448358934,
+    "W%R": -3.914760534342622,
     "ADX": 10.824162793537356,
     "+DI": 31.629059408583956,
     "-DI": 24.123562264345498,

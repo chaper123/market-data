@@ -1,6 +1,6 @@
 {
- "fetched_at_taipei": "2026-12-03 06:00",
- "time_utc": "2026-12-02T21:43:00+00:00",
+ "fetched_at_taipei": "2026-12-03 06:15",
+ "time_utc": "2026-12-02T21:58:17+00:00",
  "score": 32.43,
  "rating": "fear",
  "previous_close": 34.97,
@@ -17,13 +17,13 @@
   "stock_price_strength": {
    "score": 30.2,
    "rating": "fear",
-   "time_utc": "2026-12-02T21:43:00Z",
+   "time_utc": "2026-12-02T21:58:17Z",
    "value": -6.77371583723864
   },
   "stock_price_breadth": {
    "score": 49,
    "rating": "neutral",
-   "time_utc": "2026-12-02T21:43:00Z",
+   "time_utc": "2026-12-02T21:57:56Z",
    "value": 533.29929450532
   },
   "put_call_options": {

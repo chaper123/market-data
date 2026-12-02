@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2026-12-03 06:00",
+ "fetched_at_taipei": "2026-12-03 06:15",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
@@ -7,33 +7,33 @@
    "fwd_pe": 17.59,
    "peg": null,
    "pe": 22.32,
-   "price": 679.28,
+   "price": 680.73,
    "price_date": "2026-12-02",
-   "price_time": "Dec 2, 2026, 12:23 PM EST",
+   "price_time": "Dec 2, 2026, 12:48 PM EST",
    "market_state": "open",
    "source": "https://stockanalysis.com/etf/voo/",
-   "implied_eps": 30.4337,
+   "implied_eps": 30.4987,
    "week": {
     "ref_date": "2026-11-25",
     "ref_ratio": 21.55,
-    "eps_change_pct": -0.46
+    "eps_change_pct": -0.25
    }
   },
   "GOOGL": {
    "kind": "stock",
-   "fwd_pe": 21.33,
+   "fwd_pe": 21.22,
    "peg": 1.25,
-   "pe": 15.31,
-   "price": 293.35,
+   "pe": 15.22,
+   "price": 291.63,
    "price_date": "2026-12-02",
-   "price_time": "Dec 2, 2026, 1:23 PM EST",
-   "market_state": "open",
+   "price_time": "Dec 2, 2026, 4:00 PM EST",
+   "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/googl/statistics/",
-   "implied_eps": 13.7529,
+   "implied_eps": 13.7432,
    "week": {
     "ref_date": "2026-11-25",
     "ref_ratio": 19.84,
-    "eps_change_pct": -0.09
+    "eps_change_pct": -0.16
    },
    "earnings_dates": [
     "2027-02-03"
@@ -63,19 +63,19 @@
   },
   "TSLA": {
    "kind": "stock",
-   "fwd_pe": 199.1,
+   "fwd_pe": 197.83,
    "peg": 5.79,
-   "pe": 466.49,
-   "price": 424.59,
+   "pe": 463.52,
+   "price": 421.89,
    "price_date": "2026-12-02",
-   "price_time": "Dec 2, 2026, 4:00 PM EST",
-   "market_state": "closed",
+   "price_time": "Dec 2, 2026, 11:27 AM EST",
+   "market_state": "open",
    "source": "https://stockanalysis.com/stocks/tsla/statistics/",
-   "implied_eps": 2.1325,
+   "implied_eps": 2.1326,
    "week": {
     "ref_date": "2026-11-25",
     "ref_ratio": 178.25,
-    "eps_change_pct": -0.01
+    "eps_change_pct": -0.0
    },
    "earnings_dates": [
     "2027-01-27"
@@ -84,19 +84,19 @@
   },
   "SPCX": {
    "kind": "stock",
-   "fwd_pe": 46.3,
+   "fwd_pe": 45.76,
    "peg": null,
    "pe": null,
-   "price": 139.87,
+   "price": 138.3,
    "price_date": "2026-12-02",
-   "price_time": "Dec 2, 2026, 4:00 PM EST",
-   "market_state": "closed",
+   "price_time": "Dec 2, 2026, 12:27 PM EST",
+   "market_state": "open",
    "source": "https://stockanalysis.com/stocks/spcx/statistics/",
-   "implied_eps": 3.021,
+   "implied_eps": 3.0223,
    "week": {
     "ref_date": "2026-11-25",
     "ref_ratio": 42.18,
-    "eps_change_pct": -0.01
+    "eps_change_pct": 0.03
    },
    "earnings_dates": [
     "2027-02-09"
@@ -105,19 +105,19 @@
   },
   "AAPL": {
    "kind": "stock",
-   "fwd_pe": 37.29,
+   "fwd_pe": 37.37,
    "peg": 4.34,
-   "pe": 39.11,
-   "price": 351.17,
+   "pe": 39.21,
+   "price": 352.08,
    "price_date": "2026-12-02",
-   "price_time": "Dec 2, 2026, 11:09 AM EST",
+   "price_time": "Dec 2, 2026, 3:07 PM EST",
    "market_state": "open",
    "source": "https://stockanalysis.com/stocks/aapl/statistics/",
-   "implied_eps": 9.4173,
+   "implied_eps": 9.4215,
    "week": {
     "ref_date": "2026-11-25",
     "ref_ratio": 37.75,
-    "eps_change_pct": -0.02
+    "eps_change_pct": 0.02
    },
    "earnings_dates": [
     "2027-01-28"
