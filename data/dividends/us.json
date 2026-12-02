@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-02 06:15",
+ "generated_at_taipei": "2026-12-03 00:45",
  "source": "Yahoo chart API events=div（range=5y）",
  "symbols": {
   "VOO": {
@@ -144,10 +144,6 @@
   },
   "NVDA": {
    "events": [
-    {
-     "ex_date": "2021-12-01",
-     "cash": 0.004
-    },
     {
      "ex_date": "2022-03-02",
      "cash": 0.004
