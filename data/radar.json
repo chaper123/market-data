@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-03 00:45",
+ "tv_fetched_at_taipei": "2026-12-03 01:48",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -120,7 +120,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 292.51 ≠ 299.98（可能是盤中數字）"
+   "rating_skipped": "收盤 293.51 ≠ 299.98（可能是盤中數字）"
   },
   "NVDA": {
    "code": "NVDA",
@@ -178,7 +178,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 151.11 ≠ 156.67（可能是盤中數字）；SMA20 不一致"
+   "rating_skipped": "收盤 151.84 ≠ 156.67（可能是盤中數字）；SMA20 不一致"
   },
   "TSLA": {
    "code": "TSLA",
@@ -232,7 +232,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 422.48 ≠ 424.46（可能是盤中數字）"
+   "rating_skipped": "收盤 422.15 ≠ 424.46（可能是盤中數字）"
   },
   "SPCX": {
    "code": "SPCX",
@@ -240,16 +240,16 @@
    "close": 137.5,
    "change_pct": -0.30452303837100736,
    "rating": {
-    "all": "賣出",
-    "ma": "賣出",
-    "osc": "中立",
-    "all_value": -0.12237762237762238
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 16.6 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "站上 4/10 條（EMA10、SMA10、EMA20、SMA20）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA200、SMA200）",
    "contradictions": [
-    "綜合評分賣出，但 ADX 16.6 < 20 → 下跌也缺乏趨勢，容易在區間內反彈"
+    "訊號一致"
    ],
    "support": [
     {
@@ -290,7 +290,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 119,
-   "rating_skipped": null
+   "rating_skipped": "收盤 138.41 ≠ 137.50（可能是盤中數字）"
   },
   "AAPL": {
    "code": "AAPL",
@@ -461,7 +461,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 74.05 ≠ 73.81（可能是盤中數字）"
+   "rating_skipped": "收盤 74.50 ≠ 73.81（可能是盤中數字）"
   },
   "ARKQ": {
    "code": "ARKQ",
@@ -519,7 +519,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 105.14 ≠ 105.90（可能是盤中數字）"
+   "rating_skipped": "收盤 105.35 ≠ 105.90（可能是盤中數字）"
   },
   "ARKX": {
    "code": "ARKX",
@@ -577,7 +577,7 @@
    },
    "last_date": "2026-12-01",
    "rows": 501,
-   "rating_skipped": "收盤 28.10 ≠ 28.25（可能是盤中數字）"
+   "rating_skipped": "收盤 28.14 ≠ 28.25（可能是盤中數字）"
   },
   "009816": {
    "code": "009816",
