@@ -774,36 +774,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-03 13:40",
-   "items": 2877,
+   "last": "2026-12-03 16:30",
+   "items": 2876,
    "by_tier": {
-    "4": 412,
-    "2": 2440,
-    "3": 10,
+    "4": 408,
+    "2": 2442,
+    "3": 11,
     "1": 15
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1187,
-   "url_total": 1188,
-   "time_suspect_detected": 20,
-   "time_fixed": 20,
-   "time_removed": 0
+   "url_ok": 1197,
+   "url_total": 1209,
+   "time_suspect_detected": 15,
+   "time_fixed": 13,
+   "time_removed": 2
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-02",
-   "checked_at_taipei": "2026-12-03 13:40",
+   "checked_at_taipei": "2026-12-03 16:30",
    "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-03 12:55",
-   "items": 469,
+   "last": "2026-12-03 16:09",
+   "items": 472,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-03 13:40"
+   "checked_at_taipei": "2026-12-03 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -855,22 +855,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-03 13:40",
+   "last": "2026-12-03 16:30",
    "days_available": 30,
    "rising_topic": "merger",
    "rising_terms": [
-    "lawyer",
     "dots",
     "buffett",
     "testimony",
-    "warren"
+    "encryption",
+    "duo"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-03 13:40",
+   "checked_at_taipei": "2026-12-03 16:30",
    "items": 10
   }
  },
