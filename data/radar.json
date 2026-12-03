@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-04 05:46",
+ "tv_fetched_at_taipei": "2026-12-04 06:15",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -125,8 +125,8 @@
   "NVDA": {
    "code": "NVDA",
    "tv_symbol": null,
-   "close": 150.49,
-   "change_pct": -0.8107047263424816,
+   "close": 150.57,
+   "change_pct": -0.757976015983719,
    "rating": {
     "all": "賣出",
     "ma": "強力賣出",
@@ -152,11 +152,11 @@
    "resistance": [
     {
      "name": "Hull(9)",
-     "price": 153.43
+     "price": 153.46
     },
     {
      "name": "EMA10",
-     "price": 153.84
+     "price": 153.85
     }
    ],
    "pivot_m": {
@@ -165,9 +165,9 @@
     "S1": 114.7066701253255
    },
    "osc": {
-    "RSI": 39.17766603382113,
-    "StochRSI": 90.43937643841322,
-    "W%R": -44.70212765957445,
+    "RSI": 39.21099097722423,
+    "StochRSI": 90.47929651692505,
+    "W%R": -44.53191489361704,
     "ADX": 43.62369369125691,
     "+DI": 18.93803602654389,
     "-DI": 39.260694713335205,

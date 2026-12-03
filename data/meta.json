@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-03T21:46:24Z",
- "generated_at_taipei": "2026-12-04 05:46",
+ "generated_at_utc": "2026-12-03T22:15:26Z",
+ "generated_at_taipei": "2026-12-04 06:15",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -40,14 +40,14 @@
    "rows": 501,
    "first": "2024-12-04",
    "last": "2026-12-03",
-   "last_close": 150.49,
+   "last_close": 150.57,
    "prev_close": 151.72000122070312,
    "history_mismatch": 0,
    "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-03 moneydj 150.49、yahoo 150.57000732421875 一致",
+   "last_bar_votes": "2026-12-03 moneydj 150.57、yahoo 150.57000732421875 一致",
    "last_bar_single_source": false,
    "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-03 moneydj 150.49、yahoo 150.57000732421875 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "cross_check": "最後一根：2026-12-03 moneydj 150.57、yahoo 150.57000732421875 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/TSLA": {
@@ -249,7 +249,7 @@
    "rows": 518,
    "first": "2024-12-03",
    "last": "2026-12-03",
-   "last_rate": 32.91
+   "last_rate": 32.926
   },
   "macro/SPX": {
    "status": "ok",
@@ -312,40 +312,40 @@
   "macro/DXY": {
    "status": "ok",
    "source": "yahoo DX-Y.NYB",
-   "rows": 503,
+   "rows": 504,
    "first": "2024-12-03",
-   "last": "2026-12-02",
-   "last_close": 104.83999633789062,
-   "prev_close": 104.72000122070312,
+   "last": "2026-12-03",
+   "last_close": 105.03800201416016,
+   "prev_close": 104.83999633789062,
    "name": "美元指數",
-   "cutoff": "2026-12-02",
+   "cutoff": "2026-12-03",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
-   "cross_check": "2026-12-02 收盤 104.83999633789062 vs cnyes 104.836（差 +0.00%）",
+   "cross_check": "2026-12-03 收盤 105.03800201416016 vs cnyes 105.054（差 -0.02%）",
    "cross_check_ok": true
   },
   "macro/GOLD": {
    "status": "ok",
    "source": "yahoo GC=F",
-   "rows": 503,
+   "rows": 504,
    "first": "2024-12-03",
-   "last": "2026-12-02",
-   "last_close": 3679.5,
-   "prev_close": 3627.699951171875,
+   "last": "2026-12-03",
+   "last_close": 3758.800048828125,
+   "prev_close": 3679.5,
    "name": "COMEX 黃金期貨（近月）",
-   "cutoff": "2026-12-02",
+   "cutoff": "2026-12-03",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
   "macro/WTI": {
    "status": "ok",
    "source": "yahoo CL=F",
-   "rows": 503,
+   "rows": 504,
    "first": "2024-12-03",
-   "last": "2026-12-02",
-   "last_close": 86.98999786376953,
-   "prev_close": 86.41000366210938,
+   "last": "2026-12-03",
+   "last_close": 84.36000061035156,
+   "prev_close": 86.98999786376953,
    "name": "WTI 原油期貨（近月）",
-   "cutoff": "2026-12-02",
+   "cutoff": "2026-12-03",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
@@ -386,7 +386,7 @@
    "last_score": 47.17,
    "score_now": 47.17,
    "rating_now": "neutral",
-   "time_utc": "2026-12-03T21:31:05+00:00",
+   "time_utc": "2026-12-03T21:55:55+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
@@ -399,7 +399,7 @@
    "last_rate": 33.0,
    "last_spot_buy": 32.9,
    "last_cash_sell": 33.22,
-   "cross_check": "2026-12-03 即期賣出 33.0 vs Yahoo 中間價 32.91（差 +0.090 元，正常 -0.3～+0.4）",
+   "cross_check": "2026-12-03 即期賣出 33.0 vs Yahoo 中間價 32.926（差 +0.074 元，正常 -0.3～+0.4）",
    "cross_check_ok": true
   },
   "valuation/earnings": {
@@ -449,7 +449,7 @@
    "fwd_pe": 10.41,
    "peg": 0.22,
    "pe": 16.17,
-   "cross_check": "2026-12-03 頁面股價 150.57 vs repo 收盤 150.49（差 +0.05%）",
+   "cross_check": "2026-12-03 頁面股價 150.57 vs repo 收盤 150.57（差 +0.00%）",
    "cross_check_ok": true,
    "week_check": "隱含 EPS 較 2026-11-25 -0.2%（超過 ±20% 要人工確認）",
    "week_check_ok": true
