@@ -1,11 +1,11 @@
 {
- "generated_at_taipei": "2026-12-02 21:00",
+ "generated_at_taipei": "2026-12-03 08:20",
  "days": 7,
  "feeds": [
   {
    "name": "Fed 新聞稿",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "name": "Fed 演講",
@@ -21,22 +21,6 @@
    "type": "press",
    "published_taipei": "2026-12-02 05:00",
    "published_utc": "2026-12-01T21:00:00Z"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "type": "press",
-   "published_taipei": "2026-11-26 04:00",
-   "published_utc": "2026-11-25T20:00:00Z"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "type": "press",
-   "published_taipei": "2026-11-26 04:00",
-   "published_utc": "2026-11-25T20:00:00Z"
   }
  ]
 }
