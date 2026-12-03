@@ -1,54 +1,54 @@
 {
- "fetched_at_taipei": "2026-12-03 06:15",
- "time_utc": "2026-12-02T21:58:17+00:00",
- "score": 32.43,
- "rating": "fear",
- "previous_close": 34.97,
- "previous_1_week": 20.91,
- "previous_1_month": 19.39,
- "previous_1_year": 23.26,
+ "fetched_at_taipei": "2026-12-04 04:58",
+ "time_utc": "2026-12-03T20:55:50+00:00",
+ "score": 46.86,
+ "rating": "neutral",
+ "previous_close": 32.43,
+ "previous_1_week": 21.34,
+ "previous_1_month": 23.54,
+ "previous_1_year": 24.77,
  "components": {
   "market_momentum_sp500": {
    "score": 12.2,
    "rating": "extreme fear",
-   "time_utc": "2026-12-02T21:29:45Z",
-   "value": 7401.26
+   "time_utc": "2026-12-03T20:45:59Z",
+   "value": 7400.21
   },
   "stock_price_strength": {
-   "score": 30.2,
+   "score": 31.4,
    "rating": "fear",
-   "time_utc": "2026-12-02T21:58:17Z",
-   "value": -6.77371583723864
+   "time_utc": "2026-12-03T20:40:50Z",
+   "value": -6.739149729408581
   },
   "stock_price_breadth": {
-   "score": 49,
+   "score": 52.4,
    "rating": "neutral",
-   "time_utc": "2026-12-02T21:57:56Z",
-   "value": 533.29929450532
+   "time_utc": "2026-12-03T20:40:49Z",
+   "value": 568.322923819863
   },
   "put_call_options": {
-   "score": 55.2,
+   "score": 68,
    "rating": "greed",
-   "time_utc": "2026-12-02T21:23:39Z",
-   "value": 0.760714309583109
+   "time_utc": "2026-12-03T20:41:00Z",
+   "value": 0.743921621331347
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-02T21:15:01Z",
-   "value": 18.38
+   "time_utc": "2026-12-03T20:41:01Z",
+   "value": 18.66
   },
   "junk_bond_demand": {
-   "score": 3.6,
-   "rating": "extreme fear",
-   "time_utc": "2026-12-02T21:10:00Z",
-   "value": 1.3319566429810101
+   "score": 30.4,
+   "rating": "fear",
+   "time_utc": "2026-12-03T20:41:01Z",
+   "value": 1.24657404476082
   },
   "safe_haven_demand": {
-   "score": 26.8,
-   "rating": "fear",
-   "time_utc": "2026-12-02T20:59:56Z",
-   "value": -2.28539371989103
+   "score": 84,
+   "rating": "extreme greed",
+   "time_utc": "2026-12-03T20:55:50Z",
+   "value": 2.4683282272454
   }
  },
  "source": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"

@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-03 06:15",
+ "tv_fetched_at_taipei": "2026-12-04 04:58",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -72,8 +72,8 @@
    "rating": {
     "all": "賣出",
     "ma": "賣出",
-    "osc": "中立",
-    "all_value": -0.17878787878787877
+    "osc": "賣出",
+    "all_value": -0.1575757575757576
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 18.9 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
@@ -128,10 +128,10 @@
    "close": 151.72,
    "change_pct": -3.159506112719468,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.4
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 44.3 > 25，空方主導）",
@@ -178,7 +178,7 @@
    },
    "last_date": "2026-12-02",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 149.65 ≠ 151.72（可能是盤中數字）；SMA20 不一致"
   },
   "TSLA": {
    "code": "TSLA",
@@ -188,8 +188,8 @@
    "rating": {
     "all": "買進",
     "ma": "強力買進",
-    "osc": "中立",
-    "all_value": 0.35454545454545455
+    "osc": "賣出",
+    "all_value": 0.3090909090909091
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 10.8 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
@@ -197,6 +197,7 @@
    "contradictions": [
     "綜合評分買進，但 ADX 10.8 < 20 → 沒有趨勢支撐，突破容易失敗",
     "綜合評分買進，但 StochRSI 100.0、W%R -3.9 超買 → 短線過熱，追高風險高",
+    "均線評分強力買進、振盪評分賣出 → 趨勢與動能方向相反",
     "中長均線都在下方，唯獨 Hull(9) 429.01 在現價之上 → 最快的均線先轉弱，常是回檔第一個訊號"
    ],
    "support": [
@@ -246,17 +247,16 @@
    "close": 139.87,
    "change_pct": 1.7236363636363716,
    "rating": {
-    "all": "買進",
+    "all": "中立",
     "ma": "買進",
     "osc": "中立",
-    "all_value": 0.1083916083916084
+    "all_value": 0.03146853146853147
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 16.5 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "站上 6/10 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA200、SMA200）",
    "contradictions": [
-    "綜合評分買進，但 ADX 16.5 < 20 → 沒有趨勢支撐，突破容易失敗",
-    "綜合評分買進，但 StochRSI 93.1 超買 → 短線過熱，追高風險高"
+    "訊號一致"
    ],
    "support": [
     {
@@ -305,16 +305,16 @@
    "close": 350.95,
    "change_pct": -0.0683397704199451,
    "rating": {
-    "all": "買進",
-    "ma": "買進",
-    "osc": "中立",
-    "all_value": 0.24545454545454548
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 11.7 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "站上 9/12 條（EMA20、EMA30、SMA30、EMA50、SMA50、EMA100、SMA100、EMA200、SMA200）；中長均線之上但短均線失守，短線轉弱",
    "contradictions": [
-    "綜合評分買進，但 ADX 11.7 < 20 → 沒有趨勢支撐，突破容易失敗"
+    "訊號一致"
    ],
    "support": [
     {
@@ -355,7 +355,7 @@
    },
    "last_date": "2026-12-02",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 345.82 ≠ 350.95（可能是盤中數字）"
   },
   "IAUM": {
    "code": "IAUM",
@@ -363,10 +363,10 @@
    "close": 36.49,
    "change_pct": 1.4738624277557344,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.3787878787878788
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 32.8 > 25，空方主導）",
@@ -413,7 +413,7 @@
    },
    "last_date": "2026-12-02",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 37.34 ≠ 36.49（可能是盤中數字）"
   },
   "ARKK": {
    "code": "ARKK",
@@ -421,10 +421,10 @@
    "close": 74.79,
    "change_pct": 1.3277367210699165,
    "rating": {
-    "all": "中立",
+    "all": "賣出",
     "ma": "賣出",
     "osc": "中立",
-    "all_value": -0.02121212121212121
+    "all_value": -0.13333333333333333
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 33.7 > 25，空方主導）",
@@ -479,10 +479,10 @@
    "close": 105.88,
    "change_pct": -0.01888718186091598,
    "rating": {
-    "all": "中立",
-    "ma": "賣出",
-    "osc": "中立",
-    "all_value": -0.08787878787878788
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 37.9 > 25，空方主導）",
@@ -529,7 +529,7 @@
    },
    "last_date": "2026-12-02",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 106.98 ≠ 105.88（可能是盤中數字）"
   },
   "ARKX": {
    "code": "ARKX",
@@ -537,10 +537,10 @@
    "close": 28.26,
    "change_pct": 0.0353982300884903,
    "rating": {
-    "all": "中立",
-    "ma": "賣出",
-    "osc": "中立",
-    "all_value": -0.08787878787878788
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 37.2 > 25，空方主導）",
@@ -587,29 +587,29 @@
    },
    "last_date": "2026-12-02",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 28.66 ≠ 28.26（可能是盤中數字）"
   },
   "009816": {
    "code": "009816",
    "tv_symbol": null,
-   "close": 14.27,
-   "change_pct": -0.9027777777777857,
+   "close": 14.52,
+   "change_pct": 1.7519271198318087,
    "rating": {
     "all": "中立",
-    "ma": "賣出",
+    "ma": "中立",
     "osc": "中立",
-    "all_value": -0.07692307692307693
+    "all_value": 0
    },
    "one_line": "空方趨勢成立，不宜接刀",
-   "structure": "有趨勢（ADX 33.8 > 25，空方主導）",
-   "position": "站上 4/10 條（EMA10、SMA10、EMA20、SMA20）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA200、SMA200）",
+   "structure": "有趨勢（ADX 32.4 > 25，空方主導）",
+   "position": "站上 6/12 條（EMA10、SMA10、EMA20、SMA20、EMA200、SMA200）；長短均線交錯",
    "contradictions": [
     "訊號一致"
    ],
    "support": [
     {
      "name": "EMA20",
-     "price": 14.26
+     "price": 14.29
     },
     {
      "name": "SMA20",
@@ -618,12 +618,12 @@
    ],
    "resistance": [
     {
-     "name": "Hull(9)",
-     "price": 14.42
+     "name": "EMA30",
+     "price": 14.54
     },
     {
-     "name": "EMA30",
-     "price": 14.55
+     "name": "Hull(9)",
+     "price": 14.58
     }
    ],
    "pivot_m": {
@@ -632,56 +632,56 @@
     "S1": 12.543333333333335
    },
    "osc": {
-    "RSI": 48.02731928124276,
+    "RSI": 50.49716181339562,
     "StochRSI": 98.39527720201266,
-    "W%R": -41.08280254777072,
-    "ADX": 33.805558687440815,
-    "+DI": 28.651928841550244,
-    "-DI": 38.32395489094782,
+    "W%R": -22.222222222222214,
+    "ADX": 32.422380049160395,
+    "+DI": 27.419412930952724,
+    "-DI": 36.67537882399849,
     "MACD": null,
     "MACD_signal": null,
     "CCI": null,
-    "ATR": 0.5818367951755341
+    "ATR": 0.5645627383772817
    },
-   "last_date": "2026-12-02",
-   "rows": 199,
+   "last_date": "2026-12-03",
+   "rows": 200,
    "rating_skipped": null
   },
   "00981A": {
    "code": "00981A",
    "tv_symbol": null,
-   "close": 22.9,
-   "change_pct": -2.470187393526413,
+   "close": 24.15,
+   "change_pct": 5.458515283842802,
    "rating": {
-    "all": "賣出",
-    "ma": "賣出",
+    "all": "中立",
+    "ma": "買進",
     "osc": "中立",
-    "all_value": -0.2
+    "all_value": 0.06666666666666667
    },
    "one_line": "空方趨勢成立，不宜接刀",
-   "structure": "有趨勢（ADX 34.8 > 25，空方主導）",
-   "position": "站上 3/12 條（EMA10、SMA10、SMA20）；只站上短均線，屬反彈，不是翻多",
+   "structure": "有趨勢（ADX 33.3 > 25，空方主導）",
+   "position": "站上 6/12 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30）；只站上短均線，屬反彈，不是翻多",
    "contradictions": [
     "訊號一致"
    ],
    "support": [
     {
-     "name": "月 Pivot",
-     "price": 22.7
+     "name": "Hull(9)",
+     "price": 24.0
     },
     {
-     "name": "SMA20",
-     "price": 22.31
+     "name": "EMA30",
+     "price": 23.92
     }
    ],
    "resistance": [
     {
-     "name": "EMA20",
-     "price": 22.97
+     "name": "EMA200",
+     "price": 25.18
     },
     {
-     "name": "Hull(9)",
-     "price": 23.55
+     "name": "EMA50",
+     "price": 25.25
     }
    ],
    "pivot_m": {
@@ -690,56 +690,56 @@
     "S1": 18.5
    },
    "osc": {
-    "RSI": 47.34967286036094,
-    "StochRSI": 97.10172265826868,
-    "W%R": -36.461126005361955,
-    "ADX": 34.79316848165279,
-    "+DI": 25.280881390897054,
-    "-DI": 33.89884742334163,
+    "RSI": 51.69411166966971,
+    "StochRSI": 97.10172265826867,
+    "W%R": -1.15511551155116,
+    "ADX": 33.348110838633104,
+    "+DI": 23.72529181263396,
+    "-DI": 31.81297498276016,
     "MACD": null,
     "MACD_signal": null,
     "CCI": null,
-    "ATR": 1.466503820020628
+    "ATR": 1.4510392614477259
    },
-   "last_date": "2026-12-02",
-   "rows": 372,
+   "last_date": "2026-12-03",
+   "rows": 373,
    "rating_skipped": null
   },
   "00411A": {
    "code": "00411A",
    "tv_symbol": null,
-   "close": 8.82,
-   "change_pct": 0.8000000000000007,
+   "close": 9.21,
+   "change_pct": 4.421768707483009,
    "rating": {
     "all": "買進",
-    "ma": "買進",
+    "ma": "強力買進",
     "osc": "買進",
-    "all_value": 0.18181818181818182
+    "all_value": 0.36363636363636365
    },
    "one_line": "趨勢不明，等方向確認",
-   "structure": "趨勢不明（ADX 23.5，介於 20～25）",
-   "position": "站上 4/8 條（EMA10、SMA10、EMA20、SMA20）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA100、SMA100、EMA200、SMA200）",
+   "structure": "趨勢不明（ADX 22.7，介於 20～25）",
+   "position": "站上 6/8 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA100、SMA100、EMA200、SMA200）",
    "contradictions": [
-    "綜合評分買進，但 StochRSI 93.5 超買 → 短線過熱，追高風險高"
+    "綜合評分買進，但 StochRSI 100.0、W%R -1.5 超買 → 短線過熱，追高風險高"
    ],
    "support": [
     {
-     "name": "EMA20",
-     "price": 8.74
+     "name": "Hull(9)",
+     "price": 9.02
     },
     {
-     "name": "Hull(9)",
-     "price": 8.73
+     "name": "SMA30",
+     "price": 9.0
     }
    ],
    "resistance": [
     {
-     "name": "EMA30",
-     "price": 8.95
+     "name": "EMA50",
+     "price": 9.32
     },
     {
-     "name": "SMA30",
-     "price": 9.02
+     "name": "月 R1",
+     "price": 9.43
     }
    ],
    "pivot_m": {
@@ -748,56 +748,56 @@
     "S1": 7.720000000000001
    },
    "osc": {
-    "RSI": 48.56810222148983,
-    "StochRSI": 93.49729253586874,
-    "W%R": -41.29032258064518,
-    "ADX": 23.54565096011216,
-    "+DI": 40.122373768122344,
-    "-DI": 37.01233939878594,
+    "RSI": 54.82245595186452,
+    "StochRSI": 100.0,
+    "W%R": -1.5151515151514825,
+    "ADX": 22.68732418243806,
+    "+DI": 42.44578496574251,
+    "-DI": 33.670303251618684,
     "MACD": null,
     "MACD_signal": null,
     "CCI": null,
-    "ATR": 0.31774329101425164
+    "ATR": 0.3243330559418051
    },
-   "last_date": "2026-12-02",
-   "rows": 66,
+   "last_date": "2026-12-03",
+   "rows": 67,
    "rating_skipped": null
   },
   "0050": {
    "code": "0050",
    "tv_symbol": null,
-   "close": 97.3,
-   "change_pct": -0.6128702757916327,
+   "close": 99.2,
+   "change_pct": 1.9527235354573458,
    "rating": {
-    "all": "中立",
-    "ma": "中立",
+    "all": "買進",
+    "ma": "買進",
     "osc": "中立",
-    "all_value": 0
+    "all_value": 0.17878787878787877
    },
    "one_line": "空方趨勢成立，不宜接刀",
-   "structure": "有趨勢（ADX 33.0 > 25，空方主導）",
-   "position": "站上 5/12 條（EMA10、SMA10、EMA20、SMA20、SMA200）；長短均線交錯",
+   "structure": "有趨勢（ADX 31.6 > 25，空方主導）",
+   "position": "站上 7/12 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30、SMA200）；長短均線交錯",
    "contradictions": [
-    "訊號一致"
+    "綜合評分買進，但 StochRSI 98.9 超買 → 短線過熱，追高風險高"
    ],
    "support": [
     {
-     "name": "SMA200",
-     "price": 96.92
+     "name": "SMA30",
+     "price": 98.31
     },
     {
-     "name": "EMA20",
-     "price": 96.3
+     "name": "EMA30",
+     "price": 98.24
     }
    ],
    "resistance": [
     {
-     "name": "EMA30",
-     "price": 98.17
+     "name": "Hull(9)",
+     "price": 99.55
     },
     {
-     "name": "Hull(9)",
-     "price": 98.29
+     "name": "EMA200",
+     "price": 100.15
     }
    ],
    "pivot_m": {
@@ -806,56 +806,56 @@
     "S1": 85.45
    },
    "osc": {
-    "RSI": 49.51683609434223,
-    "StochRSI": 98.92378001064752,
-    "W%R": -33.97129186602874,
-    "ADX": 33.00661696836711,
-    "+DI": 29.399806346681434,
-    "-DI": 38.04498053755717,
+    "RSI": 52.09674458516081,
+    "StochRSI": 98.92378001064753,
+    "W%R": -12.534818941504176,
+    "ADX": 31.564583638993895,
+    "+DI": 28.120309453968837,
+    "-DI": 36.38924057086823,
     "MACD": null,
     "MACD_signal": null,
     "CCI": null,
-    "ATR": 4.057408638439122
+    "ATR": 3.939022307122042
    },
-   "last_date": "2026-12-02",
-   "rows": 459,
+   "last_date": "2026-12-03",
+   "rows": 460,
    "rating_skipped": null
   },
   "2330": {
    "code": "2330",
    "tv_symbol": null,
-   "close": 2310.0,
-   "change_pct": 1.3157894736842035,
+   "close": 2315.0,
+   "change_pct": 0.21645021645022577,
    "rating": {
     "all": "買進",
-    "ma": "買進",
-    "osc": "買進",
-    "all_value": 0.2909090909090909
+    "ma": "強力買進",
+    "osc": "中立",
+    "all_value": 0.31212121212121213
    },
    "one_line": "空方趨勢成立，不宜接刀",
-   "structure": "有趨勢（ADX 28.8 > 25，空方主導）",
-   "position": "站上 9/12 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30、EMA50、EMA200、SMA200）；長短均線交錯",
+   "structure": "有趨勢（ADX 27.5 > 25，空方主導）",
+   "position": "站上 10/12 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30、EMA50、EMA100、EMA200、SMA200）；長短均線交錯",
    "contradictions": [
-    "綜合評分買進，但 StochRSI 99.4 超買 → 短線過熱，追高風險高"
+    "綜合評分買進，但 StochRSI 100.0、W%R -9.2 超買 → 短線過熱，追高風險高"
    ],
    "support": [
     {
-     "name": "EMA50",
-     "price": 2303.41
+     "name": "EMA100",
+     "price": 2312.92
     },
     {
-     "name": "SMA30",
-     "price": 2265.0
+     "name": "EMA50",
+     "price": 2303.86
     }
    ],
    "resistance": [
     {
      "name": "Hull(9)",
-     "price": 2310.94
+     "price": 2339.22
     },
     {
-     "name": "EMA100",
-     "price": 2312.88
+     "name": "SMA50",
+     "price": 2354.0
     }
    ],
    "pivot_m": {
@@ -864,19 +864,19 @@
     "S1": 2035.0
    },
    "osc": {
-    "RSI": 53.96881486021427,
-    "StochRSI": 99.3528229512204,
-    "W%R": -19.047619047619047,
-    "ADX": 28.82600807376109,
-    "+DI": 29.08609544569646,
-    "-DI": 35.320453531061865,
+    "RSI": 54.301735142260995,
+    "StochRSI": 100.0,
+    "W%R": -9.210526315789474,
+    "ADX": 27.45841434758851,
+    "+DI": 27.870549636342382,
+    "-DI": 33.84436577791793,
     "MACD": null,
     "MACD_signal": null,
     "CCI": null,
-    "ATR": 88.18624592618266
+    "ATR": 85.45865693145534
    },
-   "last_date": "2026-12-02",
-   "rows": 464,
+   "last_date": "2026-12-03",
+   "rows": 465,
    "rating_skipped": null
   }
  }
