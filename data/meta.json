@@ -776,38 +776,38 @@
    "source": "統一投信 ezmoney"
   },
   "news/headlines": {
-   "status": "partial",
+   "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-03 21:00",
-   "items": 2874,
+   "last": "2026-12-04 08:20",
+   "items": 2802,
    "by_tier": {
-    "2": 2446,
-    "4": 400,
-    "3": 13,
-    "1": 15
+    "4": 408,
+    "2": 2367,
+    "1": 14,
+    "3": 13
    },
-   "feeds_ok": "48/50",
-   "errors": 2,
-   "url_ok": 1231,
-   "url_total": 1237,
-   "time_suspect_detected": 16,
-   "time_fixed": 16,
-   "time_removed": 0
+   "feeds_ok": "50/50",
+   "errors": 0,
+   "url_ok": 1069,
+   "url_total": 1074,
+   "time_suspect_detected": 19,
+   "time_fixed": 18,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-02",
-   "checked_at_taipei": "2026-12-03 21:00",
+   "checked_at_taipei": "2026-12-04 08:20",
    "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-03 20:01",
-   "items": 466,
+   "last": "2026-12-04 08:03",
+   "items": 475,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-03 21:00"
+   "checked_at_taipei": "2026-12-04 08:20"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -859,22 +859,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-03 21:00",
+   "last": "2026-12-04 08:20",
    "days_available": 30,
    "rising_topic": "merger",
    "rising_terms": [
-    "build",
-    "grok",
-    "testimony",
     "encryption",
-    "lawyer"
+    "加密",
+    "比特",
+    "特幣",
+    "testimony"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-03 21:00",
+   "checked_at_taipei": "2026-12-04 08:20",
    "items": 10
   }
  },
@@ -884,7 +884,7 @@
  "us_cutoff_ny": "2026-12-03",
  "tw_cutoff_taipei": "2026-12-03",
  "summary": {
-  "ok": 61,
+  "ok": 62,
   "stale": 1,
   "fail": 0
  },
