@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-04 06:15",
+ "generated_at_taipei": "2026-12-05 06:15",
  "source": "Yahoo chart API events=div（range=5y）",
  "symbols": {
   "VOO": {
@@ -225,8 +225,8 @@
      "cash": 0.25
     }
    ],
-   "ttm_cash": 0.77,
-   "ttm_count": 5,
+   "ttm_cash": 0.76,
+   "ttm_count": 4,
    "last": {
     "ex_date": "2026-12-02",
     "cash": 0.25
