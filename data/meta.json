@@ -778,36 +778,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-04 13:40",
-   "items": 2792,
+   "last": "2026-12-04 16:30",
+   "items": 2783,
    "by_tier": {
-    "4": 402,
-    "2": 2361,
-    "1": 16,
-    "3": 13
+    "2": 2343,
+    "4": 409,
+    "1": 17,
+    "3": 14
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1169,
-   "url_total": 1170,
-   "time_suspect_detected": 29,
-   "time_fixed": 29,
+   "url_ok": 1213,
+   "url_total": 1230,
+   "time_suspect_detected": 8,
+   "time_fixed": 8,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-02",
-   "checked_at_taipei": "2026-12-04 13:40",
+   "checked_at_taipei": "2026-12-04 16:30",
    "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-04 13:11",
-   "items": 471,
+   "last": "2026-12-04 15:59",
+   "items": 457,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-04 13:40"
+   "checked_at_taipei": "2026-12-04 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -859,14 +859,14 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-04 13:40",
+   "last": "2026-12-04 16:30",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
     "join",
-    "聽證會",
-    "nasdaq-100",
     "hearing",
+    "nasdaq-100",
+    "聽證會",
     "encryption"
    ]
   },
@@ -874,7 +874,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-04 13:40",
+   "checked_at_taipei": "2026-12-04 16:30",
    "items": 10
   }
  },
