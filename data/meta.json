@@ -845,16 +845,16 @@
    "last_trend_pct": 147.5,
    "last_dev_sigma": 1.67,
    "last_dev_sigma_expanding": 1.67,
-   "last_release": "2026-09-11",
+   "last_release": "2026-09-28",
    "last_initial_ratio_pct": null,
    "last_first_seen_taipei": null,
    "new_quarters": [],
-   "gdp_last": "2026Q2",
+   "gdp_last": "2026Q3",
    "equity_last": "2026Q2",
    "trend": "1951Q4～2026Q2 ln(比率) 對數線性：每年 +1.77%，殘差標準差 0.328",
    "frequency": "季；Fed Z.1 約季末後 10 週發布（1996Q2 起 64～107 天，中位數 71）",
    "revised": "主欄位是最新修正值；initial_* 是該季第一次出現時的值（2026Q3 起）",
-   "checked_at_taipei": "2026-10-29 16:38"
+   "checked_at_taipei": "2026-12-05 17:43"
   },
   "news/topics": {
    "status": "ok",
