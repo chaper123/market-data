@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-08 11:10",
-   "items": 1926,
+   "last": "2026-12-08 13:40",
+   "items": 2004,
    "by_tier": {
-    "4": 408,
-    "2": 1501,
+    "4": 406,
+    "2": 1581,
     "3": 9,
     "1": 8
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1176,
-   "url_total": 1185,
-   "time_suspect_detected": 30,
-   "time_fixed": 30,
-   "time_removed": 0
+   "url_ok": 1257,
+   "url_total": 1257,
+   "time_suspect_detected": 26,
+   "time_fixed": 25,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-05",
-   "checked_at_taipei": "2026-12-08 11:10",
+   "checked_at_taipei": "2026-12-08 13:40",
    "items": 2
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-08 09:41",
-   "items": 215,
+   "last": "2026-12-08 13:27",
+   "items": 245,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-08 11:10"
+   "checked_at_taipei": "2026-12-08 13:40"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,22 +865,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-08 11:10",
+   "last": "2026-12-08 13:40",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
-    "零股",
     "副署",
     "talks",
-    "decision",
-    "不副"
+    "不副",
+    "零股",
+    "tesla-spacex"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-08 11:10",
+   "checked_at_taipei": "2026-12-08 13:40",
    "items": 10
   }
  },
