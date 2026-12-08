@@ -782,38 +782,38 @@
    "source": "統一投信 ezmoney"
   },
   "news/headlines": {
-   "status": "ok",
+   "status": "partial",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-08 13:40",
-   "items": 2004,
+   "last": "2026-12-08 16:30",
+   "items": 2077,
    "by_tier": {
-    "4": 406,
-    "2": 1581,
-    "3": 9,
-    "1": 8
+    "2": 1652,
+    "4": 408,
+    "3": 10,
+    "1": 7
    },
-   "feeds_ok": "50/50",
-   "errors": 0,
-   "url_ok": 1257,
-   "url_total": 1257,
-   "time_suspect_detected": 26,
-   "time_fixed": 25,
-   "time_removed": 1
+   "feeds_ok": "49/50",
+   "errors": 1,
+   "url_ok": 1309,
+   "url_total": 1309,
+   "time_suspect_detected": 12,
+   "time_fixed": 12,
+   "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-05",
-   "checked_at_taipei": "2026-12-08 13:40",
+   "checked_at_taipei": "2026-12-08 16:30",
    "items": 2
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-08 13:27",
-   "items": 245,
+   "last": "2026-12-08 16:05",
+   "items": 258,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-08 13:40"
+   "checked_at_taipei": "2026-12-08 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,14 +865,14 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-08 13:40",
+   "last": "2026-12-08 16:30",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
-    "副署",
     "talks",
+    "副署",
     "不副",
-    "零股",
+    "merger",
     "tesla-spacex"
    ]
   },
@@ -880,7 +880,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-08 13:40",
+   "checked_at_taipei": "2026-12-08 16:30",
    "items": 10
   }
  },
@@ -890,7 +890,7 @@
  "us_cutoff_ny": "2026-12-07",
  "tw_cutoff_taipei": "2026-12-07",
  "summary": {
-  "ok": 62,
+  "ok": 61,
   "stale": 1,
   "fail": 0
  },
