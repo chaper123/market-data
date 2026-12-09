@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-08 21:00",
-   "items": 2188,
+   "last": "2026-12-09 08:20",
+   "items": 2385,
    "by_tier": {
-    "4": 412,
-    "2": 1757,
-    "1": 9,
-    "3": 10
+    "4": 419,
+    "2": 1942,
+    "3": 16,
+    "1": 8
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1356,
-   "url_total": 1359,
-   "time_suspect_detected": 21,
+   "url_ok": 1099,
+   "url_total": 1117,
+   "time_suspect_detected": 22,
    "time_fixed": 21,
-   "time_removed": 0
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-05",
-   "checked_at_taipei": "2026-12-08 21:00",
-   "items": 2
+   "checked_at_taipei": "2026-12-09 08:20",
+   "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-08 19:23",
-   "items": 284,
+   "last": "2026-12-09 07:57",
+   "items": 323,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-08 21:00"
+   "checked_at_taipei": "2026-12-09 08:20"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,22 +865,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-08 21:00",
+   "last": "2026-12-09 08:20",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
+    "decision",
     "tesla-spacex",
-    "delay",
-    "副署",
     "不副",
-    "decision"
+    "副署",
+    "smuggling"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-08 21:00",
+   "checked_at_taipei": "2026-12-09 08:20",
    "items": 10
   }
  },
