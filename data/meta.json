@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-09 13:40",
-   "items": 2552,
+   "last": "2026-12-09 16:30",
+   "items": 2625,
    "by_tier": {
-    "4": 411,
-    "2": 2118,
+    "4": 409,
+    "2": 2193,
     "3": 16,
     "1": 7
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1209,
-   "url_total": 1221,
-   "time_suspect_detected": 26,
-   "time_fixed": 23,
-   "time_removed": 3
+   "url_ok": 1258,
+   "url_total": 1258,
+   "time_suspect_detected": 13,
+   "time_fixed": 13,
+   "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-05",
-   "checked_at_taipei": "2026-12-09 13:40",
+   "checked_at_taipei": "2026-12-09 16:30",
    "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-09 12:39",
-   "items": 364,
+   "last": "2026-12-09 14:35",
+   "items": 370,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-09 13:40"
+   "checked_at_taipei": "2026-12-09 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,22 +865,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-09 13:40",
+   "last": "2026-12-09 16:30",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
     "decision",
-    "破解",
-    "smuggling",
     "台股量",
-    "決策"
+    "破解",
+    "fomc",
+    "smuggling"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-09 13:40",
+   "checked_at_taipei": "2026-12-09 16:30",
    "items": 10
   }
  },
