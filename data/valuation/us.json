@@ -1,39 +1,39 @@
 {
- "fetched_at_taipei": "2026-12-09 06:15",
+ "fetched_at_taipei": "2026-12-10 06:15",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
    "kind": "etf",
-   "fwd_pe": 16.99,
+   "fwd_pe": 17.04,
    "peg": null,
-   "pe": 21.65,
-   "price": 665.88,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "pe": 21.68,
+   "price": 666.08,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/etf/voo/",
-   "implied_eps": 30.7566,
+   "implied_eps": 30.7232,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 22.36,
-    "eps_change_pct": 1.23
+    "ref_date": "2026-12-02",
+    "ref_ratio": 22.32,
+    "eps_change_pct": 0.74
    }
   },
   "GOOGL": {
    "kind": "stock",
-   "fwd_pe": 20.71,
-   "peg": 1.2,
-   "pe": 14.88,
-   "price": 284.55,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "fwd_pe": 20.56,
+   "peg": 1.19,
+   "pe": 14.77,
+   "price": 282.54,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/googl/statistics/",
-   "implied_eps": 13.7397,
+   "implied_eps": 13.7422,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 21.8,
-    "eps_change_pct": -0.15
+    "ref_date": "2026-12-02",
+    "ref_ratio": 21.22,
+    "eps_change_pct": -0.01
    },
    "earnings_dates": [
     "2027-02-03"
@@ -42,19 +42,19 @@
   },
   "NVDA": {
    "kind": "stock",
-   "fwd_pe": 9.02,
+   "fwd_pe": 9.0,
    "peg": 0.19,
-   "pe": 13.95,
-   "price": 129.86,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "pe": 14.27,
+   "price": 132.82,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/nvda/statistics/",
-   "implied_eps": 14.3969,
+   "implied_eps": 14.7578,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 10.79,
-    "eps_change_pct": -0.9
+    "ref_date": "2026-12-02",
+    "ref_ratio": 10.47,
+    "eps_change_pct": 1.76
    },
    "earnings_dates": [
     "2027-02-24"
@@ -63,19 +63,19 @@
   },
   "TSLA": {
    "kind": "stock",
-   "fwd_pe": 171.49,
-   "peg": 5.03,
-   "pe": 400.69,
-   "price": 364.7,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "fwd_pe": 164.22,
+   "peg": 4.99,
+   "pe": 383.46,
+   "price": 349.02,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/tsla/statistics/",
-   "implied_eps": 2.1267,
+   "implied_eps": 2.1253,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 198.49,
-    "eps_change_pct": -0.26
+    "ref_date": "2026-12-02",
+    "ref_ratio": 197.83,
+    "eps_change_pct": -0.34
    },
    "earnings_dates": [
     "2027-01-27"
@@ -84,19 +84,19 @@
   },
   "SPCX": {
    "kind": "stock",
-   "fwd_pe": 43.53,
+   "fwd_pe": 44.46,
    "peg": null,
    "pe": null,
-   "price": 135.125,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "price": 137.98,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/spcx/statistics/",
-   "implied_eps": 3.1042,
+   "implied_eps": 3.1035,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 45.51,
-    "eps_change_pct": 2.74
+    "ref_date": "2026-12-02",
+    "ref_ratio": 45.76,
+    "eps_change_pct": 2.69
    },
    "earnings_dates": [
     "2027-02-09"
@@ -105,19 +105,19 @@
   },
   "AAPL": {
    "kind": "stock",
-   "fwd_pe": 37.6,
-   "peg": 4.37,
-   "pe": 39.43,
-   "price": 354.05,
-   "price_date": "2026-12-08",
-   "price_time": "Dec 8, 2026, 4:00 PM EST",
+   "fwd_pe": 37.41,
+   "peg": 4.25,
+   "pe": 39.23,
+   "price": 352.27,
+   "price_date": "2026-12-09",
+   "price_time": "Dec 9, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/aapl/statistics/",
-   "implied_eps": 9.4162,
+   "implied_eps": 9.4165,
    "week": {
-    "ref_date": "2026-12-01",
-    "ref_ratio": 37.28,
-    "eps_change_pct": -0.04
+    "ref_date": "2026-12-02",
+    "ref_ratio": 37.37,
+    "eps_change_pct": -0.05
    },
    "earnings_dates": [
     "2027-01-28"
