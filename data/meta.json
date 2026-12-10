@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-10 08:20",
-   "items": 2848,
+   "last": "2026-12-10 11:10",
+   "items": 2849,
    "by_tier": {
-    "4": 419,
-    "2": 2403,
-    "3": 17,
-    "1": 9
+    "4": 414,
+    "2": 2408,
+    "1": 11,
+    "3": 16
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1146,
-   "url_total": 1148,
-   "time_suspect_detected": 19,
-   "time_fixed": 19,
+   "url_ok": 1185,
+   "url_total": 1187,
+   "time_suspect_detected": 31,
+   "time_fixed": 31,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-10",
-   "checked_at_taipei": "2026-12-10 08:20",
+   "checked_at_taipei": "2026-12-10 11:10",
    "items": 3
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-10 08:00",
-   "items": 416,
+   "last": "2026-12-10 09:48",
+   "items": 412,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-10 08:20"
+   "checked_at_taipei": "2026-12-10 11:10"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,14 +865,14 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-10 08:20",
+   "last": "2026-12-10 11:10",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
     "張忠",
     "忠謀",
-    "準會",
-    "聯準",
+    "填息",
+    "秒填",
     "矽盾"
    ]
   },
@@ -880,7 +880,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-10 08:20",
+   "checked_at_taipei": "2026-12-10 11:10",
    "items": 10
   }
  },
