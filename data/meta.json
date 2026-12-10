@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-10 16:30",
-   "items": 2841,
+   "last": "2026-12-10 21:00",
+   "items": 2786,
    "by_tier": {
-    "2": 2406,
-    "4": 410,
-    "1": 13,
+    "4": 403,
+    "2": 2357,
+    "1": 14,
     "3": 12
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1329,
-   "url_total": 1329,
+   "url_ok": 1323,
+   "url_total": 1331,
    "time_suspect_detected": 16,
-   "time_fixed": 16,
-   "time_removed": 0
+   "time_fixed": 15,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-10",
-   "checked_at_taipei": "2026-12-10 16:30",
+   "checked_at_taipei": "2026-12-10 21:00",
    "items": 3
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-10 15:57",
-   "items": 427,
+   "last": "2026-12-10 20:32",
+   "items": 426,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-10 16:30"
+   "checked_at_taipei": "2026-12-10 21:00"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,7 +865,7 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-10 16:30",
+   "last": "2026-12-10 21:00",
    "days_available": 30,
    "rising_topic": "jobs",
    "rising_terms": [
@@ -880,7 +880,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-10 16:30",
+   "checked_at_taipei": "2026-12-10 21:00",
    "items": 10
   }
  },
