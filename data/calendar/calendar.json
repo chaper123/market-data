@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-11 06:15",
+ "generated_at_taipei": "2026-12-11 17:08",
  "tw_market": {
   "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "entries": [
@@ -287,7 +287,7 @@
  ],
  "earnings": {
   "source": "Yahoo quoteSummary（經 data/valuation/us.json）",
-  "fetched_at_taipei": "2026-12-11 06:15",
+  "fetched_at_taipei": "2026-12-11 17:08",
   "symbols": {
    "GOOGL": {
     "dates": [
@@ -329,5 +329,24 @@
  "cpi": {
   "status": "未取得",
   "reason": "BLS 時程頁對 GitHub 機房回 403，尚未找到替代來源"
+ },
+ "cbc": {
+  "name": "中央銀行理監事聯席會議",
+  "url": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
+  "source_title": "115年中央銀行理監事聯席會議預定日期（中央銀行新聞稿 (114)新聞發布第213號，114年12月18日發布）",
+  "checked": "2026-12-11",
+  "dates": [
+   "2026-12-17"
+  ],
+  "next": "2026-12-17",
+  "year_dates": {
+   "2026": [
+    "2026-03-19",
+    "2026-06-18",
+    "2026-09-17",
+    "2026-12-17"
+   ]
+  },
+  "note": "手動維護（config.json 的 cbc）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期"
  }
 }

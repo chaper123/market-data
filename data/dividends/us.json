@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-11 06:15",
+ "generated_at_taipei": "2026-12-11 17:08",
  "source": "Yahoo chart API events=div（range=5y）",
  "symbols": {
   "VOO": {
@@ -337,6 +337,12 @@
     "ex_date": "2026-11-12",
     "cash": 0.27
    }
+  },
+  "ANT": {
+   "events": [],
+   "ttm_cash": 0,
+   "ttm_count": 0,
+   "last": null
   }
  },
  "note": "cash 是每股美元（稅前）；ex_date 是美東日期；ttm_cash 是除息日在最近 365 天的合計。沒有配息紀錄的代號 events 是空的。Yahoo 沒有發放日與未來的除息日"

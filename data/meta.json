@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-10T22:15:17Z",
- "generated_at_taipei": "2026-12-11 06:15",
+ "generated_at_utc": "2026-12-11T09:08:50Z",
+ "generated_at_taipei": "2026-12-11 17:08",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -98,6 +98,22 @@
    "cross_check": "最後一根：2026-12-10 moneydj 341.43、yahoo 341.42999267578125 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
+  "us/ANT": {
+   "status": "ok",
+   "source": "yahoo",
+   "rows": 15,
+   "first": "2026-11-19",
+   "last": "2026-12-10",
+   "last_close": 116.2,
+   "prev_close": 118.47000122070312,
+   "history_mismatch": 0,
+   "last_bar_source": "moneydj",
+   "last_bar_votes": "2026-12-10 moneydj 116.2、yahoo 116.19999694824219 一致",
+   "last_bar_single_source": false,
+   "last_bar_referee": false,
+   "cross_check": "最後一根：2026-12-10 moneydj 116.2、yahoo 116.19999694824219 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "cross_check_ok": true
+  },
   "us/IAUM": {
    "status": "ok",
    "source": "yahoo",
@@ -165,71 +181,71 @@
   "tw/009816": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 205,
+   "rows": 206,
    "first": "2026-02-03",
-   "last": "2026-12-10",
-   "last_close": 13.42,
-   "prev_close": 13.31,
+   "last": "2026-12-11",
+   "last_close": 12.71,
+   "prev_close": 13.42,
    "last_bar_source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
    "last_bar_referee": false,
    "official_check": "2026-12-10 收盤 OpenAPI 13.42 vs FinMind 13.42",
-   "cross_check": "2026-12-10 收盤 13.42 vs cnyes 13.42（差 +0.00%）",
+   "cross_check": "2026-12-11 收盤 12.71 vs cnyes 12.71（差 +0.00%）",
    "cross_check_ok": true
   },
   "tw/00981A": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 378,
+   "rows": 379,
    "first": "2025-05-27",
-   "last": "2026-12-10",
-   "last_close": 21.58,
-   "prev_close": 21.06,
+   "last": "2026-12-11",
+   "last_close": 19.65,
+   "prev_close": 21.58,
    "last_bar_source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
    "last_bar_referee": false,
    "official_check": "2026-12-10 收盤 OpenAPI 21.58 vs FinMind 21.58",
-   "cross_check": "2026-12-10 收盤 21.58 vs cnyes 21.58（差 +0.00%）",
+   "cross_check": "2026-12-11 收盤 19.65 vs cnyes 19.65（差 +0.00%）",
    "cross_check_ok": true
   },
   "tw/00411A": {
    "status": "ok",
    "source": "FinMind（歷史）＋櫃買 OpenAPI tpex_mainboard_daily_close_quotes（最新一天）",
-   "rows": 72,
+   "rows": 73,
    "first": "2026-08-26",
-   "last": "2026-12-10",
-   "last_close": 8.94,
+   "last": "2026-12-11",
+   "last_close": 8.57,
    "prev_close": 8.94,
    "last_bar_source": "FinMind（歷史）＋櫃買 OpenAPI tpex_mainboard_daily_close_quotes（最新一天）",
    "last_bar_referee": false,
-   "official_check": "2026-12-10 收盤 OpenAPI 8.94 vs FinMind 8.94",
-   "cross_check": "2026-12-10 收盤 8.94 vs moneydj 8.94（差 +0.00%）",
+   "official_check": "2026-12-11 收盤 OpenAPI 8.57 vs FinMind 8.57",
+   "cross_check": "2026-12-11 收盤 8.57 vs moneydj 8.57（差 +0.00%）",
    "cross_check_ok": true
   },
   "tw/0050": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 465,
+   "rows": 466,
    "first": "2025-01-02",
-   "last": "2026-12-10",
-   "last_close": 91.1,
-   "prev_close": 90.45,
+   "last": "2026-12-11",
+   "last_close": 86.15,
+   "prev_close": 91.1,
    "last_bar_source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
    "last_bar_referee": false,
    "official_check": "2026-12-10 收盤 OpenAPI 91.1 vs FinMind 91.1",
-   "cross_check": "2026-12-10 收盤 91.1 vs cnyes 91.1（差 +0.00%）",
+   "cross_check": "2026-12-11 收盤 86.15 vs cnyes 86.15（差 +0.00%）",
    "cross_check_ok": true
   },
   "tw/2330": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 470,
+   "rows": 471,
    "first": "2025-01-02",
-   "last": "2026-12-10",
-   "last_close": 2110.0,
-   "prev_close": 2120.0,
+   "last": "2026-12-11",
+   "last_close": 2010.0,
+   "prev_close": 2110.0,
    "last_bar_source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
    "last_bar_referee": false,
    "official_check": "2026-12-10 收盤 OpenAPI 2110.0 vs FinMind 2110.0",
-   "cross_check": "2026-12-10 收盤 2110.0 vs cnyes 2110.0（差 +0.00%）",
+   "cross_check": "2026-12-11 收盤 2010.0 vs cnyes 2010.0（差 +0.00%）",
    "cross_check_ok": true
   },
   "tw/quotes": {
@@ -239,7 +255,7 @@
   },
   "tv/snapshot": {
    "status": "ok",
-   "symbols": 15,
+   "symbols": 16,
    "tw_bar_is_intraday": false,
    "us_bar_is_intraday": false
   },
@@ -247,9 +263,9 @@
    "status": "ok",
    "source": "Yahoo TWD=X 收盤（市場中間價，不是台銀即期賣出）",
    "rows": 518,
-   "first": "2024-12-10",
-   "last": "2026-12-10",
-   "last_rate": 33.037
+   "first": "2024-12-11",
+   "last": "2026-12-11",
+   "last_rate": 33.05
   },
   "macro/SPX": {
    "status": "ok",
@@ -281,17 +297,17 @@
    "rows": 501,
    "first": "2024-12-11",
    "last": "2026-12-10",
-   "last_close": 8794.9453125,
+   "last_close": 8794.9501953125,
    "prev_close": 9228.1396484375,
    "name": "費城半導體指數",
-   "cross_check": "2026-12-10 收盤 8794.9453125 vs cnyes 8794.945（差 +0.00%）",
+   "cross_check": "2026-12-10 收盤 8794.9501953125 vs cnyes 8794.945（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/VIX": {
    "status": "ok",
    "source": "yahoo ^VIX",
-   "rows": 505,
-   "first": "2024-12-10",
+   "rows": 504,
+   "first": "2024-12-11",
    "last": "2026-12-10",
    "last_close": 26.229999542236328,
    "prev_close": 20.729999542236328,
@@ -312,24 +328,24 @@
   "macro/DXY": {
    "status": "ok",
    "source": "yahoo DX-Y.NYB",
-   "rows": 504,
-   "first": "2024-12-10",
+   "rows": 503,
+   "first": "2024-12-11",
    "last": "2026-12-10",
    "last_close": 105.66999816894531,
    "prev_close": 104.6500015258789,
    "name": "美元指數",
    "cutoff": "2026-12-10",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
-   "cross_check": "2026-12-10 收盤 105.66999816894531 vs cnyes 105.686（差 -0.02%）",
+   "cross_check": "2026-12-10 收盤 105.66999816894531 vs cnyes 105.67（差 -0.00%）",
    "cross_check_ok": true
   },
   "macro/GOLD": {
    "status": "ok",
    "source": "yahoo GC=F",
-   "rows": 504,
-   "first": "2024-12-10",
+   "rows": 503,
+   "first": "2024-12-11",
    "last": "2026-12-10",
-   "last_close": 3705.300048828125,
+   "last_close": 3745.800048828125,
    "prev_close": 3801.800048828125,
    "name": "COMEX 黃金期貨（近月）",
    "cutoff": "2026-12-10",
@@ -339,10 +355,10 @@
   "macro/WTI": {
    "status": "ok",
    "source": "yahoo CL=F",
-   "rows": 504,
-   "first": "2024-12-10",
+   "rows": 503,
+   "first": "2024-12-11",
    "last": "2026-12-10",
-   "last_close": 81.37000274658203,
+   "last_close": 81.91000366210938,
    "prev_close": 82.01000213623047,
    "name": "WTI 原油期貨（近月）",
    "cutoff": "2026-12-10",
@@ -370,10 +386,10 @@
    "status": "ok",
    "source": "yahoo ^KS11",
    "rows": 486,
-   "first": "2024-12-10",
-   "last": "2026-12-09",
-   "last_close": 5260.8798828125,
-   "prev_close": 5328.41015625,
+   "first": "2024-12-11",
+   "last": "2026-12-10",
+   "last_close": 5351.08984375,
+   "prev_close": 5260.8798828125,
    "name": "韓國綜合指數",
    "cross_check": "無第二來源，未核對"
   },
@@ -383,23 +399,23 @@
    "rows": 299,
    "first": "2025-10-15",
    "last": "2026-12-10",
-   "last_score": 24.11,
-   "score_now": 24.11,
+   "last_score": 24.09,
+   "score_now": 24.09,
    "rating_now": "extreme fear",
-   "time_utc": "2026-12-10T21:56:29+00:00",
+   "time_utc": "2026-12-11T08:52:31+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
   "fx/usdtwd_bot_sell": {
    "status": "ok",
    "source": "FinMind TaiwanExchangeRate（台灣銀行牌告）",
-   "rows": 270,
+   "rows": 271,
    "first": "2025-11-06",
-   "last": "2026-12-10",
-   "last_rate": 33.06,
-   "last_spot_buy": 32.96,
-   "last_cash_sell": 33.28,
-   "cross_check": "2026-12-10 即期賣出 33.06 vs Yahoo 中間價 33.037（差 +0.023 元，正常 -0.3～+0.4）",
+   "last": "2026-12-11",
+   "last_rate": 33.15,
+   "last_spot_buy": 33.05,
+   "last_cash_sell": 33.37,
+   "cross_check": "2026-12-11 即期賣出 33.15 vs Yahoo 中間價 33.05（差 +0.100 元，正常 -0.3～+0.4）",
    "cross_check_ok": true
   },
   "valuation/earnings": {
@@ -420,12 +436,12 @@
    "source": "stockanalysis",
    "last": "2026-12-10",
    "price": 646.73,
-   "fwd_pe": 17.09,
+   "fwd_pe": 16.47,
    "peg": null,
-   "pe": 21.65,
+   "pe": 20.95,
    "cross_check": "2026-12-10 頁面股價 646.73 vs repo 收盤 646.73（差 +0.00%）",
    "cross_check_ok": true,
-   "week_check": "隱含 EPS 較 2026-12-03 -3.0%（超過 ±20% 要人工確認）",
+   "week_check": "隱含 EPS 較 2026-12-03 +0.3%（超過 ±20% 要人工確認）",
    "week_check_ok": true
   },
   "valuation/GOOGL": {
@@ -433,12 +449,12 @@
    "source": "stockanalysis",
    "last": "2026-12-10",
    "price": 271.98,
-   "fwd_pe": 19.78,
-   "peg": 1.18,
+   "fwd_pe": 19.79,
+   "peg": 1.13,
    "pe": 14.22,
    "cross_check": "2026-12-10 頁面股價 271.98 vs repo 收盤 271.98（差 +0.00%）",
    "cross_check_ok": true,
-   "week_check": "隱含 EPS 較 2026-12-03 +0.0%（超過 ±20% 要人工確認）",
+   "week_check": "隱含 EPS 較 2026-12-03 -0.0%（超過 ±20% 要人工確認）",
    "week_check_ok": true
   },
   "valuation/NVDA": {
@@ -447,7 +463,7 @@
    "last": "2026-12-10",
    "price": 125.57,
    "fwd_pe": 8.7,
-   "peg": 0.19,
+   "peg": 0.18,
    "pe": 13.49,
    "cross_check": "2026-12-10 頁面股價 125.57 vs repo 收盤 125.57（差 +0.00%）",
    "cross_check_ok": true,
@@ -460,7 +476,7 @@
    "last": "2026-12-10",
    "price": 347.87,
    "fwd_pe": 163.58,
-   "peg": 4.77,
+   "peg": 4.76,
    "pe": 382.2,
    "cross_check": "2026-12-10 頁面股價 347.87 vs repo 收盤 347.87（差 +0.00%）",
    "cross_check_ok": true,
@@ -472,7 +488,7 @@
    "source": "stockanalysis",
    "last": "2026-12-10",
    "price": 139.22,
-   "fwd_pe": 44.83,
+   "fwd_pe": 44.84,
    "peg": null,
    "pe": null,
    "cross_check": "2026-12-10 頁面股價 139.22 vs repo 收盤 139.22（差 +0.00%）",
@@ -486,7 +502,7 @@
    "last": "2026-12-10",
    "price": 341.43,
    "fwd_pe": 36.27,
-   "peg": 4.23,
+   "peg": 4.1,
    "pe": 38.02,
    "cross_check": "2026-12-10 頁面股價 341.43 vs repo 收盤 341.43（差 +0.00%）",
    "cross_check_ok": true,
@@ -511,15 +527,25 @@
    "next": "2027-01-26～2027-01-27",
    "cross_check": "官方單一來源，未核對"
   },
+  "calendar/cbc": {
+   "status": "ok",
+   "source": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
+   "rows": 4,
+   "years": [
+    "2026"
+   ],
+   "last": "2026-12-17",
+   "next": "2026-12-17",
+   "checked": "2026-12-11",
+   "cross_check": "官方單一來源（新聞稿原文），手動維護"
+  },
   "chips/tw_market_insti": {
    "status": "ok",
    "source": "FinMind（證交所、櫃買資料）",
    "rows": 44,
    "first": "2026-10-07",
    "last": "2026-12-10",
-   "added": [
-    "2026-12-10"
-   ],
+   "added": [],
    "latest_foreign": -8297817641,
    "latest_total": -6913746478,
    "cross_check": "合計＝分項加總",
@@ -531,9 +557,7 @@
    "rows": 44,
    "first": "2026-10-07",
    "last": "2026-12-10",
-   "added": [
-    "2026-12-10"
-   ],
+   "added": [],
    "latest_margin_amount_k": 433403430,
    "cross_check": "單一來源，未核對"
   },
@@ -543,9 +567,7 @@
    "rows": 220,
    "first": "2026-10-07",
    "last": "2026-12-10",
-   "added": [
-    "2026-12-10"
-   ],
+   "added": [],
    "latest_total": {
     "00411A": -978609,
     "0050": -23203632,
@@ -559,24 +581,24 @@
   "index/TAIEX": {
    "status": "ok",
    "source": "證交所 OpenAPI（當月）＋FinMind（歷史）",
-   "rows": 5892,
+   "rows": 5893,
    "first": "2003-01-02",
-   "last": "2026-12-10",
-   "last_close": 38880.12,
+   "last": "2026-12-11",
+   "last_close": 36814.39,
    "official_last": "2026-12-10",
-   "finmind_last": "2026-12-10",
+   "finmind_last": "2026-12-11",
    "cross_check": "OpenAPI 與 FinMind 重疊 8 天，收盤不一致 0 天",
    "cross_check_ok": true
   },
   "index/TAIEX_TR": {
    "status": "ok",
    "source": "證交所 OpenAPI（當月）＋FinMind（歷史）",
-   "rows": 5892,
+   "rows": 5893,
    "first": "2003-01-02",
-   "last": "2026-12-10",
-   "last_close": 90043.24,
+   "last": "2026-12-11",
+   "last_close": 85259.23,
    "official_last": "2026-12-10",
-   "finmind_last": "2026-12-10",
+   "finmind_last": "2026-12-11",
    "cross_check": "OpenAPI 與 FinMind 重疊 8 天，收盤不一致 0 天",
    "cross_check_ok": true
   },
@@ -591,68 +613,94 @@
     "00981A 2026-12-16 金額未公布"
    ],
    "cross_check": "預告表 2 筆，與 FinMind 不一致 0 筆",
-   "cross_check_ok": true
+   "cross_check_ok": true,
+   "reference_price_codes": [
+    "009816",
+    "00981A"
+   ],
+   "reference_price_missing": {}
+  },
+  "dividends/tw_stock": {
+   "status": "ok",
+   "source": "FinMind TaiwanStockDividend（歷史、發放日）＋證交所 OpenAPI TWT48U_ALL（除權除息預告）＋FinMind TaiwanStockDividendResult（除息參考價）",
+   "codes": 1,
+   "events": 17,
+   "last": "2026-12-10",
+   "next": [],
+   "cross_check": "預告表 1 筆，與 FinMind 不一致 0 筆",
+   "cross_check_ok": true,
+   "reference_price_codes": [
+    "2330"
+   ],
+   "reference_price_missing": {}
   },
   "dividends/us": {
    "status": "ok",
    "source": "Yahoo chart API events=div（range=5y）",
-   "codes": 6,
+   "codes": 7,
    "events": 71,
    "last": "2026-12-07"
+  },
+  "dividends/us_extra": {
+   "status": "ok",
+   "source": "Yahoo chart API events=div（range=5y）",
+   "codes": 1,
+   "events": 21,
+   "last": "2026-12-10"
   },
   "tw_watch/0056": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 495,
+   "rows": 496,
    "first": "2024-11-27",
-   "last": "2026-12-10",
-   "last_close": 46.84,
-   "prev_close": 46.25,
+   "last": "2026-12-11",
+   "last_close": 45.0,
+   "prev_close": 46.84,
    "cross_check": "2026-12-10 收盤 OpenAPI 46.84 vs FinMind 46.84",
    "cross_check_ok": true
   },
   "tw_watch/00878": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 495,
+   "rows": 496,
    "first": "2024-11-27",
-   "last": "2026-12-10",
-   "last_close": 28.45,
-   "prev_close": 28.2,
+   "last": "2026-12-11",
+   "last_close": 27.5,
+   "prev_close": 28.45,
    "cross_check": "2026-12-10 收盤 OpenAPI 28.45 vs FinMind 28.45",
    "cross_check_ok": true
   },
   "tw_watch/00919": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 495,
+   "rows": 496,
    "first": "2024-11-27",
-   "last": "2026-12-10",
-   "last_close": 27.31,
-   "prev_close": 27.13,
+   "last": "2026-12-11",
+   "last_close": 26.49,
+   "prev_close": 27.31,
    "cross_check": "2026-12-10 收盤 OpenAPI 27.31 vs FinMind 27.31",
    "cross_check_ok": true
   },
   "tw_watch/00735": {
    "status": "ok",
    "source": "FinMind（歷史）＋證交所 OpenAPI STOCK_DAY_ALL（最新一天）",
-   "rows": 495,
+   "rows": 496,
    "first": "2024-11-27",
-   "last": "2026-12-10",
-   "last_close": 83.8,
-   "prev_close": 82.65,
+   "last": "2026-12-11",
+   "last_close": 78.05,
+   "prev_close": 83.8,
    "cross_check": "2026-12-10 收盤 OpenAPI 83.8 vs FinMind 83.8",
    "cross_check_ok": true
   },
   "tw_watch/00679B": {
    "status": "ok",
    "source": "FinMind（歷史）＋櫃買 OpenAPI tpex_mainboard_daily_close_quotes（最新一天）",
-   "rows": 495,
+   "rows": 496,
    "first": "2024-11-27",
-   "last": "2026-12-10",
-   "last_close": 26.54,
-   "prev_close": 26.35,
-   "cross_check": "2026-12-10 收盤 OpenAPI 26.54 vs FinMind 26.54",
+   "last": "2026-12-11",
+   "last_close": 26.79,
+   "prev_close": 26.54,
+   "cross_check": "2026-12-11 收盤 OpenAPI 26.79 vs FinMind 26.79",
    "cross_check_ok": true
   },
   "chips/tw_stock_margin": {
@@ -664,7 +712,7 @@
    "codes": [
     "2330"
    ],
-   "changed": 1,
+   "changed": 0,
    "cross_check": "單一來源，未核對"
   },
   "chips/tw_holders": {
@@ -689,7 +737,7 @@
    "codes": [
     "2330"
    ],
-   "changed": 1,
+   "changed": 0,
    "cross_check": "單一來源，未核對"
   },
   "candidates/universe": {
@@ -703,8 +751,8 @@
    "status": "ok",
    "source": "證交所 OpenAPI（名單、成交金額）；日線 FinMind＋證交所 OpenAPI",
    "rows": 300,
-   "first": "2025-09-15",
-   "last": "2026-12-10",
+   "first": "2025-09-16",
+   "last": "2026-12-11",
    "history_fetched": {
     "00918": "2026-12-11",
     "0052": "2026-12-11",
@@ -731,6 +779,22 @@
     "00940": "2026-12-11",
     "00757": "2026-12-11"
    }
+  },
+  "futures/tx_night": {
+   "status": "ok",
+   "source": "FinMind TaiwanFuturesDaily（TX，after_market，近月）",
+   "rows": 50,
+   "first": "2026-09-30",
+   "last": "2026-12-11",
+   "last_session_date": "2026-12-10",
+   "contract": "202612",
+   "last_close": 37695,
+   "last_change": -1273,
+   "last_change_pct": -3.27,
+   "checked_at_taipei": "2026-12-11 17:08",
+   "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
+   "cross_check_ok": true,
+   "warnings": []
   },
   "tw/nav": {
    "status": "disabled",
@@ -888,9 +952,9 @@
   "calendar tw_market: OpenAPI 沒有 2026 年的資料"
  ],
  "us_cutoff_ny": "2026-12-10",
- "tw_cutoff_taipei": "2026-12-10",
+ "tw_cutoff_taipei": "2026-12-11",
  "summary": {
-  "ok": 62,
+  "ok": 67,
   "stale": 1,
   "fail": 0
  },

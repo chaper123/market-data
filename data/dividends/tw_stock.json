@@ -1,0 +1,178 @@
+{
+ "generated_at_taipei": "2026-12-11 17:08",
+ "source": "FinMind TaiwanStockDividend（歷史、發放日）＋證交所 OpenAPI TWT48U_ALL（除權除息預告）＋FinMind TaiwanStockDividendResult（除息參考價）",
+ "since": "2022-12-11",
+ "etfs": {
+  "2330": {
+   "events": [
+    {
+     "ex_date": "2022-12-15",
+     "pay_date": "2023-01-12",
+     "cash": 2.75,
+     "year": "111年第2季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 477.75
+    },
+    {
+     "ex_date": "2023-03-16",
+     "pay_date": "2023-04-13",
+     "cash": 2.7498,
+     "year": "111年第3季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 508.25
+    },
+    {
+     "ex_date": "2023-06-15",
+     "pay_date": "2023-07-13",
+     "cash": 2.7498,
+     "year": "111年第4季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 587.25
+    },
+    {
+     "ex_date": "2023-09-14",
+     "pay_date": "2023-10-12",
+     "cash": 3.0,
+     "year": "112年第1季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 538.0
+    },
+    {
+     "ex_date": "2023-12-14",
+     "pay_date": "2024-01-11",
+     "cash": 3.0,
+     "year": "112年第2季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 574.0
+    },
+    {
+     "ex_date": "2024-03-18",
+     "pay_date": "2024-04-11",
+     "cash": 3.4998,
+     "year": "112年第3季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 749.5
+    },
+    {
+     "ex_date": "2024-06-13",
+     "pay_date": "2024-07-11",
+     "cash": 3.4998,
+     "year": "112年第4季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 905.5
+    },
+    {
+     "ex_date": "2024-09-12",
+     "pay_date": "2024-10-09",
+     "cash": 4.0001,
+     "year": "113年第1季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 896.99
+    },
+    {
+     "ex_date": "2024-12-12",
+     "pay_date": "2025-01-09",
+     "cash": 3.9996,
+     "year": "113年第2季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 1041.0
+    },
+    {
+     "ex_date": "2025-03-18",
+     "pay_date": "2025-04-10",
+     "cash": 4.5,
+     "year": "113年第3季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 965.49
+    },
+    {
+     "ex_date": "2025-06-12",
+     "pay_date": "2025-07-10",
+     "cash": 4.5,
+     "year": "113年第4季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 1060.49
+    },
+    {
+     "ex_date": "2025-09-16",
+     "pay_date": "2025-10-09",
+     "cash": 5.0,
+     "year": "114年第1季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 1249.99
+    },
+    {
+     "ex_date": "2025-12-11",
+     "pay_date": "2026-01-08",
+     "cash": 5.0,
+     "year": "114年第2季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 1499.99
+    },
+    {
+     "ex_date": "2026-03-17",
+     "pay_date": "2026-04-09",
+     "cash": 6.0,
+     "year": "114年第3季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 1838.99
+    },
+    {
+     "ex_date": "2026-06-11",
+     "pay_date": "2026-07-09",
+     "cash": 6.0,
+     "year": "114年第4季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 2248.99
+    },
+    {
+     "ex_date": "2026-09-16",
+     "pay_date": "2026-10-08",
+     "cash": 7.0,
+     "year": "115年第1季",
+     "source": "FinMind",
+     "official_checked": false,
+     "reference_price": 2377.99
+    },
+    {
+     "ex_date": "2026-12-10",
+     "pay_date": "2027-01-07",
+     "cash": 7.0,
+     "year": "115年第2季",
+     "source": "FinMind",
+     "official_checked": true,
+     "reference_price": 2112.99
+    }
+   ],
+   "ttm_cash": 26.0,
+   "ttm_count": 4,
+   "last": {
+    "ex_date": "2026-12-10",
+    "pay_date": "2027-01-07",
+    "cash": 7.0,
+    "year": "115年第2季",
+    "source": "FinMind",
+    "official_checked": true,
+    "reference_price": 2112.99
+   },
+   "next": null
+  }
+ },
+ "note": "格式同 tw_etf.json（頂層鍵仍叫 etfs，內容是個股）。cash 是每股現金（元），四捨五入到小數 4 位；reference_price 是除息參考價（元），還沒除息或查不到是 null；ttm_cash 是除息日在最近 365 天的合計",
+ "kind": "stock"
+}

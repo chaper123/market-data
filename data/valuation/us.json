@@ -1,39 +1,39 @@
 {
- "fetched_at_taipei": "2026-12-11 06:15",
+ "fetched_at_taipei": "2026-12-11 17:08",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
    "kind": "etf",
-   "fwd_pe": 17.09,
+   "fwd_pe": 16.47,
    "peg": null,
-   "pe": 21.65,
+   "pe": 20.95,
    "price": 646.73,
    "price_date": "2026-12-10",
    "price_time": "Dec 10, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/etf/voo/",
-   "implied_eps": 29.8721,
+   "implied_eps": 30.8702,
    "week": {
     "ref_date": "2026-12-03",
     "ref_ratio": 22.07,
-    "eps_change_pct": -2.97
+    "eps_change_pct": 0.27
    }
   },
   "GOOGL": {
    "kind": "stock",
-   "fwd_pe": 19.78,
-   "peg": 1.18,
+   "fwd_pe": 19.79,
+   "peg": 1.13,
    "pe": 14.22,
    "price": 271.98,
    "price_date": "2026-12-10",
    "price_time": "Dec 10, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/googl/statistics/",
-   "implied_eps": 13.7503,
+   "implied_eps": 13.7433,
    "week": {
     "ref_date": "2026-12-03",
     "ref_ratio": 21.22,
-    "eps_change_pct": 0.02
+    "eps_change_pct": -0.03
    },
    "earnings_dates": [
     "2027-02-03"
@@ -43,7 +43,7 @@
   "NVDA": {
    "kind": "stock",
    "fwd_pe": 8.7,
-   "peg": 0.19,
+   "peg": 0.18,
    "pe": 13.49,
    "price": 125.57,
    "price_date": "2026-12-10",
@@ -64,7 +64,7 @@
   "TSLA": {
    "kind": "stock",
    "fwd_pe": 163.58,
-   "peg": 4.77,
+   "peg": 4.76,
    "pe": 382.2,
    "price": 347.87,
    "price_date": "2026-12-10",
@@ -84,7 +84,7 @@
   },
   "SPCX": {
    "kind": "stock",
-   "fwd_pe": 44.83,
+   "fwd_pe": 44.84,
    "peg": null,
    "pe": null,
    "price": 139.22,
@@ -92,11 +92,11 @@
    "price_time": "Dec 10, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/spcx/statistics/",
-   "implied_eps": 3.1055,
+   "implied_eps": 3.1048,
    "week": {
     "ref_date": "2026-12-03",
     "ref_ratio": 45.92,
-    "eps_change_pct": 2.79
+    "eps_change_pct": 2.76
    },
    "earnings_dates": [
     "2027-02-09"
@@ -106,7 +106,7 @@
   "AAPL": {
    "kind": "stock",
    "fwd_pe": 36.27,
-   "peg": 4.23,
+   "peg": 4.1,
    "pe": 38.02,
    "price": 341.43,
    "price_date": "2026-12-10",

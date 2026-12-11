@@ -1,12 +1,12 @@
 {
- "fetched_at_taipei": "2026-12-11 06:15",
- "time_utc": "2026-12-10T21:56:29+00:00",
- "score": 24.11,
+ "fetched_at_taipei": "2026-12-11 17:08",
+ "time_utc": "2026-12-11T08:52:31+00:00",
+ "score": 24.09,
  "rating": "extreme fear",
- "previous_close": 28.83,
- "previous_1_week": 41.94,
- "previous_1_month": 37.37,
- "previous_1_year": 36.37,
+ "previous_close": 24.11,
+ "previous_1_week": 33.66,
+ "previous_1_month": 35.94,
+ "previous_1_year": 43.74,
  "components": {
   "market_momentum_sp500": {
    "score": 1.6,
@@ -17,31 +17,31 @@
   "stock_price_strength": {
    "score": 30.8,
    "rating": "fear",
-   "time_utc": "2026-12-10T21:56:29Z",
+   "time_utc": "2026-12-10T23:59:47Z",
    "value": -7.1960241349224106
   },
   "stock_price_breadth": {
    "score": 57.4,
    "rating": "greed",
-   "time_utc": "2026-12-10T21:56:15Z",
+   "time_utc": "2026-12-10T23:59:49Z",
    "value": 587.198418811599
   },
   "put_call_options": {
    "score": 18.8,
    "rating": "extreme fear",
-   "time_utc": "2026-12-10T21:53:10Z",
-   "value": 0.861804277401343
+   "time_utc": "2026-12-10T21:59:13Z",
+   "value": 0.861803590033939
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-10T21:15:01Z",
-   "value": 26.23
+   "time_utc": "2026-12-11T08:52:31Z",
+   "value": 27.3
   },
   "junk_bond_demand": {
-   "score": 5.6,
+   "score": 5.4,
    "rating": "extreme fear",
-   "time_utc": "2026-12-10T21:10:00Z",
+   "time_utc": "2026-12-11T01:00:00Z",
    "value": 1.3135438914314301
   },
   "safe_haven_demand": {
