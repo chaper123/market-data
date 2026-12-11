@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-11 17:08",
+ "tv_fetched_at_taipei": "2026-12-12 01:08",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -12,10 +12,10 @@
    "close": 646.73,
    "change_pct": -2.905058940874028,
    "rating": {
-    "all": "強力賣出",
-    "ma": "強力賣出",
-    "osc": "賣出",
-    "all_value": -0.603030303030303
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 30.6 > 25，空方主導）",
@@ -58,7 +58,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 651.49 ≠ 646.73（可能是盤中數字）"
   },
   "GOOGL": {
    "code": "GOOGL",
@@ -66,16 +66,16 @@
    "close": 271.98,
    "change_pct": -3.737526801710589,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.4666666666666667
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 15.9 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "12 條均線全數跌破",
    "contradictions": [
-    "綜合評分賣出，但 ADX 15.9 < 20 → 下跌也缺乏趨勢，容易在區間內反彈"
+    "訊號一致"
    ],
    "support": [
     {
@@ -112,7 +112,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 267.90 ≠ 271.98（可能是盤中數字）"
   },
   "NVDA": {
    "code": "NVDA",
@@ -120,16 +120,15 @@
    "close": 125.57,
    "change_pct": -5.458520497232932,
    "rating": {
-    "all": "強力賣出",
-    "ma": "強力賣出",
-    "osc": "賣出",
-    "all_value": -0.5363636363636364
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 44.2 > 25，空方主導）",
    "position": "12 條均線全數跌破",
    "contradictions": [
-    "綜合評分強力賣出，但 W%R -97.7 超賣 → 短線殺過頭，追空風險高",
     "中長均線都在上方壓著，唯獨 Hull(9) 124.00 翻上 → 最快的均線先轉強，可能是止跌第一個訊號"
    ],
    "support": [
@@ -171,7 +170,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 126.16 ≠ 125.57（可能是盤中數字）；SMA20 不一致"
   },
   "TSLA": {
    "code": "TSLA",
@@ -179,17 +178,15 @@
    "close": 347.87,
    "change_pct": -0.3294908744114422,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.35454545454545455
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 14.9 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "12 條均線全數跌破",
    "contradictions": [
-    "綜合評分賣出，但 ADX 14.9 < 20 → 下跌也缺乏趨勢，容易在區間內反彈",
-    "綜合評分賣出，但 StochRSI 7.1、W%R -95.9 超賣 → 短線殺過頭，追空風險高",
     "中長均線都在上方壓著，唯獨 Hull(9) 339.13 翻上 → 最快的均線先轉強，可能是止跌第一個訊號",
     "現價已跌破月 S1 362.25 -4.0% → 本月跌幅偏大，留意是否止穩"
    ],
@@ -228,7 +225,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 344.44 ≠ 347.87（可能是盤中數字）"
   },
   "SPCX": {
    "code": "SPCX",
@@ -236,17 +233,16 @@
    "close": 139.22,
    "change_pct": 0.898684092518387,
    "rating": {
-    "all": "買進",
-    "ma": "買進",
-    "osc": "中立",
-    "all_value": 0.15384615384615385
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 16.8 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "站上 6/10 條（EMA10、SMA10、EMA20、SMA20、EMA30、SMA30）；只站上短均線，屬反彈，不是翻多（樣本不足：EMA200、SMA200）",
    "contradictions": [
-    "綜合評分買進，但 ADX 16.8 < 20 → 沒有趨勢支撐，突破容易失敗",
-    "綜合評分買進，但 StochRSI 90.6 超買 → 短線過熱，追高風險高"
+    "訊號一致"
    ],
    "support": [
     {
@@ -287,7 +283,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 126,
-   "rating_skipped": null
+   "rating_skipped": "收盤 140.37 ≠ 139.22（可能是盤中數字）"
   },
   "AAPL": {
    "code": "AAPL",
@@ -295,17 +291,16 @@
    "close": 341.43,
    "change_pct": -3.07718209093627,
    "rating": {
-    "all": "賣出",
-    "ma": "賣出",
-    "osc": "賣出",
-    "all_value": -0.33636363636363636
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 11.7 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "站上 4/12 條（EMA100、SMA100、EMA200、SMA200）；短均線全數失守、只剩部分長均線撐著，結構偏弱",
    "contradictions": [
-    "綜合評分賣出，但 ADX 11.7 < 20 → 下跌也缺乏趨勢，容易在區間內反彈",
-    "綜合評分賣出，但 W%R -95.4 超賣 → 短線殺過頭，追空風險高"
+    "訊號一致"
    ],
    "support": [
     {
@@ -346,7 +341,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 339.94 ≠ 341.43（可能是盤中數字）"
   },
   "ANT": {
    "code": "ANT",
@@ -354,16 +349,15 @@
    "close": 116.2,
    "change_pct": -1.916097912816117,
    "rating": {
-    "all": "中立",
-    "ma": "買進",
-    "osc": "賣出",
-    "all_value": 0.04166666666666666
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "趨勢不明，等方向確認",
    "structure": "ADX 無資料",
    "position": "2 條均線全數站上（樣本不足：EMA20、SMA20、EMA30、SMA30、EMA50、SMA50、EMA100、SMA100、EMA200、SMA200）",
    "contradictions": [
-    "均線評分買進、振盪評分賣出 → 趨勢與動能方向相反",
     "中長均線都在下方，唯獨 Hull(9) 118.51 在現價之上 → 最快的均線先轉弱，常是回檔第一個訊號"
    ],
    "support": [
@@ -405,7 +399,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 15,
-   "rating_skipped": null
+   "rating_skipped": "收盤 118.13 ≠ 116.20（可能是盤中數字）"
   },
   "IAUM": {
    "code": "IAUM",
@@ -413,10 +407,10 @@
    "close": 36.79,
    "change_pct": -4.092806531207128,
    "rating": {
-    "all": "強力賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.5121212121212121
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 28.0 > 25，空方主導）",
@@ -459,7 +453,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 36.95 ≠ 36.79（可能是盤中數字）"
   },
   "ARKK": {
    "code": "ARKK",
@@ -467,10 +461,10 @@
    "close": 68.83,
    "change_pct": -4.482372561791115,
    "rating": {
-    "all": "強力賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.5121212121212121
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 30.7 > 25，空方主導）",
@@ -513,7 +507,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 69.19 ≠ 68.83（可能是盤中數字）"
   },
   "ARKQ": {
    "code": "ARKQ",
@@ -521,10 +515,10 @@
    "close": 98.82,
    "change_pct": -2.5828099155652318,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.4
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 34.2 > 25，空方主導）",
@@ -571,7 +565,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 99.62 ≠ 98.82（可能是盤中數字）"
   },
   "ARKX": {
    "code": "ARKX",
@@ -579,10 +573,10 @@
    "close": 27.65,
    "change_pct": -2.12389380530974,
    "rating": {
-    "all": "賣出",
-    "ma": "賣出",
-    "osc": "中立",
-    "all_value": -0.24545454545454548
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 31.4 > 25，空方主導）",
@@ -629,7 +623,7 @@
    },
    "last_date": "2026-12-10",
    "rows": 501,
-   "rating_skipped": null
+   "rating_skipped": "收盤 27.77 ≠ 27.65（可能是盤中數字）"
   },
   "009816": {
    "code": "009816",

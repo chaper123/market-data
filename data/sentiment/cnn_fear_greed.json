@@ -1,7 +1,7 @@
 {
- "fetched_at_taipei": "2026-12-11 17:08",
- "time_utc": "2026-12-11T08:52:31+00:00",
- "score": 24.09,
+ "fetched_at_taipei": "2026-12-12 01:08",
+ "time_utc": "2026-12-11T17:06:35+00:00",
+ "score": 24.97,
  "rating": "extreme fear",
  "previous_close": 24.11,
  "previous_1_week": 33.66,
@@ -9,46 +9,46 @@
  "previous_1_year": 43.74,
  "components": {
   "market_momentum_sp500": {
-   "score": 1.6,
+   "score": 3,
    "rating": "extreme fear",
-   "time_utc": "2026-12-10T21:26:47Z",
-   "value": 7046.57
+   "time_utc": "2026-12-11T16:58:12Z",
+   "value": 7102.77
   },
   "stock_price_strength": {
-   "score": 30.8,
+   "score": 32.8,
    "rating": "fear",
-   "time_utc": "2026-12-10T23:59:47Z",
-   "value": -7.1960241349224106
+   "time_utc": "2026-12-11T16:52:57Z",
+   "value": -7.06781522467036
   },
   "stock_price_breadth": {
-   "score": 57.4,
+   "score": 56.6,
    "rating": "greed",
-   "time_utc": "2026-12-10T23:59:49Z",
-   "value": 587.198418811599
+   "time_utc": "2026-12-11T16:52:57Z",
+   "value": 572.731265680792
   },
   "put_call_options": {
-   "score": 18.8,
+   "score": 19.6,
    "rating": "extreme fear",
-   "time_utc": "2026-12-10T21:59:13Z",
-   "value": 0.861803590033939
+   "time_utc": "2026-12-11T16:53:15Z",
+   "value": 0.861852167678534
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-11T08:52:31Z",
-   "value": 27.3
+   "time_utc": "2026-12-11T16:53:01Z",
+   "value": 23.64
   },
   "junk_bond_demand": {
-   "score": 5.4,
+   "score": 6.4,
    "rating": "extreme fear",
-   "time_utc": "2026-12-11T01:00:00Z",
-   "value": 1.3135438914314301
+   "time_utc": "2026-12-11T16:53:12Z",
+   "value": 1.31163118073433
   },
   "safe_haven_demand": {
-   "score": 4.6,
+   "score": 7.2,
    "rating": "extreme fear",
-   "time_utc": "2026-12-10T20:59:59Z",
-   "value": -8.55635655164713
+   "time_utc": "2026-12-11T17:06:35Z",
+   "value": -8.00157885170844
   }
  },
  "source": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
