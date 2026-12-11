@@ -3,6 +3,7 @@
 執行：python -m unittest discover -s tests（在 repo 根目錄）
 """
 import datetime as dt
+import json
 import os
 import sys
 import tempfile
@@ -102,6 +103,16 @@ class ChipsTest(unittest.TestCase):
                     mock.patch.object(common, "_PREV_META", {}):
                 chips.fetch_chips({"tw": {"009816": {"market": "TWSE"}}}, {"datasets": {}, "errors": []})
         self.assertEqual(calls, [])
+
+
+class WatchCodesTest(unittest.TestCase):
+    def test_tw_insti_covers_both_active_etfs(self):
+        """tw_insti.csv 的代號來自 config.json 的 tw（chips.fetch_chips 的 codes）；晨報 v4.2b 要讀 009816、00981A 的外資買賣超。"""
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(root, "config.json"), encoding="utf-8") as fh:
+            codes = list(json.load(fh)["tw"])
+        self.assertIn("009816", codes)
+        self.assertIn("00981A", codes)
 
 
 if __name__ == "__main__":
