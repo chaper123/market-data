@@ -156,5 +156,70 @@ class FetchTest(unittest.TestCase):
         self.assertFalse(os.path.exists(self.out))
 
 
+class ExtraTest(unittest.TestCase):
+    """dividend_us_extra（TSM ADR）另存 us_extra.json，不進 us.json。"""
+    CFG = {"us": {"VOO": {"role": "buy"}}, "dividend_us_extra": ["TSM"]}
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.out = os.path.join(self.tmp.name, "dividends", "us_extra.json")
+        patch = mock.patch.object(us_dividends, "NOW", dt.datetime(2026, 12, 11, 8, 0, tzinfo=UTC))
+        patch.start()
+        self.addCleanup(patch.stop)
+        self.meta = {"datasets": {}, "errors": []}
+
+    def run_fetch(self, fetcher, cfg=None):
+        us_dividends.fetch_us_extra_dividends(cfg or self.CFG, self.meta, fetcher=fetcher, out=self.out, pause=0)
+
+    def test_tsm_check_value_and_meta(self):
+        asked = []
+
+        def fetcher(sym):
+            asked.append(sym)
+            return chart((ts(2026, 9, 16), 1.107), (ts(2026, 12, 10), 1.06))
+
+        self.run_fetch(fetcher)
+        self.assertEqual(asked, ["TSM"])
+        with open(self.out, encoding="utf-8") as fh:
+            doc = json.load(fh)
+        self.assertEqual(list(doc["symbols"]), ["TSM"])
+        self.assertEqual(doc["symbols"]["TSM"]["last"], {"ex_date": "2026-12-10", "cash": 1.06})
+        self.assertEqual(doc["symbols"]["TSM"]["ttm_count"], 2)
+        m = self.meta["datasets"]["dividends/us_extra"]
+        self.assertEqual((m["status"], m["codes"], m["events"], m["last"]), ("ok", 1, 2, "2026-12-10"))
+        self.assertNotIn("dividends/us", self.meta["datasets"])
+
+    def test_failure_keeps_file_and_marks_stale(self):
+        self.run_fetch(lambda s: chart((ts(2026, 12, 10), 1.06)))
+        with open(self.out, encoding="utf-8") as fh:
+            before = fh.read()
+
+        def down(sym):
+            raise RuntimeError("HTTP 429")
+
+        self.meta = {"datasets": {}, "errors": []}
+        self.run_fetch(down)
+        with open(self.out, encoding="utf-8") as fh:
+            self.assertEqual(fh.read(), before)
+        self.assertEqual(self.meta["datasets"]["dividends/us_extra"]["status"], "stale")
+
+    def test_no_config_key_is_a_noop_file_with_no_symbols(self):
+        self.run_fetch(lambda s: chart(), cfg={"us": {}})
+        with open(self.out, encoding="utf-8") as fh:
+            self.assertEqual(json.load(fh)["symbols"], {})
+
+    def test_real_config_keeps_tsm_out_of_us_json(self):
+        cfg_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")
+        with open(cfg_path, encoding="utf-8") as fh:
+            cfg = json.load(fh)
+        self.assertEqual(cfg["dividend_us_extra"], ["TSM"])
+        self.assertNotIn("TSM", us_dividends.pick_symbols(cfg))
+
+    def test_step_registered(self):
+        import fetch
+        self.assertIn(us_dividends.fetch_us_extra_dividends, fetch.PHASE1_STEPS)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -10,6 +10,9 @@
   symbols[代號].ttm_cash、ttm_count  除息日在最近 365 天（含今天，美東日期）的合計與次數
   symbols[代號].last                 最近一次已除息的事件（沒有則 null）
 Yahoo 沒有發放日也沒有未來的除息日，所以沒有 pay_date、next。
+另一份 data/dividends/us_extra.json（2026-12-11 加，config.json 的 dividend_us_extra，目前只有 TSM 的 ADR）格式完全相同，
+但不放進 us.json：帳本的 Apps Script（autoRun_）會讀 us.json 的每一個代號，只要有買進紀錄就自動記配息，
+而 TSM 是看板上的對照標的（macro），不是可買標的，混進去之後日後只要有一筆買進就會被自動記帳。
 某一檔抓不到（或這次回來的事件比上一次的檔案少到全空）就沿用上一次那一檔的事件，事件不會消失。
 """
 import datetime as dt
@@ -21,6 +24,7 @@ import urllib.parse
 from common import DATA, NOW, NY, TPE, get_json, mark_failed, num, write_json
 
 OUT = os.path.join(DATA, "dividends", "us.json")
+OUT_EXTRA = os.path.join(DATA, "dividends", "us_extra.json")
 YEARS = 5
 
 
@@ -69,10 +73,9 @@ def pick_symbols(cfg):
     return [s for s, e in cfg["us"].items() if e.get("role") == "buy"]
 
 
-def fetch_us_dividends(cfg, meta, fetcher=fetch_chart, out=OUT, pause=0.8):
-    key = "dividends/us"
+def run(cfg, meta, codes, key, label, note, fetcher=fetch_chart, out=OUT, pause=0.8):
+    """抓一組美股代號的配息，寫 out、填 meta['datasets'][key]。fetch_us_dividends 與 fetch_us_extra_dividends 共用。"""
     try:
-        codes = pick_symbols(cfg)
         today = NOW.astimezone(NY).date().isoformat()
         previous, warn, failed, symbols = load_previous(out), [], [], {}
         for i, sym in enumerate(codes):
@@ -92,9 +95,7 @@ def fetch_us_dividends(cfg, meta, fetcher=fetch_chart, out=OUT, pause=0.8):
             raise RuntimeError("；".join(warn))
         doc = {"generated_at_taipei": NOW.astimezone(TPE).strftime("%Y-%m-%d %H:%M"),
                "source": "Yahoo chart API events=div（range=5y）",
-               "symbols": symbols,
-               "note": "cash 是每股美元（稅前）；ex_date 是美東日期；ttm_cash 是除息日在最近 365 天的合計。"
-                       "沒有配息紀錄的代號 events 是空的。Yahoo 沒有發放日與未來的除息日"}
+               "symbols": symbols, "note": note}
         write_json(out, doc)
         past = [e for v in symbols.values() for e in v["events"] if e["ex_date"] <= today]
         m = {"status": "stale" if failed else "ok", "source": doc["source"], "codes": len(codes),
@@ -106,4 +107,18 @@ def fetch_us_dividends(cfg, meta, fetcher=fetch_chart, out=OUT, pause=0.8):
             m["warnings"] = warn
         meta["datasets"][key] = m
     except Exception as ex:  # noqa: BLE001
-        mark_failed(meta, key, out, "美股配息", ex)
+        mark_failed(meta, key, out, label, ex)
+
+
+def fetch_us_dividends(cfg, meta, fetcher=fetch_chart, out=OUT, pause=0.8):
+    run(cfg, meta, pick_symbols(cfg), "dividends/us", "美股配息",
+        "cash 是每股美元（稅前）；ex_date 是美東日期；ttm_cash 是除息日在最近 365 天的合計。"
+        "沒有配息紀錄的代號 events 是空的。Yahoo 沒有發放日與未來的除息日", fetcher, out, pause)
+
+
+def fetch_us_extra_dividends(cfg, meta, fetcher=fetch_chart, out=OUT_EXTRA, pause=0.8):
+    """config.json 的 dividend_us_extra（TSM ADR）。格式同 us.json，但單獨一個檔，不讓帳本自動記帳讀到。"""
+    run(cfg, meta, list(cfg.get("dividend_us_extra") or []), "dividends/us_extra", "美股配息（對照標的）",
+        "格式同 us.json，但這裡的代號不是可買標的（TSM 是 ADR，cash 是每單位 ADR 的美元，稅前），"
+        "所以不放進 us.json（帳本 Apps Script 會讀 us.json 的每個代號自動記配息）。ex_date 是美東日期；"
+        "Yahoo 沒有發放日與未來的除息日", fetcher, out, pause)

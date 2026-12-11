@@ -42,6 +42,7 @@
   "dividend_etfs": ["009816", "00981A", "0050", "0056", "00878", "00919", "00735", "00679B"],
   "ex_reference_etfs": ["009816", "00981A"],
   "dividend_stocks": ["2330"],
+  "dividend_us_extra": ["TSM"],
   "news": {
     "window_hours": 72,
     "query_when": "2d",
