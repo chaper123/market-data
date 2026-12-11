@@ -55,10 +55,16 @@ def build(fm_rows, now=None):
         end = dt.datetime.combine(dt.date.fromisoformat(p) + dt.timedelta(days=1), SESSION_END, tzinfo=TPE)
         if now < end:
             continue
-        r = min(night[d], key=lambda x: x["contract_date"])
-        o, h, lo, c, chg, pct = (num(r.get(k)) for k in ("open", "max", "min", "close", "spread", "spread_per"))
-        if not c or None in (o, h, lo, chg, pct):
+        # 先篩有成交的列再取最小月份：到期後那天 FinMind 可能還列著已到期的合約（沒成交、close=0），
+        # 先取最小月份會選到它、整場被跳過，換月那一場（結算日隔天）的夜盤就漏了
+        cands = []
+        for x in night[d]:
+            v = tuple(num(x.get(k)) for k in ("open", "max", "min", "close", "spread", "spread_per"))
+            if v[3] and None not in v:
+                cands.append((x, v))
+        if not cands:
             continue
+        r, (o, h, lo, c, chg, pct) = min(cands, key=lambda t: t[0]["contract_date"])
         base = settle.get((p, r["contract_date"]))
         if base is None:
             warns.append(f"{d} 找不到前一個日盤（{p}）{r['contract_date']} 的結算價，無法核對漲跌")

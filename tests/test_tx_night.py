@@ -65,6 +65,21 @@ class BuildTest(unittest.TestCase):
         self.assertEqual((rows[0][2], rows[0][6]), ("202701", 40100))
         self.assertEqual(warns, [])
 
+    def test_expired_contract_listed_without_trades_is_not_picked(self):
+        # 12/16 結算後，12/17 的夜盤 FinMind 還列著已到期的 202612（沒成交、close=0），要選 202701
+        fm = [day("2026-12-16", "202612"), day("2026-12-16", "202701", 40000.0),
+              night("2026-12-17", 0, 0, "202612", o=0.0, h=0.0, lo=0.0),
+              night("2026-12-17", 40100, 100, "202701"), night("2026-12-17", 40300, 300, "202702")]
+        rows, warns = tx_night.build(fm, at(2026, 12, 17, 8))
+        self.assertEqual([(r[0], r[2], r[6]) for r in rows], [("2026-12-17", "202701", 40100)])
+        self.assertEqual(warns, [])
+
+    def test_expired_contract_with_missing_fields_is_not_picked(self):
+        bad = night("2026-12-17", 40000, 0, "202612")
+        bad["max"] = None
+        fm = [day("2026-12-16", "202701", 40000.0), bad, night("2026-12-17", 40100, 100, "202701")]
+        self.assertEqual(tx_night.build(fm, at(2026, 12, 17, 8))[0][0][2], "202701")
+
     def test_session_not_finished_is_skipped(self):
         fm = [day("2026-12-10"), night("2026-12-11", 37695, -1273)]
         self.assertEqual(tx_night.build(fm, at(2026, 12, 11, 4, 0))[0], [])
