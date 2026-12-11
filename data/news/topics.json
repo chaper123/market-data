@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-11 11:10",
+ "generated_at_taipei": "2026-12-11 13:40",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-07",
@@ -8,15 +8,15 @@
    "topic": "fed",
    "label": "Fed／利率",
    "count_1d": 106,
-   "count_7d": 417,
-   "count_30d": 944,
-   "rise": 1.89,
+   "count_7d": 422,
+   "count_30d": 949,
+   "rise": 1.91,
    "sample_ids": [
     "7f315af7cc28ca35",
     "7d236629684d16d9",
     "df5e436ca74d4a86",
     "5c685d9e5389a86e",
-    "1e55e364f444d308"
+    "9dd6bffcf201bea5"
    ]
   },
   {
@@ -37,7 +37,7 @@
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 16,
+   "count_1d": 17,
    "count_7d": 33,
    "count_30d": 165,
    "rise": 0.86,
@@ -57,26 +57,26 @@
    "count_30d": 1047,
    "rise": 0.86,
    "sample_ids": [
+    "b598c0484f38a6fd",
+    "7a9d9fb0dfb51cb5",
+    "9e39bda5aa617fb5",
     "4d44806925e0a9a6",
-    "e27a18b7c50cccbb",
-    "85dcc1a516aa8479",
-    "173e7e1c6531ef97",
-    "5c45c12c79e0859e"
+    "e27a18b7c50cccbb"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 67,
-   "count_7d": 198,
-   "count_30d": 867,
-   "rise": 0.98,
+   "count_1d": 59,
+   "count_7d": 202,
+   "count_30d": 871,
+   "rise": 0.99,
    "sample_ids": [
     "e6bbec8a30b4976b",
     "c031a7188fe34b2a",
     "55d1a08305133a4b",
-    "e21c05dd37341561",
-    "084aad08dc5e6022"
+    "7f78e5c13bd4f796",
+    "9fba26e0bf19421b"
    ]
   },
   {
@@ -97,59 +97,58 @@
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 10,
-   "count_7d": 24,
-   "count_30d": 111,
-   "rise": 0.93,
+   "count_1d": 14,
+   "count_7d": 28,
+   "count_30d": 115,
+   "rise": 1.04,
    "sample_ids": [
+    "2b6767762a4d904f",
     "c51b4ee9b2f48164",
     "8d0fc2162bd28635",
-    "2fb69d83e045b1f0",
-    "99c99af7c22d6573",
-    "1b6ab9cb9c8b53ed"
+    "92b501f38abc55f5",
+    "2fb69d83e045b1f0"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 31,
-   "count_7d": 63,
-   "count_30d": 160,
-   "rise": 1.69,
+   "count_1d": 33,
+   "count_7d": 66,
+   "count_30d": 163,
+   "rise": 1.74,
    "sample_ids": [
+    "73bda3b1c1d0ad2b",
+    "3ae9c909ec7b492a",
     "3483b280e5ef9cbc",
     "9b88d67c8319c471",
-    "43377eaa07e5d079",
-    "1162c0076688f6d7",
-    "a7e132725ffb05ce"
+    "43377eaa07e5d079"
    ]
   },
   {
    "topic": "jobs",
    "label": "就業",
-   "count_1d": 3,
-   "count_7d": 5,
-   "count_30d": 26,
-   "rise": 0.82,
+   "count_1d": 2,
+   "count_7d": 4,
+   "count_30d": 25,
+   "rise": 0.69,
    "sample_ids": [
     "dd0064190b926782",
-    "c40783dd5eba1863",
-    "94a5b984d19f3b0b"
+    "c40783dd5eba1863"
    ]
   },
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 83,
-   "count_7d": 209,
-   "count_30d": 733,
-   "rise": 1.22,
+   "count_1d": 85,
+   "count_7d": 220,
+   "count_30d": 744,
+   "rise": 1.27,
    "sample_ids": [
     "e6bbec8a30b4976b",
     "c031a7188fe34b2a",
-    "ea78191acfe6fc49",
-    "f3122a2be51c474e",
-    "7a4b588db030cd71"
+    "b71493f06bac6b5b",
+    "3ebea64e157e8abf",
+    "97bc8cea9dc38caa"
    ]
   },
   {
@@ -166,104 +165,65 @@
   {
    "topic": "merger",
    "label": "併購",
-   "count_1d": 19,
-   "count_7d": 111,
-   "count_30d": 281,
-   "rise": 1.69,
+   "count_1d": 20,
+   "count_7d": 113,
+   "count_30d": 283,
+   "rise": 1.71,
    "sample_ids": [
+    "bcb322ee2a79bad7",
+    "d7896a35b32950a6",
     "af005b7d0e7ca76a",
     "edc463630d3d6a5f",
-    "1d31b72acdd0ac45",
-    "12a52b46ddeb57df",
-    "18cc549db87cdd70"
+    "1d31b72acdd0ac45"
    ]
   }
  ],
  "rising_topic": "fed",
  "rising_terms": [
   {
-   "term": "缺電",
-   "count_1d": 19,
-   "count_30d": 21,
-   "score": 17.77,
-   "sample_ids": [
-    "2b178c9b78cac1f2",
-    "64d56de4bc0789f7",
-    "504d76b6acbf2e14",
-    "d1af6e5bdb15e425",
-    "0659e5ed92ce9543"
-   ]
-  },
-  {
    "term": "nscale",
-   "count_1d": 21,
-   "count_30d": 27,
-   "score": 17.4,
+   "count_1d": 19,
+   "count_30d": 26,
+   "score": 15.31,
    "sample_ids": [
     "a027d1e9df72425e",
     "360a9a5e0c82f787",
     "ad4dee7be2524e80",
-    "2b2068e6c7a2498c",
-    "887f2804f4a183df"
+    "887f2804f4a183df",
+    "d42e99fdc0bdb4db"
    ]
   },
   {
-   "term": "張忠",
-   "count_1d": 25,
-   "count_30d": 43,
-   "score": 15.43,
+   "term": "缺電",
+   "count_1d": 16,
+   "count_30d": 22,
+   "score": 13.26,
    "sample_ids": [
-    "9f1b022e65c31899",
+    "fcecb88729aa3223",
+    "2b178c9b78cac1f2",
+    "64d56de4bc0789f7",
     "504d76b6acbf2e14",
-    "92ceeed6d2852a9b",
-    "d1af6e5bdb15e425",
-    "0659e5ed92ce9543"
-   ]
-  },
-  {
-   "term": "忠謀",
-   "count_1d": 25,
-   "count_30d": 43,
-   "score": 15.43,
-   "sample_ids": [
-    "9f1b022e65c31899",
-    "504d76b6acbf2e14",
-    "92ceeed6d2852a9b",
-    "d1af6e5bdb15e425",
-    "0659e5ed92ce9543"
+    "3f101c732018f811"
    ]
   },
   {
    "term": "月營",
-   "count_1d": 41,
-   "count_30d": 101,
-   "score": 13.36,
+   "count_1d": 38,
+   "count_30d": 102,
+   "score": 11.85,
    "sample_ids": [
-    "c031a7188fe34b2a",
+    "b71493f06bac6b5b",
+    "0581394ff321b435",
     "f3122a2be51c474e",
     "61fcd0bf1f0a1220",
-    "b10a9cb4a6a8aaec",
     "71d7bbfdc1555624"
    ]
   },
   {
-   "term": "濟部",
-   "count_1d": 13,
-   "count_30d": 13,
-   "score": 13.0,
-   "sample_ids": [
-    "83e00495884d4ebc",
-    "c88102f33d9b9284",
-    "0659e5ed92ce9543",
-    "be5bfe2609f0ff98",
-    "9a8f8755f473be65"
-   ]
-  },
-  {
    "term": "county",
-   "count_1d": 11,
-   "count_30d": 12,
-   "score": 10.63,
+   "count_1d": 12,
+   "count_30d": 13,
+   "score": 11.6,
    "sample_ids": [
     "cfb7592eb8c32702",
     "663be6da4f975c6a",
@@ -273,107 +233,146 @@
    ]
   },
   {
-   "term": "financing",
-   "count_1d": 10,
-   "count_30d": 10,
-   "score": 10.0,
+   "term": "人物",
+   "count_1d": 12,
+   "count_30d": 13,
+   "score": 11.6,
    "sample_ids": [
+    "9d6e51a3da688a72",
+    "72898b9daeba28e1",
+    "1c8387af24956717",
+    "7d826e4bb574f339",
+    "bb118e53c5d0b09e"
+   ]
+  },
+  {
+   "term": "financing",
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
+   "sample_ids": [
+    "47692a3ced67a899",
     "47692a3ced67a899",
     "36af18ee06577891",
     "ce36da6b0563c6ca",
-    "8873df1beb150336",
-    "af6d59710137b3d4"
-   ]
-  },
-  {
-   "term": "供電",
-   "count_1d": 10,
-   "count_30d": 10,
-   "score": 10.0,
-   "sample_ids": [
-    "9f1b022e65c31899",
-    "8b83714aa71112ac",
-    "637711d739746efc",
-    "d1af6e5bdb15e425",
-    "605bb6e62aa101ca"
-   ]
-  },
-  {
-   "term": "年增",
-   "count_1d": 29,
-   "count_30d": 87,
-   "score": 9.67,
-   "sample_ids": [
-    "61fcd0bf1f0a1220",
-    "8b9ba8b0dbb3687a",
-    "77943f593438e3a0",
-    "42e46f158367bce7",
-    "89cb48ba79e7e4b3"
-   ]
-  },
-  {
-   "term": "capital",
-   "count_1d": 13,
-   "count_30d": 23,
-   "score": 9.67,
-   "sample_ids": [
-    "9e93363e538c4985",
-    "8944e17898ec982c",
-    "941b7537ff8fc8fa",
-    "d931b0710676527f",
-    "72ee40ea9e0e2695"
-   ]
-  },
-  {
-   "term": "全力",
-   "count_1d": 10,
-   "count_30d": 13,
-   "score": 9.06,
-   "sample_ids": [
-    "64d56de4bc0789f7",
-    "9f1b022e65c31899",
-    "8b83714aa71112ac",
-    "637711d739746efc",
-    "d1af6e5bdb15e425"
-   ]
-  },
-  {
-   "term": "力支",
-   "count_1d": 9,
-   "count_30d": 9,
-   "score": 9.0,
-   "sample_ids": [
-    "64d56de4bc0789f7",
-    "9f1b022e65c31899",
-    "8b83714aa71112ac",
-    "637711d739746efc",
-    "d1af6e5bdb15e425"
+    "8873df1beb150336"
    ]
   },
   {
    "term": "台電",
-   "count_1d": 9,
-   "count_30d": 9,
-   "score": 9.0,
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
+   "sample_ids": [
+    "b442adaf38777775",
+    "64d56de4bc0789f7",
+    "9f1b022e65c31899",
+    "8b83714aa71112ac",
+    "637711d739746efc"
+   ]
+  },
+  {
+   "term": "濟部",
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
+   "sample_ids": [
+    "15de9fc2a8bdc0fa",
+    "83e00495884d4ebc",
+    "c88102f33d9b9284",
+    "0659e5ed92ce9543",
+    "be5bfe2609f0ff98"
+   ]
+  },
+  {
+   "term": "cpi",
+   "count_1d": 12,
+   "count_30d": 17,
+   "score": 10.24,
+   "sample_ids": [
+    "73bda3b1c1d0ad2b",
+    "627d2224dc3b8a9e",
+    "fcfe0aebff32b660",
+    "e3d5e9131283a664",
+    "d25b4e0e33f43061"
+   ]
+  },
+  {
+   "term": "張忠",
+   "count_1d": 19,
+   "count_30d": 44,
+   "score": 10.2,
+   "sample_ids": [
+    "fcecb88729aa3223",
+    "9f1b022e65c31899",
+    "504d76b6acbf2e14",
+    "92ceeed6d2852a9b",
+    "3f101c732018f811"
+   ]
+  },
+  {
+   "term": "忠謀",
+   "count_1d": 19,
+   "count_30d": 44,
+   "score": 10.2,
+   "sample_ids": [
+    "fcecb88729aa3223",
+    "9f1b022e65c31899",
+    "504d76b6acbf2e14",
+    "92ceeed6d2852a9b",
+    "3f101c732018f811"
+   ]
+  },
+  {
+   "term": "全力支",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
    "sample_ids": [
     "64d56de4bc0789f7",
     "9f1b022e65c31899",
     "8b83714aa71112ac",
     "637711d739746efc",
-    "d1af6e5bdb15e425"
+    "3f101c732018f811"
    ]
   },
   {
-   "term": "cpi",
-   "count_1d": 10,
-   "count_30d": 15,
-   "score": 8.53,
+   "term": "年增",
+   "count_1d": 28,
+   "count_30d": 83,
+   "score": 9.67,
    "sample_ids": [
-    "627d2224dc3b8a9e",
-    "fcfe0aebff32b660",
-    "e3d5e9131283a664",
-    "d25b4e0e33f43061",
-    "33f3a505e504263a"
+    "b71493f06bac6b5b",
+    "61fcd0bf1f0a1220",
+    "8b9ba8b0dbb3687a",
+    "77943f593438e3a0",
+    "42e46f158367bce7"
+   ]
+  },
+  {
+   "term": "amodei",
+   "count_1d": 11,
+   "count_30d": 15,
+   "score": 9.67,
+   "sample_ids": [
+    "9d6e51a3da688a72",
+    "84803bd3047a76cc",
+    "ac023cebb7c96bfe",
+    "f173aaac12f3b139",
+    "8f34f0c66b506669"
+   ]
+  },
+  {
+   "term": "元保",
+   "count_1d": 9,
+   "count_30d": 9,
+   "score": 9.0,
+   "sample_ids": [
+    "fc8084d90cc70426",
+    "3d63f81777ef89a7",
+    "5230231572062e46",
+    "1fe4df0871e684c5",
+    "8f1a0909f4d4ee97"
    ]
   }
  ]
