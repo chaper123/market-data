@@ -43,6 +43,12 @@
   "ex_reference_etfs": ["009816", "00981A"],
   "dividend_stocks": ["2330"],
   "dividend_us_extra": ["TSM"],
+  "cbc": {
+    "url": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
+    "source_title": "115年中央銀行理監事聯席會議預定日期（中央銀行新聞稿 (114)新聞發布第213號，114年12月18日發布）",
+    "checked": "2026-12-11",
+    "year_dates": {"2026": ["2026-03-19", "2026-06-18", "2026-09-17", "2026-12-17"]}
+  },
   "news": {
     "window_hours": 72,
     "query_when": "2d",

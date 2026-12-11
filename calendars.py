@@ -6,6 +6,10 @@
   fomc       FOMC 會議（今年與已公布的未來年度）：start、end、sep（Fed 標 *，會公布經濟預測）、note
   earnings   可買個股下次財報日（取自 data/valuation/us.json，來源 Yahoo，is_estimate＝尚未正式公告）
   cpi        未取得：BLS 對 GitHub 機房回 403，尚未找到替代來源
+  cbc        台灣央行理監事聯席會議（2026-12-11 加，晨報用）。**手動維護**：官方預定日期寫在 config.json 的 cbc
+             （url、source_title、checked＝上次對照官網的日期、year_dates＝各年度全部預定日期），這裡每次照抄並算出：
+             dates（今天以後的預定日期，升冪，跨年度）、next（下一次）。央行每年 12 月中旬才公布隔年的日期，
+             公布後把新的一年補進 config.json 的 cbc.year_dates；已經沒有今天以後的日期時 meta calendar/cbc 標 stale 提醒補
 某一段失敗時保留上一次的內容，meta 標 stale。
 """
 import datetime as dt
@@ -98,6 +102,33 @@ def earnings():
             "symbols": out}
 
 
+def cbc(conf, today):
+    """config.json 的 cbc（手動維護）→ calendar.json 的 cbc 與 meta。日期格式錯、沒有 url 或年度對不上就丟例外。"""
+    if not isinstance(conf, dict) or not conf.get("url") or not isinstance(conf.get("year_dates"), dict):
+        raise RuntimeError("config.json 沒有 cbc（url、year_dates）")
+    years = {}
+    for y, ds in conf["year_dates"].items():
+        try:
+            days = [dt.date.fromisoformat(d) for d in ds]
+        except (TypeError, ValueError) as ex:
+            raise RuntimeError(f"cbc.year_dates[{y}] 日期格式錯：{ex}") from ex
+        if not days or days != sorted(set(days)) or any(str(d.year) != str(y) for d in days):
+            raise RuntimeError(f"cbc.year_dates[{y}] 要有日期、升冪、不重複，且都在 {y} 年")
+        years[str(y)] = [d.isoformat() for d in days]
+    allp = sorted(d for ds in years.values() for d in ds)
+    upcoming = [d for d in allp if d >= today.isoformat()]
+    out = {"name": "中央銀行理監事聯席會議", "url": conf["url"], "source_title": conf.get("source_title"),
+           "checked": conf.get("checked"), "dates": upcoming, "next": upcoming[0] if upcoming else None,
+           "year_dates": dict(sorted(years.items())),
+           "note": "手動維護（config.json 的 cbc）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期"}
+    m = {"status": "ok" if upcoming else "stale", "source": conf["url"], "rows": len(allp), "years": sorted(years),
+         "last": allp[-1], "next": out["next"], "checked": conf.get("checked"),
+         "cross_check": "官方單一來源（新聞稿原文），手動維護"}
+    if not upcoming:
+        m["error"] = "已經沒有今天以後的預定日期，請依央行公布補進 config.json 的 cbc.year_dates"
+    return out, m
+
+
 def fetch_calendar(cfg, meta):
     today = NOW.astimezone(TPE).date()
     try:
@@ -119,4 +150,10 @@ def fetch_calendar(cfg, meta):
         if "earnings" in old:
             cal["earnings"] = dict(old["earnings"], stale=True)
     cal["cpi"] = {"status": "未取得", "reason": "BLS 時程頁對 GitHub 機房回 403，尚未找到替代來源"}
+    try:
+        cal["cbc"], meta["datasets"]["calendar/cbc"] = cbc(cfg.get("cbc"), today)
+    except Exception as ex:  # noqa: BLE001
+        if "cbc" in old:
+            cal["cbc"] = old["cbc"]
+        mark_failed(meta, "calendar/cbc", PATH, "calendar cbc", ex)
     write_json(PATH, cal)
