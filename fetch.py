@@ -46,6 +46,7 @@ import macro
 import stocks
 import twindex
 import twwatch
+import tx_night
 import us_dividends
 import valuation
 
@@ -54,7 +55,7 @@ PHASE1_STEPS = (macro.fetch_macro, macro.fetch_cnn, fxbot.fetch_bot_fx,
                 valuation.fetch_valuation, calendars.fetch_calendar,
                 chips.fetch_chips, twindex.fetch_index,
                 dividends.fetch_dividends, us_dividends.fetch_us_dividends, twwatch.fetch_watch, stocks.fetch_stocks,
-                candidates.fetch_candidates)
+                candidates.fetch_candidates, tx_night.fetch_tx_night)
 
 # 停用的資料集：meta 照樣列出（status＝disabled、原因、停用前最後一次的 latest），檔案保留停用前的內容、不再更新
 DISABLED = {
@@ -423,6 +424,23 @@ def expected_last(today):
     return d.strftime("%Y-%m-%d")
 
 
+def expected_night(now):
+    """台指期夜盤：now（時區化的時間）當下最近一場已收盤的夜盤，是哪個交易日（date 欄）。
+    夜盤台北隔天 05:00 收盤（週五晚上的是週六 05:00），算在下一個平日；不考慮假日，遇假日永遠比這天舊。"""
+    now = now.astimezone(TPE)
+    for k in range(8):
+        p = now.date() - dt.timedelta(days=k)
+        if p.weekday() >= 5:
+            continue
+        end = dt.datetime.combine(p + dt.timedelta(days=1), dt.time(5, 5), tzinfo=TPE)
+        if end <= now:
+            d = p + dt.timedelta(days=1)
+            while d.weekday() >= 5:
+                d += dt.timedelta(days=1)
+            return d.strftime("%Y-%m-%d")
+    return ""
+
+
 def fresh_today():
     """日線已經完整才略過：us/*、tw/0* 全部 ok、最後日期都到了 expected_last（24 小時交易的總經品項也要到），
     且沒有待核對的單一來源 K 棒。
@@ -443,7 +461,14 @@ def fresh_today():
     # 24 小時交易的總經品項（期貨、美元指數）美東 17:10 後才收當天；冬令時間 05:13 還沒收到，
     # 要讓 06:37（美東 17:37）那次再做完整抓取
     h24 = [k for k, v in ds.items() if k.startswith("macro/") and v.get("cutoff_rule")]
-    return all((ds[k].get("last") or "") >= want for k in core + h24)
+    if not all((ds[k].get("last") or "") >= want for k in core + h24):
+        return False
+    # 台指期夜盤（台北 05:00 收盤）：夏令時間 05:13 那次可能比 FinMind 更新得早，沒收到就讓後面的排程再抓一次。
+    # 還沒有這個資料集（第一次上線前）不影響原本的判斷；抓失敗（stale）也要重試
+    night = ds.get("futures/tx_night")
+    if night is not None:
+        return night.get("status") == "ok" and (night.get("last") or "") >= expected_night(NOW)
+    return True
 
 
 def main():
