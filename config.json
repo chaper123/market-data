@@ -6,6 +6,7 @@
     "TSLA":  {"role": "buy"},
     "SPCX":  {"role": "buy", "min_date": "2026-06-12", "note": "SpaceX 普通股 2026/06/12 上市；更早的資料屬於過去用同代號的 ETF，一律丟棄"},
     "AAPL":  {"role": "buy"},
+    "ANT":   {"role": "buy", "min_date": "2026-11-19", "note": "2026/11/19 上市；min_date 之前沒有交易"},
     "IAUM":  {"role": "gauge"},
     "ARKK":  {"role": "watch"},
     "ARKQ":  {"role": "watch"},
