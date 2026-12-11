@@ -34,6 +34,23 @@ def fmt(x):
     return int(x) if x == int(x) else x
 
 
+def expected_night(now):
+    """台指期夜盤：now（時區化的時間）當下最近一場已收盤的夜盤，是哪個交易日（date 欄）。
+    夜盤台北隔天 05:00 收盤（週五晚上的是週六 05:00），算在下一個平日；不考慮假日，遇假日永遠比這天舊。"""
+    now = now.astimezone(TPE)
+    for k in range(8):
+        p = now.date() - dt.timedelta(days=k)
+        if p.weekday() >= 5:
+            continue
+        end = dt.datetime.combine(p + dt.timedelta(days=1), SESSION_END, tzinfo=TPE)
+        if end <= now:
+            d = p + dt.timedelta(days=1)
+            while d.weekday() >= 5:
+                d += dt.timedelta(days=1)
+            return d.strftime("%Y-%m-%d")
+    return ""
+
+
 def build(fm_rows, now=None):
     """把 FinMind 的 TX 列轉成夜盤列。回傳 (rows, warnings)，rows 依 date 排序、每列是 HEADER 順序的串列。
     沒有前一個日盤交易日可認的（視窗最前面的一天）、夜盤還沒結束的、沒有成交（close 為 0）的都不產生。"""
@@ -94,11 +111,14 @@ def fetch_tx_night(cfg, meta):
         rows = merge(old, new)
         write_rows(PATH, [HEADER] + rows)
         last = rows[-1]
+        want = expected_night(NOW)
         meta["datasets"][KEY] = {
-            "status": "ok", "source": SOURCE, "rows": len(rows), "first": rows[0][0], "last": last[0],
+            "status": "ok" if last[0] >= want else "stale", "source": SOURCE, "rows": len(rows), "first": rows[0][0], "last": last[0],
             "last_session_date": last[1], "contract": last[2], "last_close": last[6], "last_change": last[7],
             "last_change_pct": last[8], "checked_at_taipei": NOW.astimezone(TPE).strftime("%Y-%m-%d %H:%M"),
             "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價" + ("，有 %d 筆對不上" % len(warns) if warns else "，全部一致"),
             "cross_check_ok": not warns, "warnings": warns[-10:]}
+        if last[0] < want:
+            meta["datasets"][KEY]["error"] = f"最後一列是 {last[0]}，現在應該有 {want} 的夜盤（FinMind 還沒更新，或休市日）"
     except Exception as ex:  # noqa: BLE001
         mark_failed(meta, KEY, PATH, "futures tx_night", ex)

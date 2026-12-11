@@ -425,21 +425,7 @@ def expected_last(today):
     return d.strftime("%Y-%m-%d")
 
 
-def expected_night(now):
-    """台指期夜盤：now（時區化的時間）當下最近一場已收盤的夜盤，是哪個交易日（date 欄）。
-    夜盤台北隔天 05:00 收盤（週五晚上的是週六 05:00），算在下一個平日；不考慮假日，遇假日永遠比這天舊。"""
-    now = now.astimezone(TPE)
-    for k in range(8):
-        p = now.date() - dt.timedelta(days=k)
-        if p.weekday() >= 5:
-            continue
-        end = dt.datetime.combine(p + dt.timedelta(days=1), dt.time(5, 5), tzinfo=TPE)
-        if end <= now:
-            d = p + dt.timedelta(days=1)
-            while d.weekday() >= 5:
-                d += dt.timedelta(days=1)
-            return d.strftime("%Y-%m-%d")
-    return ""
+expected_night = tx_night.expected_night  # 定義在 tx_night.py（meta 判斷也用同一個）
 
 
 def fresh_today():

@@ -143,6 +143,37 @@ class MergeAndFetchTest(unittest.TestCase):
         self.assertTrue(d["cross_check_ok"])
         self.assertEqual(m["errors"], [])
 
+    def test_meta_stale_when_last_row_is_older_than_expected(self):
+        # 12/11 08:00 應該有 12/11 的夜盤；FinMind 只有到 12/10 → 檔案照寫，但 meta 標 stale 讓人看得出來
+        fm = [day("2026-12-08", settle=38900), day("2026-12-09", settle=38624), day("2026-12-10", settle=38968),
+              night("2026-12-10", 39695, 1071, pct=2.77)]
+        m = self.meta()
+        with mock.patch.object(tx_night, "finmind", lambda *a: fm):
+            tx_night.fetch_tx_night({}, m)
+        d = m["datasets"]["futures/tx_night"]
+        self.assertEqual((d["status"], d["last"]), ("stale", "2026-12-10"))
+        self.assertIn("2026-12-11", d["error"])
+        self.assertEqual(read_rows(self.path)[-1][0], "2026-12-10")  # 資料本身有寫入
+
+    def test_meta_ok_again_once_latest_session_arrives(self):
+        old_fm = [day("2026-12-09", settle=38624), day("2026-12-10", settle=38968), night("2026-12-10", 39695, 1071, pct=2.77)]
+        with mock.patch.object(tx_night, "finmind", lambda *a: old_fm):
+            tx_night.fetch_tx_night({}, self.meta())
+        m = self.meta()
+        with mock.patch.object(tx_night, "finmind", lambda *a: self.fm):
+            tx_night.fetch_tx_night({}, m)
+        d = m["datasets"]["futures/tx_night"]
+        self.assertEqual((d["status"], d["last"]), ("ok", "2026-12-11"))
+        self.assertNotIn("error", d)
+
+    def test_meta_ok_before_the_night_session_ends(self):
+        # 04:00 時 12/11 的夜盤還沒收盤，應有的是 12/10 → 最後一列 12/10 算 ok
+        fm = [day("2026-12-09", settle=38624), day("2026-12-10", settle=38968), night("2026-12-10", 39695, 1071, pct=2.77)]
+        m = self.meta()
+        with mock.patch.object(tx_night, "NOW", at(2026, 12, 11, 4, 0)), mock.patch.object(tx_night, "finmind", lambda *a: fm):
+            tx_night.fetch_tx_night({}, m)
+        self.assertEqual(m["datasets"]["futures/tx_night"]["status"], "ok")
+
     def test_fetch_failure_keeps_old_file_and_marks_stale(self):
         with mock.patch.object(tx_night, "finmind", lambda *a: self.fm):
             tx_night.fetch_tx_night({}, self.meta())
