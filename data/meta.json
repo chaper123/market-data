@@ -784,36 +784,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-10 21:00",
-   "items": 2786,
+   "last": "2026-12-11 08:20",
+   "items": 2772,
    "by_tier": {
-    "4": 403,
-    "2": 2357,
-    "1": 14,
-    "3": 12
+    "2": 2335,
+    "4": 413,
+    "1": 15,
+    "3": 9
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1323,
-   "url_total": 1331,
-   "time_suspect_detected": 16,
-   "time_fixed": 15,
-   "time_removed": 1
+   "url_ok": 1131,
+   "url_total": 1147,
+   "time_suspect_detected": 24,
+   "time_fixed": 24,
+   "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
-   "last": "2026-12-10",
-   "checked_at_taipei": "2026-12-10 21:00",
-   "items": 3
+   "last": "2026-12-11",
+   "checked_at_taipei": "2026-12-11 08:20",
+   "items": 4
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-10 20:32",
-   "items": 426,
+   "last": "2026-12-11 06:55",
+   "items": 435,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-10 21:00"
+   "checked_at_taipei": "2026-12-11 08:20"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -865,22 +865,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-10 21:00",
+   "last": "2026-12-11 08:20",
    "days_available": 30,
-   "rising_topic": "jobs",
+   "rising_topic": "fed",
    "rising_terms": [
-    "張忠",
-    "忠謀",
     "填息",
     "秒填",
-    "缺電"
+    "nscale",
+    "缺電",
+    "張忠"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-10 21:00",
+   "checked_at_taipei": "2026-12-11 08:20",
    "items": 10
   }
  },

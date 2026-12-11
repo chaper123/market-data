@@ -1,11 +1,11 @@
 {
- "generated_at_taipei": "2026-12-10 21:00",
+ "generated_at_taipei": "2026-12-11 08:20",
  "days": 7,
  "feeds": [
   {
    "name": "Fed 新聞稿",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Fed 演講",
@@ -14,6 +14,14 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "type": "press",
+   "published_taipei": "2026-12-11 00:45",
+   "published_utc": "2026-12-10T16:45:00Z"
+  },
   {
    "date": "2026-12-10",
    "title": "Federal Reserve issues FOMC statement",
