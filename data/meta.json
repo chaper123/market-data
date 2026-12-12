@@ -908,23 +908,25 @@
   "longterm/buffett_indicator": {
    "status": "ok",
    "source": "FRED NCBEILQ027S（Fed Z.1 非金融企業股權市值）÷ GDP（BEA 名目 GDP）",
-   "rows": 299,
+   "rows": 300,
    "first": "1951Q4",
-   "last": "2026Q2",
-   "last_ratio_pct": 255.05,
-   "last_trend_pct": 147.5,
-   "last_dev_sigma": 1.67,
-   "last_dev_sigma_expanding": 1.67,
-   "last_release": "2026-09-28",
-   "last_initial_ratio_pct": null,
-   "last_first_seen_taipei": null,
-   "new_quarters": [],
+   "last": "2026Q3",
+   "last_ratio_pct": 254.66,
+   "last_trend_pct": 149.69,
+   "last_dev_sigma": 1.614,
+   "last_dev_sigma_expanding": 1.614,
+   "last_release": "2026-12-10",
+   "last_initial_ratio_pct": 254.66,
+   "last_first_seen_taipei": "2026-12-13 00:01",
+   "new_quarters": [
+    "2026Q3"
+   ],
    "gdp_last": "2026Q3",
-   "equity_last": "2026Q2",
-   "trend": "1951Q4～2026Q2 ln(比率) 對數線性：每年 +1.77%，殘差標準差 0.328",
+   "equity_last": "2026Q3",
+   "trend": "1951Q4～2026Q3 ln(比率) 對數線性：每年 +1.79%，殘差標準差 0.329",
    "frequency": "季；Fed Z.1 約季末後 10 週發布（1996Q2 起 64～107 天，中位數 71）",
    "revised": "主欄位是最新修正值；initial_* 是該季第一次出現時的值（2026Q3 起）",
-   "checked_at_taipei": "2026-12-05 17:43"
+   "checked_at_taipei": "2026-12-13 00:01"
   },
   "news/topics": {
    "status": "ok",
