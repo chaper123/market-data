@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-15 00:21",
+ "generated_at_taipei": "2026-12-15 06:15",
  "source": "FinMind TaiwanStockDividend（歷史、發放日）＋證交所 OpenAPI TWT48U_ALL（除權除息預告）＋FinMind TaiwanStockDividendResult（除息參考價）",
  "since": "2022-12-15",
  "etfs": {
@@ -155,7 +155,7 @@
      "cash": 7.0,
      "year": "115年第2季",
      "source": "FinMind",
-     "official_checked": true,
+     "official_checked": false,
      "reference_price": 2112.99
     }
    ],
@@ -167,7 +167,7 @@
     "cash": 7.0,
     "year": "115年第2季",
     "source": "FinMind",
-    "official_checked": true,
+    "official_checked": false,
     "reference_price": 2112.99
    },
    "next": null
