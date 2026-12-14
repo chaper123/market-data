@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-11 21:00",
+ "generated_at_taipei": "2026-12-14 08:20",
  "days": 7,
  "feeds": [
   {
@@ -10,10 +10,26 @@
   {
    "name": "Fed 演講",
    "ok": true,
-   "count": 0
+   "count": 1
   }
  ],
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+   "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "type": "speech",
+   "published_taipei": "2026-12-12 03:15",
+   "published_utc": "2026-12-11T19:15:00Z"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "type": "press",
+   "published_taipei": "2026-12-12 00:00",
+   "published_utc": "2026-12-11T16:00:00Z"
+  },
   {
    "date": "2026-12-11",
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -37,14 +53,6 @@
    "type": "press",
    "published_taipei": "2026-12-10 03:00",
    "published_utc": "2026-12-09T19:00:00Z"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "type": "press",
-   "published_taipei": "2026-12-05 05:30",
-   "published_utc": "2026-12-04T21:30:00Z"
   }
  ]
 }
