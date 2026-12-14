@@ -848,36 +848,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-14 13:40",
-   "items": 1436,
+   "last": "2026-12-14 16:30",
+   "items": 1460,
    "by_tier": {
-    "4": 383,
-    "2": 1046,
+    "4": 395,
+    "2": 1058,
     "3": 1,
     "1": 6
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 611,
-   "url_total": 613,
-   "time_suspect_detected": 44,
-   "time_fixed": 44,
+   "url_ok": 700,
+   "url_total": 714,
+   "time_suspect_detected": 16,
+   "time_fixed": 16,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-12",
-   "checked_at_taipei": "2026-12-14 13:40",
+   "checked_at_taipei": "2026-12-14 16:30",
    "items": 5
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-14 13:06",
-   "items": 168,
+   "last": "2026-12-14 15:16",
+   "items": 164,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-14 13:40"
+   "checked_at_taipei": "2026-12-14 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -931,22 +931,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-14 13:40",
+   "last": "2026-12-14 16:30",
    "days_available": 30,
-   "rising_topic": "fed",
+   "rising_topic": "cpi",
    "rising_terms": [
     "盤台",
-    "g20",
     "台銀",
     "慘賠",
-    "積電慘"
+    "積電慘",
+    "g20"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-14 13:40",
+   "checked_at_taipei": "2026-12-14 16:30",
    "items": 10
   }
  },
