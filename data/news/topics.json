@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-15 16:30",
+ "generated_at_taipei": "2026-12-15 21:00",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-11",
@@ -7,40 +7,40 @@
   {
    "topic": "fed",
    "label": "Fed／利率",
-   "count_1d": 42,
-   "count_7d": 399,
-   "count_30d": 962,
-   "rise": 1.78,
+   "count_1d": 41,
+   "count_7d": 404,
+   "count_30d": 967,
+   "rise": 1.79,
    "sample_ids": [
     "d0d0930caf4f908a",
     "7d236629684d16d9",
     "df5e436ca74d4a86",
-    "63fe122e3046a4bf",
-    "1c16770eb052579c"
+    "ce4043385874ea7a",
+    "073d45e5fe98b689"
    ]
   },
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 41,
-   "count_7d": 89,
-   "count_30d": 470,
-   "rise": 0.81,
+   "count_1d": 45,
+   "count_7d": 94,
+   "count_30d": 475,
+   "rise": 0.85,
    "sample_ids": [
-    "53b204447d121680",
-    "008caf8282ccb75c",
-    "419f073c91073cfb",
-    "5bd672c96e04b134",
-    "c23469c2839a4a41"
+    "429176d952bc1dbf",
+    "37997fd1d5bca034",
+    "249c2aae28b3c9f7",
+    "ce7a8d9cc8eda4ce",
+    "53b204447d121680"
    ]
   },
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 14,
-   "count_7d": 47,
-   "count_30d": 161,
-   "rise": 1.25,
+   "count_1d": 11,
+   "count_7d": 46,
+   "count_30d": 160,
+   "rise": 1.23,
    "sample_ids": [
     "9aa48b28d571b540",
     "203257b6507220ab",
@@ -52,76 +52,76 @@
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 84,
+   "count_1d": 75,
    "count_7d": 262,
    "count_30d": 1063,
    "rise": 1.06,
    "sample_ids": [
-    "e5d6fbac0c792645",
-    "b95c3f448bc14c52",
-    "565d943bb3dc3e4b",
-    "ece6357a9369a8f5",
-    "e705dec7fcc86d34"
+    "a597e0060d65063d",
+    "ce1cc059995696b1",
+    "89d6cbc63dabd1ce",
+    "4ba6316c67442954",
+    "39055cbf1c376e22"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 53,
-   "count_7d": 225,
-   "count_30d": 875,
-   "rise": 1.1,
+   "count_1d": 54,
+   "count_7d": 230,
+   "count_30d": 880,
+   "rise": 1.12,
    "sample_ids": [
-    "807a2e5f510feef2",
-    "53f288beb8aab8bb",
-    "0582bd4f5d049a30",
-    "a3d0e3c5f809a393",
-    "d7d514a1f7e77185"
+    "1e5cdad5a167aa7f",
+    "22eb854962f43b96",
+    "52be84e9ce5d5932",
+    "3a0c31ed70500003",
+    "a51bdd896937d88c"
    ]
   },
   {
    "topic": "oil",
    "label": "油價",
-   "count_1d": 6,
-   "count_7d": 29,
-   "count_30d": 91,
-   "rise": 1.37,
+   "count_1d": 7,
+   "count_7d": 31,
+   "count_30d": 93,
+   "rise": 1.43,
    "sample_ids": [
     "86e5e94c01ad3482",
     "b5a194dc35187ba6",
-    "5d25476566dcc2ac",
     "686416fdbe8feebc",
+    "146491c24811a99c",
     "836c96cd8d871b92"
    ]
   },
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 7,
-   "count_7d": 38,
-   "count_30d": 121,
-   "rise": 1.35,
+   "count_1d": 13,
+   "count_7d": 44,
+   "count_30d": 127,
+   "rise": 1.48,
    "sample_ids": [
+    "a05bba404cf1c89c",
+    "89943eee9ea21379",
     "0582bd4f5d049a30",
     "c4e2c9c9c34ccabc",
-    "c4bd4bac97ea999e",
-    "54e2a04b2679725e",
-    "51cf0da180b14790"
+    "54e2a04b2679725e"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 6,
-   "count_7d": 71,
-   "count_30d": 167,
-   "rise": 1.82,
+   "count_1d": 8,
+   "count_7d": 73,
+   "count_30d": 169,
+   "rise": 1.85,
    "sample_ids": [
     "793b44b7e4a9c097",
-    "627b0f820a9864c7",
-    "f46db0197e7ece53",
-    "a4d7aad5dc7972b9",
-    "47d197f596e57901"
+    "48fae4cd82bf4b3b",
+    "38bd80fd65dad8bc",
+    "793b44b7e4a9c097",
+    "627b0f820a9864c7"
    ]
   },
   {
@@ -136,16 +136,16 @@
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 37,
-   "count_7d": 234,
-   "count_30d": 753,
+   "count_1d": 33,
+   "count_7d": 233,
+   "count_30d": 752,
    "rise": 1.33,
    "sample_ids": [
+    "48fae4cd82bf4b3b",
+    "5236dad06cd3c01b",
+    "61b967984996a459",
     "bbf28942fb2f2312",
-    "46c8f32597dc8e4d",
-    "c9b9f3ca71f09ea6",
-    "e3ab38dd16c88b81",
-    "53f288beb8aab8bb"
+    "46c8f32597dc8e4d"
    ]
   },
   {
@@ -177,106 +177,158 @@
  "rising_terms": [
   {
    "term": "g20",
-   "count_1d": 54,
-   "count_30d": 80,
-   "score": 28.47,
+   "count_1d": 56,
+   "count_30d": 86,
+   "score": 27.53,
    "sample_ids": [
-    "6c445286dc2c5335",
-    "212cef5ac7b1a433",
-    "e705dec7fcc86d34",
-    "791c7067b5cfa255",
-    "120f265fecb66f4e"
+    "89d6cbc63dabd1ce",
+    "e3cde77181e9411f",
+    "89943eee9ea21379",
+    "a476fc0a85b29041",
+    "ce7a8d9cc8eda4ce"
    ]
   },
   {
    "term": "skydive",
-   "count_1d": 23,
-   "count_30d": 23,
-   "score": 23.0,
+   "count_1d": 22,
+   "count_30d": 22,
+   "score": 22.0,
    "sample_ids": [
+    "5896edc9aa74359d",
     "8b493f7482802177",
     "18583ef45ed46ea7",
-    "54e2a04b2679725e",
-    "c2c795529046c565",
-    "444d7df6eda20872"
-   ]
-  },
-  {
-   "term": "配息",
-   "count_1d": 46,
-   "count_30d": 102,
-   "score": 15.69,
-   "sample_ids": [
-    "ceaa667293185dfa",
-    "799b5e463a57c439",
-    "ae7091606a9cf0a0",
-    "3495a89f5085ff60",
-    "306b044cc5ad2e05"
+    "14311006c7f7b773",
+    "54e2a04b2679725e"
    ]
   },
   {
    "term": "oracle",
-   "count_1d": 19,
-   "count_30d": 29,
-   "score": 14.13,
+   "count_1d": 20,
+   "count_30d": 33,
+   "score": 13.81,
    "sample_ids": [
-    "25f1c8e142b06935",
-    "ceeedc742acfb4b2",
-    "289fa1ec3926a9aa",
-    "07401afb0a69b02d",
-    "0499500dc7a0f5f9"
+    "bf7d5db599906788",
+    "5bbac12f3959463d",
+    "79351392cf286b56",
+    "4d6c35f2b7632b07",
+    "805ae9430c1e8e08"
    ]
   },
   {
-   "term": "後買",
-   "count_1d": 13,
-   "count_30d": 17,
-   "score": 11.42,
+   "term": "配息",
+   "count_1d": 38,
+   "count_30d": 102,
+   "score": 11.85,
    "sample_ids": [
-    "d67f8aa36f88d83e",
-    "3495a89f5085ff60",
-    "989a74ab8a1b1d69",
-    "1c182dc1161753a5",
-    "a6dc5bcb259a1408"
+    "cf0741e2ba3e568e",
+    "68f30aa48247a9f9",
+    "aacda12f4afac998",
+    "ceaa667293185dfa",
+    "799b5e463a57c439"
    ]
   },
   {
-   "term": "norman",
+   "term": "driving",
+   "count_1d": 14,
+   "count_30d": 20,
+   "score": 11.6,
+   "sample_ids": [
+    "00e0b7f825cbe95c",
+    "f3b4131d045d1114",
+    "65532dc82e683134",
+    "8a60a6fb4d9d73f9",
+    "0d208f35fe37ced0"
+   ]
+  },
+  {
+   "term": "息大",
    "count_1d": 11,
    "count_30d": 11,
    "score": 11.0,
    "sample_ids": [
-    "59e0363ba8b20b0e",
-    "24dc3a7241e2677a",
-    "266109c00eafab3e",
-    "4d0e1d9d4195b2d8",
-    "4c14a8f961c867fe"
+    "ff26e64f4ee06501",
+    "cf0741e2ba3e568e",
+    "7a15ab2660d63549",
+    "d042b06ab9343c12",
+    "c02aa28ecb14ea7b"
+   ]
+  },
+  {
+   "term": "assisted",
+   "count_1d": 12,
+   "count_30d": 17,
+   "score": 10.24,
+   "sample_ids": [
+    "00e0b7f825cbe95c",
+    "f3b4131d045d1114",
+    "8a60a6fb4d9d73f9",
+    "0d208f35fe37ced0",
+    "a1f0a8720c91ba8f"
    ]
   },
   {
    "term": "操控",
-   "count_1d": 11,
-   "count_30d": 11,
-   "score": 11.0,
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
    "sample_ids": [
     "8b493f7482802177",
     "18583ef45ed46ea7",
     "54e2a04b2679725e",
     "c2c795529046c565",
-    "444d7df6eda20872"
+    "1312b919caed30b0"
    ]
   },
   {
-   "term": "gemini",
-   "count_1d": 17,
-   "count_30d": 36,
-   "score": 10.27,
+   "term": "統一台",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
    "sample_ids": [
-    "77e2b93a8c498969",
-    "3ce63bfa78d8c7e9",
-    "7da994afd93b44cc",
-    "c9156d56343bf760",
-    "e4fb52f697c9fe66"
+    "0f3fca87edc80028",
+    "3534cbf262314344",
+    "bcb2bec4261bdc9e",
+    "bca33ed163c46ad4",
+    "a36001d6b734ab9c"
+   ]
+  },
+  {
+   "term": "股增",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
+   "sample_ids": [
+    "0f3fca87edc80028",
+    "3534cbf262314344",
+    "bcb2bec4261bdc9e",
+    "bca33ed163c46ad4",
+    "a36001d6b734ab9c"
+   ]
+  },
+  {
+   "term": "後買",
+   "count_1d": 12,
+   "count_30d": 18,
+   "score": 9.94,
+   "sample_ids": [
+    "e23ad32514bf8c27",
+    "e8da6021781d656e",
+    "d67f8aa36f88d83e",
+    "3495a89f5085ff60",
+    "f533474c8e424dc0"
+   ]
+  },
+  {
+   "term": "論壇",
+   "count_1d": 10,
+   "count_30d": 12,
+   "score": 9.35,
+   "sample_ids": [
+    "e060654053389ee7",
+    "43c9157764816ecd",
+    "871b629c98f3ee03",
+    "2f3f06f8df4803ea",
+    "d7d514a1f7e77185"
    ]
   },
   {
@@ -289,85 +341,33 @@
     "18583ef45ed46ea7",
     "54e2a04b2679725e",
     "c2c795529046c565",
-    "444d7df6eda20872"
-   ]
-  },
-  {
-   "term": "買進日",
-   "count_1d": 10,
-   "count_30d": 13,
-   "score": 9.06,
-   "sample_ids": [
-    "989a74ab8a1b1d69",
-    "1c182dc1161753a5",
-    "a6dc5bcb259a1408",
-    "f533474c8e424dc0",
-    "77c825a164c8d33f"
-   ]
-  },
-  {
-   "term": "sources",
-   "count_1d": 9,
-   "count_30d": 9,
-   "score": 9.0,
-   "sample_ids": [
-    "e5d6fbac0c792645",
-    "e5d6fbac0c792645",
-    "a4725de86de65b90",
-    "7d8b839826c9cf98",
-    "1c03bbe007aaa344"
+    "1312b919caed30b0"
    ]
   },
   {
    "term": "縮水",
-   "count_1d": 11,
-   "count_30d": 21,
-   "score": 8.18,
+   "count_1d": 12,
+   "count_30d": 24,
+   "score": 8.49,
    "sample_ids": [
+    "aacda12f4afac998",
     "306b044cc5ad2e05",
     "098f7301104c449f",
     "d4f886f965cbd702",
-    "983010a0194c3d59",
-    "4ffc94635e2ad57f"
+    "983010a0194c3d59"
    ]
   },
   {
-   "term": "features",
-   "count_1d": 9,
-   "count_30d": 12,
-   "score": 8.16,
+   "term": "shipments",
+   "count_1d": 15,
+   "count_30d": 38,
+   "score": 8.37,
    "sample_ids": [
-    "31cdb6391f4b27ee",
-    "27de7ee944bb6591",
-    "f9015fd7199790d4",
-    "0d30a0229f4f6c13",
-    "524189dba2eb8c43"
-   ]
-  },
-  {
-   "term": "voice",
-   "count_1d": 8,
-   "count_30d": 8,
-   "score": 8.0,
-   "sample_ids": [
-    "77ac2bd6b9203651",
-    "21a6c4b50b0803b6",
-    "aad7b59dc422c16d",
-    "e5aa7aa20e55d4f8",
-    "da9eb265b6a7435d"
-   ]
-  },
-  {
-   "term": "就能",
-   "count_1d": 8,
-   "count_30d": 8,
-   "score": 8.0,
-   "sample_ids": [
-    "54e2a04b2679725e",
-    "c2c795529046c565",
-    "444d7df6eda20872",
-    "1312b919caed30b0",
-    "eb0281277bbcbb78"
+    "4ba6316c67442954",
+    "e5d6fbac0c792645",
+    "a498c248b5d0987e",
+    "dd26f3822822dc74",
+    "e5d6fbac0c792645"
    ]
   }
  ]
