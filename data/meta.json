@@ -848,36 +848,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-15 08:20",
-   "items": 1729,
+   "last": "2026-12-15 11:10",
+   "items": 1832,
    "by_tier": {
-    "2": 1309,
-    "4": 407,
+    "4": 398,
+    "2": 1421,
     "1": 10,
     "3": 3
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1025,
-   "url_total": 1031,
-   "time_suspect_detected": 41,
-   "time_fixed": 41,
-   "time_removed": 0
+   "url_ok": 1110,
+   "url_total": 1127,
+   "time_suspect_detected": 38,
+   "time_fixed": 37,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-12",
-   "checked_at_taipei": "2026-12-15 08:20",
+   "checked_at_taipei": "2026-12-15 11:10",
    "items": 5
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-15 06:36",
-   "items": 200,
+   "last": "2026-12-15 09:54",
+   "items": 219,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-15 08:20"
+   "checked_at_taipei": "2026-12-15 11:10"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -931,14 +931,14 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-15 08:20",
+   "last": "2026-12-15 11:10",
    "days_available": 30,
    "rising_topic": "cpi",
    "rising_terms": [
     "g20",
     "盤台",
-    "台銀",
     "skydive",
+    "台銀",
     "慘賠"
    ]
   },
@@ -946,7 +946,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-15 08:20",
+   "checked_at_taipei": "2026-12-15 11:10",
    "items": 10
   }
  },
