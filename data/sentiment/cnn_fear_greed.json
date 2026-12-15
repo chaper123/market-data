@@ -1,54 +1,54 @@
 {
- "fetched_at_taipei": "2026-12-15 06:15",
- "time_utc": "2026-12-14T22:00:58+00:00",
- "score": 23.94,
+ "fetched_at_taipei": "2026-12-16 00:12",
+ "time_utc": "2026-12-15T16:09:31+00:00",
+ "score": 23.14,
  "rating": "extreme fear",
- "previous_close": 24.46,
- "previous_1_week": 31.29,
+ "previous_close": 23.94,
+ "previous_1_week": 29.29,
  "previous_1_month": 37.37,
- "previous_1_year": 39.29,
+ "previous_1_year": 49.31,
  "components": {
   "market_momentum_sp500": {
    "score": 1.4,
    "rating": "extreme fear",
-   "time_utc": "2026-12-14T21:53:31Z",
-   "value": 6984.58
+   "time_utc": "2026-12-15T16:00:13Z",
+   "value": 6946.38
   },
   "stock_price_strength": {
-   "score": 33.8,
+   "score": 35.4,
    "rating": "fear",
-   "time_utc": "2026-12-14T22:00:58Z",
-   "value": -6.9742107659432895
+   "time_utc": "2026-12-15T15:55:14Z",
+   "value": -6.66588217108722
   },
   "stock_price_breadth": {
-   "score": 49.4,
+   "score": 45.2,
    "rating": "neutral",
-   "time_utc": "2026-12-14T22:00:56Z",
-   "value": 520.74766774137
+   "time_utc": "2026-12-15T15:55:10Z",
+   "value": 472.914990036785
   },
   "put_call_options": {
-   "score": 19.2,
+   "score": 11.2,
    "rating": "extreme fear",
-   "time_utc": "2026-12-14T21:25:46Z",
-   "value": 0.864954292562956
+   "time_utc": "2026-12-15T15:55:10Z",
+   "value": 0.894608064348054
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-14T21:15:01Z",
-   "value": 24.61
+   "time_utc": "2026-12-15T15:55:01Z",
+   "value": 25.28
   },
   "junk_bond_demand": {
-   "score": 5.4,
+   "score": 7.2,
    "rating": "extreme fear",
-   "time_utc": "2026-12-14T21:10:00Z",
-   "value": 1.3130703843626799
+   "time_utc": "2026-12-15T15:55:03Z",
+   "value": 1.30827738226327
   },
   "safe_haven_demand": {
-   "score": 8.4,
+   "score": 11.4,
    "rating": "extreme fear",
-   "time_utc": "2026-12-14T20:59:59Z",
-   "value": -7.7857950494200105
+   "time_utc": "2026-12-15T16:09:31Z",
+   "value": -7.10566973964
   }
  },
  "source": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"

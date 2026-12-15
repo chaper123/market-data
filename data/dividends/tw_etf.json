@@ -1,7 +1,7 @@
 {
- "generated_at_taipei": "2026-12-15 06:15",
+ "generated_at_taipei": "2026-12-16 00:12",
  "source": "FinMind TaiwanStockDividend（歷史、發放日）＋證交所 OpenAPI TWT48U_ALL（除權除息預告）",
- "since": "2022-12-15",
+ "since": "2022-12-16",
  "etfs": {
   "009816": {
    "events": [],
@@ -49,18 +49,9 @@
      "reference_price": null
     }
    ],
-   "ttm_cash": 1.67,
-   "ttm_count": 3,
+   "ttm_cash": 1.83,
+   "ttm_count": 4,
    "last": {
-    "ex_date": "2026-09-16",
-    "pay_date": "2026-10-13",
-    "cash": 0.63,
-    "year": "115",
-    "source": "FinMind",
-    "official_checked": false,
-    "reference_price": 28.23
-   },
-   "next": {
     "ex_date": "2026-12-16",
     "pay_date": "2027-01-11",
     "cash": 0.16,
@@ -68,7 +59,8 @@
     "source": "FinMind",
     "official_checked": true,
     "reference_price": null
-   }
+   },
+   "next": null
   },
   "0050": {
    "events": [
@@ -550,24 +542,17 @@
      "official_checked": true
     }
    ],
-   "ttm_cash": 3.42,
+   "ttm_cash": 4.13,
    "ttm_count": 4,
    "last": {
-    "ex_date": "2026-09-16",
-    "pay_date": "2026-10-15",
-    "cash": 1.1,
-    "year": "115",
-    "source": "FinMind",
-    "official_checked": false
-   },
-   "next": {
     "ex_date": "2026-12-16",
     "pay_date": "2027-01-13",
     "cash": 1.25,
     "year": "115",
     "source": "FinMind",
     "official_checked": true
-   }
+   },
+   "next": null
   },
   "00735": {
    "events": [
