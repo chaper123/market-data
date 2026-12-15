@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-16 03:50",
+ "tv_fetched_at_taipei": "2026-12-16 04:53",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -58,7 +58,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 637.59 ≠ 641.02（可能是盤中數字）"
+   "rating_skipped": "收盤 636.18 ≠ 641.02（可能是盤中數字）"
   },
   "GOOGL": {
    "code": "GOOGL",
@@ -113,7 +113,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 264.52 ≠ 266.59（可能是盤中數字）"
+   "rating_skipped": "收盤 263.55 ≠ 266.59（可能是盤中數字）"
   },
   "NVDA": {
    "code": "NVDA",
@@ -171,7 +171,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 120.55 ≠ 123.62（可能是盤中數字）；SMA20 不一致"
+   "rating_skipped": "收盤 120.29 ≠ 123.62（可能是盤中數字）；SMA20 不一致"
   },
   "TSLA": {
    "code": "TSLA",
@@ -229,7 +229,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 367.18 ≠ 362.57（可能是盤中數字）"
+   "rating_skipped": "收盤 366.93 ≠ 362.57（可能是盤中數字）"
   },
   "SPCX": {
    "code": "SPCX",
@@ -283,7 +283,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 128,
-   "rating_skipped": "收盤 148.48 ≠ 146.95（可能是盤中數字）"
+   "rating_skipped": "收盤 149.74 ≠ 146.95（可能是盤中數字）"
   },
   "AAPL": {
    "code": "AAPL",
@@ -341,7 +341,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 329.97 ≠ 332.67（可能是盤中數字）"
+   "rating_skipped": "收盤 329.04 ≠ 332.67（可能是盤中數字）"
   },
   "ANT": {
    "code": "ANT",
@@ -391,7 +391,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 17,
-   "rating_skipped": "收盤 129.50 ≠ 123.21（可能是盤中數字）"
+   "rating_skipped": "收盤 130.08 ≠ 123.21（可能是盤中數字）"
   },
   "IAUM": {
    "code": "IAUM",
@@ -445,7 +445,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 37.01 ≠ 36.48（可能是盤中數字）"
+   "rating_skipped": "收盤 36.95 ≠ 36.48（可能是盤中數字）"
   },
   "ARKK": {
    "code": "ARKK",
@@ -503,7 +503,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 69.85 ≠ 69.12（可能是盤中數字）"
+   "rating_skipped": "收盤 69.70 ≠ 69.12（可能是盤中數字）"
   },
   "ARKQ": {
    "code": "ARKQ",
@@ -619,7 +619,7 @@
    },
    "last_date": "2026-12-14",
    "rows": 500,
-   "rating_skipped": "收盤 27.56 ≠ 27.69（可能是盤中數字）"
+   "rating_skipped": "收盤 27.59 ≠ 27.69（可能是盤中數字）"
   },
   "009816": {
    "code": "009816",
