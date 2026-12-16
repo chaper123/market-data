@@ -1,22 +1,22 @@
 {
- "fetched_at_taipei": "2026-12-16 06:15",
+ "fetched_at_taipei": "2026-12-16 14:07",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
    "kind": "etf",
-   "fwd_pe": 16.38,
+   "fwd_pe": 16.08,
    "peg": null,
-   "pe": 20.74,
+   "pe": 20.35,
    "price": 633.02,
    "price_date": "2026-12-15",
    "price_time": "Dec 15, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/etf/voo/",
-   "implied_eps": 30.5217,
+   "implied_eps": 31.1066,
    "week": {
     "ref_date": "2026-12-08",
     "ref_ratio": 21.65,
-    "eps_change_pct": -0.76
+    "eps_change_pct": 1.14
    }
   },
   "GOOGL": {
@@ -43,7 +43,7 @@
   "NVDA": {
    "kind": "stock",
    "fwd_pe": 8.27,
-   "peg": 0.19,
+   "peg": 0.18,
    "pe": 12.81,
    "price": 119.22,
    "price_date": "2026-12-15",
@@ -63,19 +63,19 @@
   },
   "TSLA": {
    "kind": "stock",
-   "fwd_pe": 172.19,
-   "peg": 4.96,
-   "pe": 402.32,
+   "fwd_pe": 171.84,
+   "peg": 5.0,
+   "pe": 402.31,
    "price": 366.18,
    "price_date": "2026-12-15",
    "price_time": "Dec 15, 2026, 4:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/stocks/tsla/statistics/",
-   "implied_eps": 2.1266,
+   "implied_eps": 2.1309,
    "week": {
     "ref_date": "2026-12-08",
     "ref_ratio": 171.49,
-    "eps_change_pct": -0.0
+    "eps_change_pct": 0.2
    },
    "earnings_dates": [
     "2027-01-27"
@@ -106,7 +106,7 @@
   "AAPL": {
    "kind": "stock",
    "fwd_pe": 34.81,
-   "peg": 4.0,
+   "peg": 3.94,
    "pe": 36.49,
    "price": 327.68,
    "price_date": "2026-12-15",

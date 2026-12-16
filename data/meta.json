@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-15T22:15:17Z",
- "generated_at_taipei": "2026-12-16 06:15",
+ "generated_at_utc": "2026-12-16T06:07:15Z",
+ "generated_at_taipei": "2026-12-16 14:07",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -11,11 +11,11 @@
    "last_close": 633.02,
    "prev_close": 641.02001953125,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 633.02、yahoo 633.02001953125 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 633.02；裁判 nasdaq 633.02，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 633.02、yahoo 633.02001953125 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 633.02；裁判 nasdaq 633.02，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/GOOGL": {
@@ -27,11 +27,11 @@
    "last_close": 262.57,
    "prev_close": 266.5899963378906,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 262.57、yahoo 262.57000732421875 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 262.57；裁判 nasdaq 262.57，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 262.57、yahoo 262.57000732421875 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 262.57；裁判 nasdaq 262.57，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/NVDA": {
@@ -43,11 +43,11 @@
    "last_close": 119.22,
    "prev_close": 123.62000274658203,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 119.22、yahoo 119.22000122070312 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 119.22；裁判 nasdaq 119.22，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 119.22、yahoo 119.22000122070312 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 119.22；裁判 nasdaq 119.22，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/TSLA": {
@@ -59,11 +59,11 @@
    "last_close": 366.18,
    "prev_close": 362.57000732421875,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 366.18、yahoo 366.17999267578125 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 366.18；裁判 nasdaq 366.18，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 366.18、yahoo 366.17999267578125 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 366.18；裁判 nasdaq 366.18，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/SPCX": {
@@ -75,11 +75,11 @@
    "last_close": 149.25,
    "prev_close": 146.9499969482422,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 149.25、yahoo 149.25 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 149.25；裁判 nasdaq 149.25，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 149.25、yahoo 149.25 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 149.25；裁判 nasdaq 149.25，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/AAPL": {
@@ -91,11 +91,11 @@
    "last_close": 327.68,
    "prev_close": 332.6700134277344,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 327.68、yahoo 327.67999267578125 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 327.68；裁判 nasdaq 327.68，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 327.68、yahoo 327.67999267578125 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 327.68；裁判 nasdaq 327.68，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/ANT": {
@@ -107,11 +107,11 @@
    "last_close": 129.22,
    "prev_close": 123.20999908447266,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 129.22、yahoo 129.22000122070312 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 129.22；裁判 nasdaq 129.22，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 129.22、yahoo 129.22000122070312 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 129.22；裁判 nasdaq 129.22，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/IAUM": {
@@ -123,11 +123,11 @@
    "last_close": 36.88,
    "prev_close": 36.47999954223633,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 36.88、yahoo 36.880001068115234 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 36.88；裁判 nasdaq 36.88，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 36.88、yahoo 36.880001068115234 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 36.88；裁判 nasdaq 36.88，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/ARKK": {
@@ -139,11 +139,11 @@
    "last_close": 69.44,
    "prev_close": 69.12000274658203,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 69.44、yahoo 69.44000244140625 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 69.44；裁判 nasdaq 69.44，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 69.44、yahoo 69.44000244140625 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 69.44；裁判 nasdaq 69.44，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/ARKQ": {
@@ -155,11 +155,11 @@
    "last_close": 99.47,
    "prev_close": 100.0,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 99.47、yahoo 99.47000122070312 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 99.47；裁判 nasdaq 99.47，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 99.47、yahoo 99.47000122070312 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 99.47；裁判 nasdaq 99.47，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "us/ARKX": {
@@ -171,11 +171,11 @@
    "last_close": 27.47,
    "prev_close": 27.690000534057617,
    "history_mismatch": 0,
-   "last_bar_source": "moneydj",
-   "last_bar_votes": "2026-12-15 moneydj 27.47、yahoo 27.469999313354492 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 27.47；裁判 nasdaq 27.47，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
-   "cross_check": "最後一根：2026-12-15 moneydj 27.47、yahoo 27.469999313354492 一致；保留期間兩家收盤差 >0.5% 共 0 根",
+   "last_bar_referee": true,
+   "cross_check": "最後一根：2026-12-15 moneydj 27.47；裁判 nasdaq 27.47，與 moneydj 一致；保留期間兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "tw/009816": {
@@ -262,81 +262,81 @@
   "fx/usdtwd_mid": {
    "status": "ok",
    "source": "Yahoo TWD=X 收盤（市場中間價，不是台銀即期賣出）",
-   "rows": 517,
+   "rows": 518,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_rate": 33.102
+   "last": "2026-12-16",
+   "last_rate": 33.095
   },
   "macro/SPX": {
    "status": "ok",
    "source": "yahoo ^GSPC",
-   "rows": 501,
+   "rows": 500,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 6893.4599609375,
-   "prev_close": 6984.580078125,
+   "last": "2026-12-14",
+   "last_close": 6984.580078125,
+   "prev_close": 7066.169921875,
    "name": "S&P 500",
-   "cross_check": "2026-12-15 收盤 6893.4599609375 vs cnyes 6893.46（差 -0.00%）",
+   "cross_check": "2026-12-14 收盤 6984.580078125 vs cnyes 6984.58（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/IXIC": {
    "status": "ok",
    "source": "yahoo ^IXIC",
-   "rows": 501,
+   "rows": 500,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 23106.427734375,
-   "prev_close": 23308.75,
+   "last": "2026-12-14",
+   "last_close": 23308.75,
+   "prev_close": 23587.9609375,
    "name": "Nasdaq 綜合指數",
-   "cross_check": "2026-12-15 收盤 23106.427734375 vs cnyes 23106.427（差 +0.00%）",
+   "cross_check": "2026-12-14 收盤 23308.75 vs cnyes 23308.749（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/SOX": {
    "status": "ok",
    "source": "yahoo ^SOX",
-   "rows": 501,
+   "rows": 500,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 8840.1865234375,
-   "prev_close": 8886.080078125,
+   "last": "2026-12-14",
+   "last_close": 8886.080078125,
+   "prev_close": 9167.83984375,
    "name": "費城半導體指數",
-   "cross_check": "2026-12-15 收盤 8840.1865234375 vs cnyes 8840.186（差 +0.00%）",
+   "cross_check": "2026-12-14 收盤 8886.080078125 vs cnyes 8886.083（差 -0.00%）",
    "cross_check_ok": true
   },
   "macro/VIX": {
    "status": "ok",
    "source": "yahoo ^VIX",
-   "rows": 504,
+   "rows": 503,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 25.399999618530273,
-   "prev_close": 24.610000610351562,
+   "last": "2026-12-14",
+   "last_close": 24.610000610351562,
+   "prev_close": 23.25,
    "name": "VIX 波動率指數",
    "cross_check": "無第二來源，未核對"
   },
   "macro/TNX": {
    "status": "ok",
    "source": "yahoo ^TNX",
-   "rows": 501,
+   "rows": 500,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 4.8389997482299805,
-   "prev_close": 4.859000205993652,
+   "last": "2026-12-14",
+   "last_close": 4.859000205993652,
+   "prev_close": 4.882999897003174,
    "name": "美國 10 年期公債殖利率（%）",
    "cross_check": "無第二來源，未核對"
   },
   "macro/DXY": {
    "status": "ok",
    "source": "yahoo DX-Y.NYB",
-   "rows": 503,
+   "rows": 502,
    "first": "2024-12-16",
-   "last": "2026-12-15",
-   "last_close": 105.80599975585938,
-   "prev_close": 105.91999816894531,
+   "last": "2026-12-14",
+   "last_close": 105.91999816894531,
+   "prev_close": 105.51000213623047,
    "name": "美元指數",
    "cutoff": "2026-12-15",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
-   "cross_check": "2026-12-15 收盤 105.80599975585938 vs cnyes 105.812（差 -0.01%）",
+   "cross_check": "2026-12-14 收盤 105.91999816894531 vs cnyes 105.919（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/GOLD": {
@@ -345,7 +345,7 @@
    "rows": 503,
    "first": "2024-12-16",
    "last": "2026-12-15",
-   "last_close": 3724.89990234375,
+   "last_close": 3738.10009765625,
    "prev_close": 3689.60009765625,
    "name": "COMEX 黃金期貨（近月）",
    "cutoff": "2026-12-15",
@@ -358,7 +358,7 @@
    "rows": 503,
    "first": "2024-12-16",
    "last": "2026-12-15",
-   "last_close": 76.12000274658203,
+   "last_close": 76.08000183105469,
    "prev_close": 77.5199966430664,
    "name": "WTI 原油期貨（近月）",
    "cutoff": "2026-12-15",
@@ -371,15 +371,15 @@
    "rows": 501,
    "first": "2024-12-16",
    "last": "2026-12-15",
-   "last_close": 317.4100036621094,
+   "last_close": 317.41,
    "prev_close": 323.20001220703125,
    "history_mismatch": 0,
-   "last_bar_source": "yahoo",
-   "last_bar_votes": "2026-12-15 yahoo 317.4100036621094、moneydj 317.41 一致",
+   "last_bar_source": "nasdaq",
+   "last_bar_votes": "2026-12-15 moneydj 317.41；裁判 nasdaq 317.41，與 moneydj 一致",
    "last_bar_single_source": false,
-   "last_bar_referee": false,
+   "last_bar_referee": true,
    "name": "台積電 ADR",
-   "cross_check": "最後一根：2026-12-15 yahoo 317.4100036621094、moneydj 317.41 一致；兩家收盤差 >0.5% 共 0 根",
+   "cross_check": "最後一根：2026-12-15 moneydj 317.41；裁判 nasdaq 317.41，與 moneydj 一致；兩家收盤差 >0.5% 共 0 根",
    "cross_check_ok": true
   },
   "macro/KOSPI": {
@@ -399,10 +399,10 @@
    "rows": 303,
    "first": "2025-10-15",
    "last": "2026-12-15",
-   "last_score": 22.09,
-   "score_now": 22.09,
+   "last_score": 22.06,
+   "score_now": 22.06,
    "rating_now": "extreme fear",
-   "time_utc": "2026-12-15T22:00:32+00:00",
+   "time_utc": "2026-12-16T01:00:00+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
@@ -415,7 +415,7 @@
    "last_rate": 33.165,
    "last_spot_buy": 33.065,
    "last_cash_sell": 33.385,
-   "cross_check": "2026-12-15 即期賣出 33.165 vs Yahoo 中間價 33.102（差 +0.063 元，正常 -0.3～+0.4）",
+   "cross_check": "2026-12-15 即期賣出 33.165 vs Yahoo 中間價 33.0546（差 +0.110 元，正常 -0.3～+0.4）",
    "cross_check_ok": true
   },
   "valuation/earnings": {
@@ -436,12 +436,12 @@
    "source": "stockanalysis",
    "last": "2026-12-15",
    "price": 633.02,
-   "fwd_pe": 16.38,
+   "fwd_pe": 16.08,
    "peg": null,
-   "pe": 20.74,
+   "pe": 20.35,
    "cross_check": "2026-12-15 頁面股價 633.02 vs repo 收盤 633.02（差 +0.00%）",
    "cross_check_ok": true,
-   "week_check": "隱含 EPS 較 2026-12-08 -0.8%（超過 ±20% 要人工確認）",
+   "week_check": "隱含 EPS 較 2026-12-08 +1.1%（超過 ±20% 要人工確認）",
    "week_check_ok": true
   },
   "valuation/GOOGL": {
@@ -463,7 +463,7 @@
    "last": "2026-12-15",
    "price": 119.22,
    "fwd_pe": 8.27,
-   "peg": 0.19,
+   "peg": 0.18,
    "pe": 12.81,
    "cross_check": "2026-12-15 頁面股價 119.22 vs repo 收盤 119.22（差 +0.00%）",
    "cross_check_ok": true,
@@ -475,12 +475,12 @@
    "source": "stockanalysis",
    "last": "2026-12-15",
    "price": 366.18,
-   "fwd_pe": 172.19,
-   "peg": 4.96,
-   "pe": 402.32,
+   "fwd_pe": 171.84,
+   "peg": 5.0,
+   "pe": 402.31,
    "cross_check": "2026-12-15 頁面股價 366.18 vs repo 收盤 366.18（差 +0.00%）",
    "cross_check_ok": true,
-   "week_check": "隱含 EPS 較 2026-12-08 -0.0%（超過 ±20% 要人工確認）",
+   "week_check": "隱含 EPS 較 2026-12-08 +0.2%（超過 ±20% 要人工確認）",
    "week_check_ok": true
   },
   "valuation/SPCX": {
@@ -502,7 +502,7 @@
    "last": "2026-12-15",
    "price": 327.68,
    "fwd_pe": 34.81,
-   "peg": 4.0,
+   "peg": 3.94,
    "pe": 36.49,
    "cross_check": "2026-12-15 頁面股價 327.68 vs repo 收盤 327.68（差 +0.00%）",
    "cross_check_ok": true,
@@ -510,10 +510,18 @@
    "week_check_ok": true
   },
   "calendar/tw_holidays": {
-   "status": "stale",
-   "error": "OpenAPI 沒有 2026 年的資料",
+   "status": "ok",
    "source": "證交所 OpenAPI holidaySchedule",
-   "last": "2026-12-25"
+   "rows": 56,
+   "years": [
+    "2026",
+    "2027"
+   ],
+   "last": "2027-12-31",
+   "next_closed": "2026-12-25",
+   "cross_check": "單一來源（2026-11 起不再讀證交所網站 rwd 版核對）",
+   "cross_check_ok": null,
+   "this_year": "2026 年沿用上一次的 27 筆（OpenAPI 現在給的是 2027 年）"
   },
   "calendar/fomc": {
    "status": "ok",
@@ -615,11 +623,7 @@
     "009816",
     "00981A"
    ],
-   "reference_price_missing": {
-    "00981A": [
-     "2026-12-16"
-    ]
-   }
+   "reference_price_missing": {}
   },
   "dividends/tw_stock": {
    "status": "ok",
@@ -792,7 +796,7 @@
    "last_close": 35788,
    "last_change": -196,
    "last_change_pct": -0.54,
-   "checked_at_taipei": "2026-12-16 06:15",
+   "checked_at_taipei": "2026-12-16 14:07",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
@@ -951,14 +955,12 @@
    "items": 10
   }
  },
- "errors": [
-  "calendar tw_market: OpenAPI 沒有 2026 年的資料"
- ],
+ "errors": [],
  "us_cutoff_ny": "2026-12-15",
  "tw_cutoff_taipei": "2026-12-15",
  "summary": {
-  "ok": 67,
-  "stale": 1,
+  "ok": 68,
+  "stale": 0,
   "fail": 0
  },
  "cross_check_conflicts": []
