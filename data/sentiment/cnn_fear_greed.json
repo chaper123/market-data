@@ -1,7 +1,7 @@
 {
- "fetched_at_taipei": "2026-12-16 20:53",
- "time_utc": "2026-12-16T12:36:37+00:00",
- "score": 24.4,
+ "fetched_at_taipei": "2026-12-17 06:15",
+ "time_utc": "2026-12-16T21:57:11+00:00",
+ "score": 22.57,
  "rating": "extreme fear",
  "previous_close": 22.09,
  "previous_1_week": 27.91,
@@ -9,46 +9,46 @@
  "previous_1_year": 46.4,
  "components": {
   "market_momentum_sp500": {
-   "score": 1.2,
+   "score": 2.6,
    "rating": "extreme fear",
-   "time_utc": "2026-12-15T21:34:59Z",
-   "value": 6893.46
+   "time_utc": "2026-12-16T21:36:38Z",
+   "value": 6974.08
   },
   "stock_price_strength": {
-   "score": 34.4,
+   "score": 33.4,
    "rating": "fear",
-   "time_utc": "2026-12-15T23:59:59Z",
-   "value": -6.94716440448542
+   "time_utc": "2026-12-16T21:57:11Z",
+   "value": -7.16256247604926
   },
   "stock_price_breadth": {
-   "score": 43.8,
+   "score": 38.8,
    "rating": "fear",
-   "time_utc": "2026-12-15T23:59:51Z",
-   "value": 458.753309583204
+   "time_utc": "2026-12-16T21:57:11Z",
+   "value": 408.375588049305
   },
   "put_call_options": {
-   "score": 29,
-   "rating": "fear",
-   "time_utc": "2026-12-16T12:36:37Z",
-   "value": 0.829578179750129
+   "score": 9,
+   "rating": "extreme fear",
+   "time_utc": "2026-12-16T21:19:49Z",
+   "value": 0.905580951843822
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-16T12:36:31Z",
-   "value": 24.26
+   "time_utc": "2026-12-16T21:15:01Z",
+   "value": 23.77
   },
   "junk_bond_demand": {
-   "score": 4.4,
+   "score": 10.6,
    "rating": "extreme fear",
-   "time_utc": "2026-12-16T01:00:00Z",
-   "value": 1.31879190623748
+   "time_utc": "2026-12-16T21:10:00Z",
+   "value": 1.29822942869186
   },
   "safe_haven_demand": {
-   "score": 8,
+   "score": 13.4,
    "rating": "extreme fear",
-   "time_utc": "2026-12-15T20:59:59Z",
-   "value": -8.30384358805434
+   "time_utc": "2026-12-16T20:59:59Z",
+   "value": -6.33119297000469
   }
  },
  "source": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
