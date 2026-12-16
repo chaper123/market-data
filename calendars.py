@@ -2,7 +2,8 @@
 
 輸出 data/calendar/calendar.json：
   tw_market  證交所開休市日期：entries（date、name、description、trading＝當天其實有交易，例如「開始交易日」），
-             closed（週一～五休市的日期）。證交所 OpenAPI；明年的 OpenAPI 公布後收錄，之前沿用上一次的檔案
+             closed（週一～五休市的日期）。證交所 OpenAPI 一次只給一年，年底前就會換成明年的；
+             OpenAPI 沒有的年度沿用上一次的檔案（去年起）
   fomc       FOMC 會議（今年與已公布的未來年度）：start、end、sep（Fed 標 *，會公布經濟預測）、note
   earnings   可買個股下次財報日（取自 data/valuation/us.json，來源 Yahoo，is_estimate＝尚未正式公告）
   cpi        未取得：BLS 對 GitHub 機房回 403，尚未找到替代來源
@@ -37,16 +38,20 @@ def tw_entry(day, name, desc):
 
 def tw_market(today, previous=None):
     """證交所 OpenAPI 開休市日期。證交所網站的使用條款禁止程式下載，2026-11 起不再讀 rwd 版（原本拿來核對今年、
-    補明年）：OpenAPI 只給今年，明年的 OpenAPI 有就收，沒有就沿用上一次檔案裡已有的明年資料。"""
+    補明年）。OpenAPI 一次只給一年，12 月就會換成明年的：OpenAPI 有的年度用 OpenAPI，沒有的年度沿用上一次檔案
+    裡從去年起的資料（去年的留著，過了元旦，歷史日期才還認得出休市）。今年的兩邊都沒有就算失敗。"""
     year = today.year
     api = get_json(TWSE_OPENAPI)
     entries = [tw_entry(f"{int(x['Date'][:-4]) + 1911}-{x['Date'][-4:-2]}-{x['Date'][-2:]}", x["Name"],
                         x.get("Description")) for x in api]
-    if not entries or str(year) not in {e["date"][:4] for e in entries}:
-        raise RuntimeError(f"OpenAPI 沒有 {year} 年的資料")
     api_years = {e["date"][:4] for e in entries}
-    kept = [e for e in (previous or {}).get("entries", []) if e["date"][:4] > str(year) and e["date"][:4] not in api_years]
+    if not api_years & {str(year), str(year + 1)}:
+        raise RuntimeError(f"OpenAPI 沒有 {year} 或 {year + 1} 年的資料")
+    kept = [e for e in (previous or {}).get("entries", [])
+            if e["date"][:4] >= str(year - 1) and e["date"][:4] not in api_years]
     entries += kept
+    if str(year) not in {e["date"][:4] for e in entries}:
+        raise RuntimeError(f"OpenAPI 沒有 {year} 年的資料，上一次的檔案裡也沒有")
     entries.sort(key=lambda e: e["date"])
     closed = sorted({e["date"] for e in entries if not e["trading"]
                      and dt.date.fromisoformat(e["date"]).weekday() < 5})
@@ -54,10 +59,13 @@ def tw_market(today, previous=None):
          "years": sorted({e["date"][:4] for e in entries}), "last": entries[-1]["date"],
          "next_closed": next((d for d in closed if d >= today.isoformat()), None),
          "cross_check": "單一來源（2026-11 起不再讀證交所網站 rwd 版核對）", "cross_check_ok": None}
+    kept_years = [e["date"][:4] for e in kept]
+    if str(year) in kept_years:
+        m["this_year"] = f"{year} 年沿用上一次的 {kept_years.count(str(year))} 筆（OpenAPI 現在給的是 {'、'.join(sorted(api_years))} 年）"
     if str(year + 1) not in m["years"]:
         m["next_year"] = f"{year + 1} 年還沒有（OpenAPI 公布後自動收錄）"
-    elif kept:
-        m["next_year"] = f"{year + 1} 年沿用上一次的 {len(kept)} 筆"
+    elif str(year + 1) in kept_years:
+        m["next_year"] = f"{year + 1} 年沿用上一次的 {kept_years.count(str(year + 1))} 筆"
     return {"source": TWSE_OPENAPI, "entries": entries, "closed": closed}, m
 
 
