@@ -1,6 +1,6 @@
 {
- "fetched_at_taipei": "2026-12-16 17:56",
- "time_utc": "2026-12-16T09:41:16+00:00",
+ "fetched_at_taipei": "2026-12-16 18:28",
+ "time_utc": "2026-12-16T10:11:31+00:00",
  "score": 22.06,
  "rating": "extreme fear",
  "previous_close": 22.09,
@@ -35,8 +35,8 @@
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-16T09:41:16Z",
-   "value": 24.18
+   "time_utc": "2026-12-16T10:11:31Z",
+   "value": 24.35
   },
   "junk_bond_demand": {
    "score": 4.4,

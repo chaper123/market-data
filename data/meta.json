@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T09:56:54Z",
- "generated_at_taipei": "2026-12-16 17:56",
+ "generated_at_utc": "2026-12-16T10:28:52Z",
+ "generated_at_taipei": "2026-12-16 18:28",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -402,7 +402,7 @@
    "last_score": 22.06,
    "score_now": 22.06,
    "rating_now": "extreme fear",
-   "time_utc": "2026-12-16T09:41:16+00:00",
+   "time_utc": "2026-12-16T10:11:31+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
@@ -796,7 +796,7 @@
    "last_close": 35788,
    "last_change": -196,
    "last_change_pct": -0.54,
-   "checked_at_taipei": "2026-12-16 17:56",
+   "checked_at_taipei": "2026-12-16 18:28",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []

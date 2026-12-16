@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-16 17:56",
+ "generated_at_taipei": "2026-12-16 18:28",
  "tw_market": {
   "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "entries": [
@@ -480,7 +480,7 @@
  ],
  "earnings": {
   "source": "Yahoo quoteSummary（經 data/valuation/us.json）",
-  "fetched_at_taipei": "2026-12-16 17:56",
+  "fetched_at_taipei": "2026-12-16 18:28",
   "symbols": {
    "GOOGL": {
     "dates": [
