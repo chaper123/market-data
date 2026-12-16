@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-16 16:30",
+ "generated_at_taipei": "2026-12-16 21:00",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-12",
@@ -7,31 +7,31 @@
   {
    "topic": "fed",
    "label": "Fed／利率",
-   "count_1d": 48,
-   "count_7d": 309,
-   "count_30d": 960,
-   "rise": 1.38,
+   "count_1d": 50,
+   "count_7d": 317,
+   "count_30d": 968,
+   "rise": 1.4,
    "sample_ids": [
     "d0d0930caf4f908a",
     "7d236629684d16d9",
     "df5e436ca74d4a86",
-    "2aa933da83eb8c30",
-    "20a6745e9f150e45"
+    "ce737a0ed31592ce",
+    "13c075f610a5264a"
    ]
   },
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 29,
-   "count_7d": 90,
-   "count_30d": 474,
-   "rise": 0.81,
+   "count_1d": 32,
+   "count_7d": 96,
+   "count_30d": 480,
+   "rise": 0.86,
    "sample_ids": [
-    "2a5ebb92c8bcf518",
-    "2a5ebb92c8bcf518",
-    "dcabdac52d33f078",
-    "7332ad047bca7160",
-    "019605771562639b"
+    "a93030e28a5721d4",
+    "29f18081f5b4065d",
+    "5c864d64e58d0cfd",
+    "f688177fc1e40ab8",
+    "2a5ebb92c8bcf518"
    ]
   },
   {
@@ -52,31 +52,31 @@
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 76,
-   "count_7d": 255,
-   "count_30d": 1077,
-   "rise": 1.01,
+   "count_1d": 74,
+   "count_7d": 261,
+   "count_30d": 1083,
+   "rise": 1.03,
    "sample_ids": [
-    "43155c334d04967e",
-    "7a8b71b21ba504f9",
-    "a041dcb1b5f18cf5",
-    "4626738347e650d1",
-    "3dd5de5aa922f4e3"
+    "1cc7eeac8cb24aa2",
+    "4b94844e6d6c590f",
+    "7302c5f011e261ce",
+    "231026f284d7796a",
+    "160b1e41dc72e347"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 61,
-   "count_7d": 220,
-   "count_30d": 878,
-   "rise": 1.07,
+   "count_1d": 62,
+   "count_7d": 230,
+   "count_30d": 888,
+   "rise": 1.11,
    "sample_ids": [
-    "5d50cbc3d014500c",
-    "eaa2bac4f3a563a1",
-    "d812b65271d1abce",
-    "90a4c52679adb199",
-    "06cbc5ae412d5630"
+    "9817bf82c00832ac",
+    "92a973617d8b91bc",
+    "4b94844e6d6c590f",
+    "ff01a71aa9d3c172",
+    "0e69037cbe7f9b6a"
    ]
   },
   {
@@ -87,41 +87,41 @@
    "count_30d": 88,
    "rise": 1.27,
    "sample_ids": [
+    "7b563be57f7dea93",
     "886b5a8b13f39052",
     "a4b68b070fd328d2",
     "bdab65aaa0673c0c",
-    "686416fdbe8feebc",
-    "f2958a0479edc31b"
+    "686416fdbe8feebc"
    ]
   },
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 16,
-   "count_7d": 48,
-   "count_30d": 134,
-   "rise": 1.54,
+   "count_1d": 19,
+   "count_7d": 52,
+   "count_30d": 138,
+   "rise": 1.61,
    "sample_ids": [
-    "51cf0da180b14790",
-    "44acc66522b3bca2",
-    "59a0f87a7686a392",
-    "20d7a589bebd9add",
-    "8aa58b8f024bf9ea"
+    "e1e5c75dd0921a48",
+    "7302c5f011e261ce",
+    "4f749cdab70a0eee",
+    "8d18cb0db62eb8e8",
+    "1f3536d743e10031"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 5,
-   "count_7d": 63,
-   "count_30d": 161,
-   "rise": 1.68,
+   "count_1d": 8,
+   "count_7d": 67,
+   "count_30d": 165,
+   "rise": 1.74,
    "sample_ids": [
-    "2aa933da83eb8c30",
-    "a23c0e0dd5bdb819",
-    "f16abbee1829d9be",
-    "dcf7974b97afd6fb",
-    "48fae4cd82bf4b3b"
+    "ce737a0ed31592ce",
+    "8173b342c0bb7a3b",
+    "20a6745e9f150e45",
+    "216e6c9191e23339",
+    "a23c0e0dd5bdb819"
    ]
   },
   {
@@ -136,16 +136,16 @@
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 15,
-   "count_7d": 202,
-   "count_30d": 697,
-   "rise": 1.24,
+   "count_1d": 10,
+   "count_7d": 200,
+   "count_30d": 695,
+   "rise": 1.23,
    "sample_ids": [
+    "b74b7a28e9808f9a",
     "37c20aee23d56489",
     "204716aa5c47060f",
     "4234e3e23b04f405",
-    "8567bc1efd91b59d",
-    "11df9cfce422ed63"
+    "8567bc1efd91b59d"
    ]
   },
   {
@@ -160,16 +160,16 @@
   {
    "topic": "merger",
    "label": "併購",
-   "count_1d": 7,
-   "count_7d": 55,
-   "count_30d": 286,
-   "rise": 0.82,
+   "count_1d": 11,
+   "count_7d": 59,
+   "count_30d": 290,
+   "rise": 0.87,
    "sample_ids": [
+    "49cb18f54d7ec369",
     "3a137c4163123823",
     "191878e4cfee07a8",
     "986f49d5b8363ce6",
-    "b80cf05da1d320d6",
-    "b574d399819b9145"
+    "b80cf05da1d320d6"
    ]
   }
  ],
@@ -177,28 +177,15 @@
  "rising_terms": [
   {
    "term": "texas",
-   "count_1d": 24,
-   "count_30d": 35,
-   "score": 17.4,
+   "count_1d": 26,
+   "count_30d": 37,
+   "score": 18.85,
    "sample_ids": [
+    "4b5f9f312b214a56",
+    "ce70767d1244eb7f",
     "77159dd23f4f2572",
     "8c690defb4b55465",
-    "51f21a931ff050b0",
-    "8076ddd1346e3cf0",
-    "a7a70e644bf5c0c4"
-   ]
-  },
-  {
-   "term": "driving",
-   "count_1d": 20,
-   "count_30d": 26,
-   "score": 16.57,
-   "sample_ids": [
-    "e2a94ceb87f65b08",
-    "2a07a5f2e3c4a128",
-    "d57c234518a332ef",
-    "00e0b7f825cbe95c",
-    "e06de1e19b1208ec"
+    "51f21a931ff050b0"
    ]
   },
   {
@@ -207,89 +194,37 @@
    "count_30d": 75,
    "score": 14.71,
    "sample_ids": [
+    "249ff2f9e2a6c81d",
+    "b7ea26ddb20dfc62",
     "b76f16b4e965cae4",
     "6fb2a6857b329dac",
-    "12e7f2d905b1b849",
-    "eff48ad64536145e",
-    "83596204cfcd9742"
-   ]
-  },
-  {
-   "term": "assisted",
-   "count_1d": 17,
-   "count_30d": 22,
-   "score": 14.5,
-   "sample_ids": [
-    "e2a94ceb87f65b08",
-    "2a07a5f2e3c4a128",
-    "d57c234518a332ef",
-    "00e0b7f825cbe95c",
-    "e06de1e19b1208ec"
-   ]
-  },
-  {
-   "term": "fire",
-   "count_1d": 13,
-   "count_30d": 13,
-   "score": 13.0,
-   "sample_ids": [
-    "8c690defb4b55465",
-    "6bfadca66e49a1a5",
-    "9321e4b4e63eb693",
-    "19efe84717703891",
-    "140f24a3071ca7b5"
-   ]
-  },
-  {
-   "term": "site",
-   "count_1d": 13,
-   "count_30d": 13,
-   "score": 13.0,
-   "sample_ids": [
-    "8c690defb4b55465",
-    "51f21a931ff050b0",
-    "8076ddd1346e3cf0",
-    "6bfadca66e49a1a5",
-    "81201170e36020ed"
-   ]
-  },
-  {
-   "term": "前低",
-   "count_1d": 13,
-   "count_30d": 13,
-   "score": 13.0,
-   "sample_ids": [
-    "30db48215e817d66",
-    "3d469f1a3d9325fb",
-    "a0e64a0cb752783e",
-    "4ac275864bec7274",
-    "2fee71aa32c76c9f"
-   ]
-  },
-  {
-   "term": "滿月",
-   "count_1d": 13,
-   "count_30d": 13,
-   "score": 13.0,
-   "sample_ids": [
-    "50b63fbcd7694b8f",
-    "588e9619b6d86915",
-    "f122150c7c841eff",
-    "c0433d452ee77b44",
-    "8f5ec700b58d60d7"
+    "12e7f2d905b1b849"
    ]
   },
   {
    "term": "破底",
-   "count_1d": 12,
-   "count_30d": 12,
-   "score": 12.0,
+   "count_1d": 14,
+   "count_30d": 14,
+   "score": 14.0,
    "sample_ids": [
+    "65739de2f5e80f3f",
+    "675c7d0548cd4bf4",
     "22b5ef85d7572c9f",
     "82615f9aadca4da6",
-    "a8d9ab60c5b6e1f0",
-    "f4a091cff258da71",
-    "832d17a5540f82a7"
+    "a8d9ab60c5b6e1f0"
+   ]
+  },
+  {
+   "term": "skydive",
+   "count_1d": 19,
+   "count_30d": 33,
+   "score": 12.81,
+   "sample_ids": [
+    "69562f564eaa79b1",
+    "92ff60e4e4da2b08",
+    "6681164eb5c09392",
+    "f8e64914950a6612",
+    "614ef976e225924c"
    ]
   },
   {
@@ -298,76 +233,141 @@
    "count_30d": 12,
    "score": 12.0,
    "sample_ids": [
+    "5cfecfd475723362",
     "1e406aec5b518f17",
     "fdb534d76f23c5da",
     "3d469f1a3d9325fb",
-    "3288ae966aff7764",
-    "f591cd924e22e1f0"
+    "3288ae966aff7764"
    ]
   },
   {
-   "term": "skydive",
-   "count_1d": 17,
-   "count_30d": 31,
-   "score": 11.47,
-   "sample_ids": [
-    "269462dd7a1273f8",
-    "f8e64914950a6612",
-    "614ef976e225924c",
-    "362faddf24d6116f",
-    "5d1b73832f4f4257"
-   ]
-  },
-  {
-   "term": "底翻",
+   "term": "affairs",
    "count_1d": 11,
    "count_30d": 11,
    "score": 11.0,
    "sample_ids": [
-    "22b5ef85d7572c9f",
-    "82615f9aadca4da6",
-    "a8d9ab60c5b6e1f0",
-    "f4a091cff258da71",
-    "832d17a5540f82a7"
+    "5699dcec853007a1",
+    "9bfb45e5fc2fd1c7",
+    "b8187c09a79f3cc0",
+    "48376319116308f9",
+    "cca6f28a45f70d89"
    ]
   },
   {
-   "term": "oracle",
-   "count_1d": 18,
-   "count_30d": 40,
-   "score": 10.24,
+   "term": "states",
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
    "sample_ids": [
-    "12bea1129aec94a3",
-    "5d1b73832f4f4257",
-    "5bbac12f3959463d",
-    "39dadd9c1fe4b15b",
-    "2c3ee889e0d35284"
+    "153dc1203ac8c4df",
+    "2a07a5f2e3c4a128",
+    "7118ce1a7933f436",
+    "bf6e2dab5fa6a7aa",
+    "fa5349e691d15fe0"
    ]
   },
   {
-   "term": "翻紅",
-   "count_1d": 30,
-   "count_30d": 88,
-   "score": 10.0,
+   "term": "滿月",
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
    "sample_ids": [
-    "130d5062857d1cde",
-    "fcfe310c652e4cb8",
-    "d8a94bc9f1af666d",
-    "088f180499558893",
-    "29de309c322e4ec2"
+    "50b63fbcd7694b8f",
+    "588e9619b6d86915",
+    "f122150c7c841eff",
+    "cc10bb5e0b354a0b",
+    "8f5ec700b58d60d7"
    ]
   },
   {
-   "term": "york",
+   "term": "金護",
+   "count_1d": 16,
+   "count_30d": 30,
+   "score": 10.79,
+   "sample_ids": [
+    "058a8a84edb01338",
+    "b30093a8683c7a84",
+    "beef10abd296330a",
+    "cc10bb5e0b354a0b",
+    "8f5ec700b58d60d7"
+   ]
+  },
+  {
+   "term": "明鑫",
    "count_1d": 10,
    "count_30d": 10,
    "score": 10.0,
    "sample_ids": [
-    "139c336fc2542a7a",
-    "ce784c75efaa99f6",
-    "b8187c09a79f3cc0",
-    "48376319116308f9",
-    "8807e582cd22b37c"
+    "6f99ec09b0472085",
+    "7ea19b20d4015388",
+    "5116d1a14b37092a",
+    "3bbd3b31306568f9",
+    "42ee09831ddd333d"
+   ]
+  },
+  {
+   "term": "盤滿",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
+   "sample_ids": [
+    "50b63fbcd7694b8f",
+    "588e9619b6d86915",
+    "cc10bb5e0b354a0b",
+    "8f5ec700b58d60d7",
+    "b5f24269b8ed22d2"
+   ]
+  },
+  {
+   "term": "面板",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
+   "sample_ids": [
+    "f85c513952fd5a6b",
+    "5cadf7b74afcd4e4",
+    "a29e2a89df69af98",
+    "bfe32db50eb1e0d3",
+    "832d17a5540f82a7"
+   ]
+  },
+  {
+   "term": "龔明",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
+   "sample_ids": [
+    "6f99ec09b0472085",
+    "7ea19b20d4015388",
+    "5116d1a14b37092a",
+    "3bbd3b31306568f9",
+    "42ee09831ddd333d"
+   ]
+  },
+  {
+   "term": "openai's",
+   "count_1d": 10,
+   "count_30d": 11,
+   "score": 9.67,
+   "sample_ids": [
+    "69562f564eaa79b1",
+    "92ff60e4e4da2b08",
+    "f8e64914950a6612",
+    "614ef976e225924c",
+    "b8173594bd3e16bf"
+   ]
+  },
+  {
+   "term": "翻紅",
+   "count_1d": 28,
+   "count_30d": 86,
+   "score": 9.33,
+   "sample_ids": [
+    "5cfecfd475723362",
+    "130d5062857d1cde",
+    "fcfe310c652e4cb8",
+    "d8a94bc9f1af666d",
+    "088f180499558893"
    ]
   }
  ]
