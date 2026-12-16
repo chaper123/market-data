@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2026-12-16 14:07",
+ "fetched_at_taipei": "2026-12-16 17:29",
  "quotes": {
   "TWS:009816:STOCK": {
    "price": 12.75,
@@ -9,7 +9,7 @@
    "high": 12.76,
    "low": 12.08,
    "prev_close": 12.51,
-   "volume_lots": 221859.0,
+   "volume_lots": 224899.208,
    "time_taipei": "2026-12-16 13:30"
   },
   "TWS:00981A:STOCK": {
@@ -20,7 +20,7 @@
    "high": 20.05,
    "low": 17.99,
    "prev_close": 19.3,
-   "volume_lots": 438326.0,
+   "volume_lots": 441379.184,
    "time_taipei": "2026-12-16 13:30"
   },
   "TWS:00411A:STOCK": {
@@ -42,7 +42,7 @@
    "high": 86.5,
    "low": 82.05,
    "prev_close": 85.0,
-   "volume_lots": 262941.0,
+   "volume_lots": 279012.288,
    "time_taipei": "2026-12-16 13:30"
   },
   "TWS:2330:STOCK": {
@@ -53,7 +53,7 @@
    "high": 2025.0,
    "low": 1960.0,
    "prev_close": 2000.0,
-   "volume_lots": 35982.0,
+   "volume_lots": 41136.712,
    "time_taipei": "2026-12-16 13:30"
   },
   "TWS:TSE01:INDEX": {
@@ -64,7 +64,7 @@
    "high": 36947.41,
    "low": 34847.88,
    "prev_close": 36102.06,
-   "volume_lots": 14583487.0,
+   "volume_lots": 14726584.0,
    "time_taipei": "2026-12-16 13:33"
   }
  }
