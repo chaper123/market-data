@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-16T09:29:13Z",
- "generated_at_taipei": "2026-12-16 17:29",
+ "generated_at_utc": "2026-12-16T09:56:54Z",
+ "generated_at_taipei": "2026-12-16 17:56",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -216,7 +216,7 @@
    "prev_close": 8.7,
    "last_bar_source": "FinMind（歷史）＋櫃買 OpenAPI tpex_mainboard_daily_close_quotes（最新一天）",
    "last_bar_referee": false,
-   "official_check": "OpenAPI 沒有這一檔，未核對",
+   "official_check": "2026-12-16 收盤 OpenAPI 9.01 vs FinMind 9.01",
    "cross_check": "2026-12-16 收盤 9.01 vs moneydj 9.01（差 +0.00%）",
    "cross_check_ok": true
   },
@@ -265,7 +265,7 @@
    "rows": 518,
    "first": "2024-12-16",
    "last": "2026-12-16",
-   "last_rate": 33.084
+   "last_rate": 33.088
   },
   "macro/SPX": {
    "status": "ok",
@@ -402,7 +402,7 @@
    "last_score": 22.06,
    "score_now": 22.06,
    "rating_now": "extreme fear",
-   "time_utc": "2026-12-16T09:11:16+00:00",
+   "time_utc": "2026-12-16T09:41:16+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
@@ -415,7 +415,7 @@
    "last_rate": 33.15,
    "last_spot_buy": 33.05,
    "last_cash_sell": 33.37,
-   "cross_check": "2026-12-16 即期賣出 33.15 vs Yahoo 中間價 33.084（差 +0.066 元，正常 -0.3～+0.4）",
+   "cross_check": "2026-12-16 即期賣出 33.15 vs Yahoo 中間價 33.088（差 +0.062 元，正常 -0.3～+0.4）",
    "cross_check_ok": true
   },
   "valuation/earnings": {
@@ -796,7 +796,7 @@
    "last_close": 35788,
    "last_change": -196,
    "last_change_pct": -0.54,
-   "checked_at_taipei": "2026-12-16 17:29",
+   "checked_at_taipei": "2026-12-16 17:56",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
@@ -955,9 +955,7 @@
    "items": 10
   }
  },
- "errors": [
-  "TW 櫃買 OpenAPI tpex_mainboard_daily_close_quotes：https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes -> TimeoutError: The read operation timed out"
- ],
+ "errors": [],
  "us_cutoff_ny": "2026-12-15",
  "tw_cutoff_taipei": "2026-12-16",
  "summary": {
