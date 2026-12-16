@@ -1,7 +1,7 @@
 {
- "fetched_at_taipei": "2026-12-16 19:55",
- "time_utc": "2026-12-16T11:41:31+00:00",
- "score": 22.06,
+ "fetched_at_taipei": "2026-12-16 20:53",
+ "time_utc": "2026-12-16T12:36:37+00:00",
+ "score": 24.4,
  "rating": "extreme fear",
  "previous_close": 22.09,
  "previous_1_week": 27.91,
@@ -27,16 +27,16 @@
    "value": 458.753309583204
   },
   "put_call_options": {
-   "score": 12.6,
-   "rating": "extreme fear",
-   "time_utc": "2026-12-15T21:58:30Z",
-   "value": 0.890424312893203
+   "score": 29,
+   "rating": "fear",
+   "time_utc": "2026-12-16T12:36:37Z",
+   "value": 0.829578179750129
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-16T11:41:31Z",
-   "value": 24.49
+   "time_utc": "2026-12-16T12:36:31Z",
+   "value": 24.26
   },
   "junk_bond_demand": {
    "score": 4.4,
