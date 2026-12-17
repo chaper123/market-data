@@ -859,36 +859,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-17 13:40",
-   "items": 2882,
+   "last": "2026-12-17 16:30",
+   "items": 2881,
    "by_tier": {
-    "4": 398,
-    "2": 2465,
+    "4": 401,
+    "2": 2461,
     "1": 14,
     "3": 5
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1330,
-   "url_total": 1331,
-   "time_suspect_detected": 34,
-   "time_fixed": 33,
-   "time_removed": 1
+   "url_ok": 1375,
+   "url_total": 1375,
+   "time_suspect_detected": 18,
+   "time_fixed": 18,
+   "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-16",
-   "checked_at_taipei": "2026-12-17 13:40",
+   "checked_at_taipei": "2026-12-17 16:30",
    "items": 5
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-17 13:18",
-   "items": 384,
+   "last": "2026-12-17 15:29",
+   "items": 388,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-17 13:40"
+   "checked_at_taipei": "2026-12-17 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -942,9 +942,9 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-17 13:40",
+   "last": "2026-12-17 16:30",
    "days_available": 30,
-   "rising_topic": "war",
+   "rising_topic": "oil",
    "rising_terms": [
     "texas",
     "清華",
@@ -957,7 +957,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-17 13:40",
+   "checked_at_taipei": "2026-12-17 16:30",
    "items": 10
   }
  },
