@@ -1,19 +1,27 @@
 {
- "generated_at_taipei": "2026-12-16 21:00",
+ "generated_at_taipei": "2026-12-17 08:20",
  "days": 7,
  "feeds": [
   {
    "name": "Fed 新聞稿",
    "ok": true,
-   "count": 4
+   "count": 2
   },
   {
    "name": "Fed 演講",
    "ok": true,
-   "count": 2
+   "count": 3
   }
  ],
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "type": "speech",
+   "published_taipei": "2026-12-16 22:00",
+   "published_utc": "2026-12-16T14:00:00Z"
+  },
   {
    "date": "2026-12-15",
    "title": "Bowman, Introductory Remarks",
@@ -45,22 +53,6 @@
    "type": "press",
    "published_taipei": "2026-12-11 00:45",
    "published_utc": "2026-12-10T16:45:00Z"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "type": "press",
-   "published_taipei": "2026-12-10 03:00",
-   "published_utc": "2026-12-09T19:00:00Z"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "type": "press",
-   "published_taipei": "2026-12-10 03:00",
-   "published_utc": "2026-12-09T19:00:00Z"
   }
  ]
 }
