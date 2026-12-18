@@ -860,36 +860,36 @@
   "news/headlines": {
    "status": "partial",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-18 16:30",
-   "items": 2791,
+   "last": "2026-12-18 21:00",
+   "items": 2761,
    "by_tier": {
-    "4": 403,
-    "2": 2368,
-    "1": 15,
+    "4": 409,
+    "2": 2334,
+    "1": 13,
     "3": 5
    },
-   "feeds_ok": "49/50",
-   "errors": 1,
-   "url_ok": 1268,
-   "url_total": 1268,
-   "time_suspect_detected": 22,
-   "time_fixed": 22,
+   "feeds_ok": "48/50",
+   "errors": 2,
+   "url_ok": 1211,
+   "url_total": 1224,
+   "time_suspect_detected": 27,
+   "time_fixed": 27,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-18",
-   "checked_at_taipei": "2026-12-18 16:30",
+   "checked_at_taipei": "2026-12-18 21:00",
    "items": 7
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-18 16:19",
-   "items": 402,
+   "last": "2026-12-18 19:53",
+   "items": 423,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-18 16:30"
+   "checked_at_taipei": "2026-12-18 21:00"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -943,22 +943,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-18 16:30",
+   "last": "2026-12-18 21:00",
    "days_available": 30,
    "rising_topic": "war",
    "rising_terms": [
     "lutnick",
     "commerce",
     "營建",
-    "央行",
-    "howard"
+    "senate",
+    "micron"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-18 16:30",
+   "checked_at_taipei": "2026-12-18 21:00",
    "items": 10
   }
  },
