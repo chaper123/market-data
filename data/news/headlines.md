@@ -1,475 +1,425 @@
-# 新聞標題（2026-12-18 21:00 台北）
+# 新聞標題（2026-12-21 08:20 台北）
 
-最近 72 小時，共 2761 則（官方 13、主要媒體 2334、第一手 5、其他 409）。T1 官方、T2A 通訊社與一線財經媒體、T2B 其他主要財經媒體、T3 第一手發言、T4 其他。時間為台北時間。
+最近 72 小時，共 1354 則（官方 7、主要媒體 966、第一手 0、其他 381）。T1 官方、T2A 通訊社與一線財經媒體、T2B 其他主要財經媒體、T3 第一手發言、T4 其他。時間為台北時間。
 
 ## Fed（官方）
 
+- 2026-12-19 00:00 [speech] Bowman, Opening Remarks
 - 2026-12-18 04:30 [press] Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy
 - 2026-12-18 00:00 [press] Federal Reserve Board issues enforcement action with former employee of Heritage State Bank
 - 2026-12-18 00:00 [press] Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank
 - 2026-12-16 22:00 [speech] Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy
 - 2026-12-15 20:00 [speech] Bowman, Introductory Remarks
-- 2026-12-12 03:15 [speech] Cook, Continuous Improvement in Financial Stability Analysis
-- 2026-12-12 00:00 [press] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
 
 ## 中央社（官方 RSS，資料出處：中央通訊社）
 
-- 2026-12-18 19:53 赴港上市 台資企業：跟著海外客戶需求走
-- 2026-12-18 19:35 CNN：美國正為可能對古巴採取軍事行動進行高層級規劃
-- 2026-12-18 19:30 中國GT賽車碰撞起火調查 承辦單位未依規消防演練
-- 2026-12-18 19:27 台灣機器人聯盟啟動 胡書賓：逾300家會員打造供應鏈樞紐
-- 2026-12-18 19:22 央行升息 國銀存款利率12/21起調整
-- 2026-12-18 19:01 路透：華為訂明年出貨逾200萬顆AI晶片 恐受記憶體短缺影響
-- 2026-12-18 19:00 以色列總理與澤倫斯基通話 同意近期會面
-- 2026-12-18 18:59 006208富邦台50分割案過關 擬1拆6降低投資門檻
-- 2026-12-18 18:57 印度清奈水庫蓄水量剩3成 民眾生活用水嚴重不足
-- 2026-12-18 18:55 緯創砸逾百億擴建新竹廠 布局美墨越產能
-- 2026-12-18 18:30 外資買超台股逾207億 敲進金融股、調節台塑聯電
-- 2026-12-18 18:29 德律看好明年良好成長 新產品、半導體和AI基建驅動
-- 2026-12-18 18:23 台灣好市多：部分產品可能因應成本波動調整售價
-- 2026-12-18 18:18 日本通過新版安保3文書 中國促恪守無核武義務
-- 2026-12-18 18:10 秘魯安地斯山區土石流 至少19死13人失蹤
-- 2026-12-18 17:59 台股本週上漲1622點 上市公司總市值回升至126兆元
-- 2026-12-18 17:50 涉嫌訓練中國飛官 美前陸戰隊軍官自澳洲引渡返美
-- 2026-12-18 17:45 閎康上海盈餘匯回人民幣8000萬 擴大投資高階檢測
-- 2026-12-18 17:38 日本新版安保3文書拍板 5年防衛費增至13兆
-- 2026-12-18 17:37 股匯雙揚 新台幣小升1.5分仍難逃週線連3黑
-- …另有 403 則（見 headlines.json）
+- 2026-12-21 07:59 美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡
+- 2026-12-21 05:54 歐洲之星傳資安事件 強調客戶護照資料及密碼未外洩
+- 2026-12-21 05:10 真主黨反政府集會後爆槍擊1死多傷 加劇黎巴嫩宗派暴力擔憂
+- 2026-12-21 03:59 美國會接連爆性醜聞 參院修規禁議員與幕僚發生性關係
+- 2026-12-21 02:38 緩解天然氣短缺 伊朗宣布22日政府機關停擺一天
+- 2026-12-21 01:30 美參院通過晶片出口管制法案 眾院料於21日表決
+- 2026-12-20 23:16 中國大學推出「官方翻牆」 實名看Google學術、維基
+- 2026-12-20 22:53 豐興：資訊系統遭網攻 已啟動防禦暫未發現資料外洩
+- 2026-12-20 22:50 泰鼎-KY泰國一廠火災 1小時內撲滅無人傷亡
+- 2026-12-20 22:48 廢塑回收廠火災 聚隆彰化芳苑廠遭波及、無人員傷亡
+- 2026-12-20 22:45 路透：美保守派青年多支持再加強打擊移民 川普有後盾
+- 2026-12-20 22:42 伊朗首都西部驚傳汽車爆炸 媒體形容為暗殺行動
+- 2026-12-20 22:40 川普稱選舉舞弊與外國介選報告準時提交 會適時解密
+- 2026-12-20 22:21 日媒：日方曾請求美國 安排高市早苗G20座位靠近習近平
+- 2026-12-20 22:16 美國防授權法案參院受阻 恐65年來首度無法過關
+- 2026-12-20 21:38 金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件
+- 2026-12-20 21:23 國泰世華：成功阻擋攻擊來源侵入 客戶帳戶資料安全無虞
+- 2026-12-20 21:19 2027年中國經濟成長 中國社科院副院長估4.5%至4.6%
+- 2026-12-20 21:03 教宗歡迎俄烏耶誕停火 籲實現持久和平
+- 2026-12-20 20:22 中國國家文物局前副局長胡冰被調查 卸任已4年半
+- …另有 157 則（見 headlines.json）
 
 ## NVDA（Nvidia）
 
-- 2026-12-18 20:15 T2A｜Bloomberg｜Watch Nvidia Chip Scandal Reveals Deepening Rifts in Trump’s Cabinet
-- 2026-12-18 20:01 T2A｜Reuters｜COMMENTARY: BoE surprise, Nvidia roller coaster, and the cyber tax: The financial week in five charts
-- 2026-12-18 20:00 T2A｜CNBC｜What’s next for Nvidia after Lutnick’s grilling in Congress
-- 2026-12-18 19:53 T2B｜Barron's｜3 Forces Are Driving Nvidia’s Rollercoaster Stock Moves— the Key One Is the Scariest
-- 2026-12-18 19:50 T2B｜Yahoo Finance｜Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.
-- 2026-12-18 19:41 T2A｜Reuters｜COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list?
-- 2026-12-18 19:34 T2A｜Reuters｜US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say
-- 2026-12-18 18:30 T2A｜WSJ｜Nvidia’s Smooth Profit Margins Deserve More Scrutiny
-- 2026-12-18 18:20 T2B｜MarketWatch｜NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq)
-- 2026-12-18 13:42 T2A｜AP News｜Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos
-- 2026-12-18 13:24 T2B｜Yahoo Finance｜Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?
-- 2026-12-18 12:22 T2B｜Yahoo Finance｜Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results
-- 2026-12-18 12:02 T2B｜Barron's｜Foxconn Cooperating With Probe After Report Of Nvidia Chip Theft
-- 2026-12-18 11:44 T2B｜Yahoo Finance｜Prediction: A $5,000 Investment in Nvidia Now Will Be Worth This Much by the End of 2027
-- 2026-12-18 08:45 T2A｜Bloomberg｜Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia
-- 2026-12-18 20:50 T4｜SRN News｜From AI euphoria to anxiety: Nvidia’s turbulent 2026 in five charts
-- 2026-12-18 20:33 T4｜The Motley Fool｜SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.
-- 2026-12-18 20:32 T4｜24/7 Wall St.｜What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock
-- …另有 198 則（見 headlines.json）
+- 2026-12-21 06:33 T2A｜Reuters｜US Senate passes export-control legislation amid Nvidia concerns
+- 2026-12-21 05:07 T2B｜Yahoo Finance｜Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs
+- 2026-12-21 03:53 T2A｜AP News｜Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
+- 2026-12-21 02:34 T2A｜Reuters｜Nvidia to help develop research centre with Israel's Sheba medical center
+- 2026-12-21 02:24 T2A｜Bloomberg.com｜Lutnick Faces Fresh Republican Criticism Over Nvidia Chips
+- 2026-12-21 01:50 T2B｜Yahoo Finance｜Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?
+- 2026-12-21 01:39 T2A｜CNBC｜Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+- 2026-12-20 16:16 T2B｜Yahoo Finance｜Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’
+- 2026-12-20 09:30 T2B｜Yahoo Finance｜‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’
+- 2026-12-19 08:49 T2B｜Barron's｜Nvidia Stock’s Recovery Is an Uphill Battle
+- 2026-12-19 07:46 T2A｜Bloomberg.com｜Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status
+- 2026-12-19 07:25 T2A｜Reuters｜Nvidia board consulted US national security officials before Huang's return
+- 2026-12-19 06:14 T2B｜Barron's｜Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
+- 2026-12-19 05:49 T2A｜Bloomberg.com｜Bessent Spoke to Nvidia Board on Security, Company Tells Senator
+- 2026-12-19 05:47 T2B｜MarketWatch｜How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards
+- 2026-12-21 08:04 T4｜FXStreet｜Senate approves AI chip export control laws amid Nvidia scandal
+- 2026-12-21 07:33 T4｜digitimes｜US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame
+- 2026-12-21 07:32 T4｜The Washington Post｜Senate passes chip export control bill in wake of Nvidia controversy
+- …另有 51 則（見 headlines.json）
 
 ## TSLA（Tesla）
 
+- 2026-12-20 23:48 T2B｜Yahoo Finance｜‘Tesla Stock Price Is Too High IMO’: Elon Musk Wiped $14 Billion Off His Own Company With One Tweet — Investors Who Ignored Him Are Up 647%
+- 2026-12-20 22:52 T2B｜Yahoo Finance｜Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?
+- 2026-12-20 14:48 T2B｜Yahoo Finance｜Tesla plant manager expects thousands of new jobs at German factory
+- 2026-12-20 13:50 T2B｜Yahoo Finance｜Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision
+- 2026-12-20 07:35 T2B｜Yahoo Finance｜Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.
+- 2026-12-20 07:07 T2B｜Yahoo Finance｜Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions
+- 2026-12-20 00:00 T2A｜Bloomberg.com｜Tesla’s Cybertruck Has a Powerful New Mode: Collectible
+- 2026-12-19 18:30 T2A｜WSJ｜A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers
+- 2026-12-19 09:13 T2A｜Bloomberg.com｜Tesla Falters in California DMV Fight Over Autopilot Marketing
+- 2026-12-19 06:14 T2B｜Barron's｜Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
+- 2026-12-18 21:09 T2A｜CNBC｜Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more
 - 2026-12-18 20:18 T2B｜Barron's｜Tesla Cybercab Crash Is a Trillion-Dollar Issue
 - 2026-12-18 17:50 T2B｜Yahoo Finance｜Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.
 - 2026-12-18 10:20 T2B｜Yahoo Finance｜Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why
-- 2026-12-18 08:03 T2A｜AP News｜California pastor charged with using church funds for Tesla cars, beachfront home, Las Vegas rooms
-- 2026-12-18 07:20 T2B｜Yahoo Finance｜Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.
-- 2026-12-18 06:30 T2B｜Yahoo Finance｜Elon Musk's Tesla Cybercab Undercuts Uber by Nearly 70% During Surge Pricing in Austin, Says YouTuber Dave Lee: 'Can't Wait to See...'
-- 2026-12-18 04:36 T2B｜Yahoo Finance｜Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?
-- 2026-12-18 03:21 T2A｜WSJ｜Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’
-- 2026-12-18 01:04 T2B｜Yahoo Finance｜A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here’s How Much His Gain Has Grown
-- 2026-12-18 00:57 T2B｜Yahoo Finance｜Tesla, Not Ford and GM, Would Be the Biggest Beneficiary of a U.S. Ban on Chinese Automakers
-- 2026-12-17 23:14 T2B｜Yahoo Finance｜Tesla faces Robotaxi setback with crash in Round Rock, Texas
-- 2026-12-17 23:08 T2B｜Yahoo Finance｜Ford, GM and Tesla Stock Could Get a 16-Year Shield From Chinese Cars
-- 2026-12-17 21:06 T2B｜Barron's｜Tesla Stock Gets a Needed Boost From the Tech Rally
-- 2026-12-17 17:22 T2B｜Yahoo Finance｜Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned
-- 2026-12-17 11:24 T2B｜Yahoo Finance｜Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter
-- 2026-12-18 20:30 T4｜Attack of the Fanboy｜Why was a Tesla Cybercab driving on the Miami Beach Beachwalk
-- 2026-12-18 20:29 T4｜Quartz｜Tesla pulls robotaxis off fast roads after Cybercab crash in Texas
-- 2026-12-18 20:23 T4｜Electric Vehicles｜Tesla Cybercabs Outnumber Waymo’s Entire Robotaxi Fleet in Texas
-- …另有 97 則（見 headlines.json）
+- 2026-12-21 06:51 T4｜BASENOR｜Tesla 2026.44.25.2 Release Notes & Rollout
+- 2026-12-21 06:30 T4｜Engadget｜Tesla's Cybertruck Is Winding Down In Production But Gearing Up In The Used Market
+- 2026-12-21 06:29 T4｜Tesla North｜Tesla App Hints Your Cybercab Could Drop You Off and Park Itself
+- …另有 41 則（見 headlines.json）
 
 ## GOOGL（Alphabet OR Google）
 
+- 2026-12-21 08:12 T1｜GlobeNewswire｜ROSEN, A LEADING NATIONAL FIRM, Encourages Alphabet Inc.
+- 2026-12-21 03:05 T2A｜Reuters｜Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales
+- 2026-12-20 23:38 T2B｜Yahoo Finance｜Amazon and Google Now Own About $575 Billion of Anthropic Stock
+- 2026-12-20 21:50 T2B｜Yahoo Finance｜Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win
+- 2026-12-20 18:48 T2B｜Yahoo Finance｜Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.
+- 2026-12-20 03:26 T2A｜AP News｜Second Google engineer resigns publicly amid AI concerns
+- 2026-12-19 23:09 T2B｜Axios｜"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+- 2026-12-19 01:30 T2A｜Bloomberg.com｜Google Wins Chile Nod to Complete Humboldt Cable to Australia
+- 2026-12-19 00:16 T2A｜CNBC｜Google announces Gemini Helium, new low-cost model for running agents
+- 2026-12-19 00:00 T2A｜CNBC｜Google launches Gemini Helium AI model that can cut coding costs
+- 2026-12-18 22:59 T2B｜Barron's｜Reddit’s Expiring Google Deal Could Pave the Way for a Bigger AI Business
 - 2026-12-18 17:26 T2B｜Yahoo Finance｜Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027.
 - 2026-12-18 13:07 T2B｜Yahoo Finance｜Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok
 - 2026-12-18 08:27 T2B｜Yahoo Finance Australia｜Google unveils cybersecurity AI as digital threats escalate
-- 2026-12-18 05:31 T2B｜MarketWatch｜Alphabet Inc. Cl C stock outperforms competitors on strong trading day
-- 2026-12-18 05:22 T2B｜Barron's｜Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market
-- 2026-12-18 02:54 T2B｜Yahoo Finance｜$1 Billion Penalty Doesn’t Mean Anything To Google
-- 2026-12-18 01:17 T2B｜Yahoo Finance｜Here's Why Alphabet Shares Moved Higher Today
-- 2026-12-18 00:16 T2B｜Yahoo! Finance Canada｜Google agrees to record $1B settlement over children's privacy
-- 2026-12-18 00:05 T2B｜Yahoo Finance｜Alphabet Just Unleashed New Gemini Minis -- Here's What It Means for Its Enterprise AI Push
-- 2026-12-18 00:00 T2B｜Yahoo Finance Australia｜Antler and Google for Startups partner to bring frontier AI to the earliest-stage startups
-- 2026-12-17 21:15 T2B｜Yahoo Finance｜Should A $1 Billion Settlement Stop You Buying Alphabet?
-- 2026-12-17 21:14 T2B｜Yahoo Finance｜Alphabet (GOOGL) Stock Could Be Undervalued After $1 Billion FTC Settlement
-- 2026-12-17 20:01 T2B｜Barron's｜Why Alphabet Stock Is Rallying Off a 52-Week Low Today
-- 2026-12-17 19:54 T2A｜CNBC｜Google to pay $1B to settle FTC claim
-- 2026-12-17 19:00 T2B｜Yahoo Finance｜Google's new agent may cannibalize its business. But it has a good reason not to care.
-- 2026-12-18 20:54 T4｜Jurist.org｜Google settles to pay $1 billion in proposed FTC deal over children’s access to Gemini AI
-- 2026-12-18 20:51 T4｜Search Engine Roundtable｜Google Search Product Details With How To Style Section
-- 2026-12-18 20:33 T4｜Search Engine Roundtable｜Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks
-- …另有 97 則（見 headlines.json）
+- 2026-12-21 07:32 T4｜The Washington Post｜He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.
+- 2026-12-21 07:12 T4｜A 90s Kid｜Google AI Studio adds free publishing, Firestore viewer, analytics
+- 2026-12-21 07:02 T4｜The American Bazaar｜Indian American researcher Neel Nanda leaves Google DeepMind over AI safety
+- …另有 40 則（見 headlines.json）
 
 ## AAPL（Apple）
 
-- 2026-12-18 08:14 T2B｜Yahoo Finance｜Apple Hospitality REIT (APLE) Stock Sees Modest Fair Value Lift After Analyst Target Changes
-- 2026-12-18 07:19 T2B｜Yahoo Finance｜How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership
-- 2026-12-18 05:15 T2B｜Yahoo Finance Singapore｜Apple Hospitality REIT Announces Dates for Fourth Quarter and Full Year 2026 Earnings Release and Conference Call
-- 2026-12-18 03:10 T2A｜Bloomberg｜Watch Power On: End of the Road for Apple’s Vision Pro?
-- 2026-12-18 02:24 T2B｜Yahoo Finance｜Epic Alleges Apple Withheld App Store Financial Records
-- 2026-12-17 23:17 T2B｜Yahoo Finance｜Apple’s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027?
-- 2026-12-17 23:01 T1｜Apple｜Watch the 2026 MLS Cup live on Apple TV
-- 2026-12-17 22:22 T2B｜Yahoo Finance｜Apple Stock Sinks to Its Lowest Since September
-- 2026-12-17 19:57 T2B｜Yahoo Finance｜Apple stock could be in serious trouble in 2027 as these risks loom
-- 2026-12-17 10:35 T2B｜Yahoo Finance｜Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia
-- 2026-12-17 10:11 T2B｜Yahoo Finance｜Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?
-- 2026-12-17 09:30 T2B｜Yahoo Finance｜Apple, Not Nvidia, Could Trigger Nasdaq 100's 6% Drop Before Christmas, Strategist Warns: 'Eventually the Market Comes for Everyone'
-- 2026-12-17 09:25 T2B｜Yahoo Finance｜Apple’s Vision Pro “feels like a dead product” to its own retail staff
-- 2026-12-17 07:05 T1｜Apple｜Apple Home Collection available starting today
-- 2026-12-17 06:00 T2A｜CNBC｜Apple and Micron deepen ties with $8.5 billion memory deal
-- 2026-12-18 13:35 T4｜Dealroom｜X Money drops paywall, opens to all US users with Apple Pay
-- 2026-12-18 13:22 T4｜Digital Boom｜Top Podcasts of 2026: Apple and Spotify Charts Compared
-- 2026-12-18 13:13 T4｜Appleosophy｜ChatGPT launches on the Apple Watch, but only for Dot users
-- …另有 94 則（見 headlines.json）
+- 2026-12-20 21:05 T2B｜Yahoo Finance｜Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy?
+- 2026-12-20 19:04 T2B｜Yahoo Finance｜Own one of these iPhones? Claim your share of Apple's $250M
+- 2026-12-20 05:05 T2B｜Yahoo Finance｜Apple iPhone settlement deadline Monday: Claim up to $95 now
+- 2026-12-19 06:34 T2B｜Barron's｜Apple and 4 More Stocks Get Analyst Attention
+- 2026-12-19 02:08 T2A｜CNBC｜Apple is showing early signs of a longer-term comeback. What the charts say
+- 2026-12-21 07:12 T4｜iClarified｜Apple's $250 Million Siri Settlement Claims Are Due December 21
+- 2026-12-21 06:31 T4｜GSMArena.com｜Deals: Samsung Galaxy S26 Ultra and Z Flip8 are on sale, Apple AirPods Max 2 are 27% off - GSMArena.com news
+- 2026-12-21 06:26 T4｜PPC Land｜Apple loses bid to delay Illinois faceprints trial set for April 12, 2027
+- …另有 39 則（見 headlines.json）
 
 ## SPCX（SpaceX）
 
+- 2026-12-21 07:44 T2B｜Yahoo Finance｜Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt
+- 2026-12-21 06:28 T2B｜Barron's｜SpaceX Scrubs Starship’s Latest Launch
+- 2026-12-21 05:36 T2A｜Reuters｜SpaceX postpones Starship test flight over launchpad glitch
+- 2026-12-21 05:25 T2A｜AP News｜Fuel leak halts launch countdown for SpaceX’s super-sized Starship
+- 2026-12-21 05:23 T2A｜Bloomberg.com｜SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches
+- 2026-12-21 04:24 T2A｜CNBC｜SpaceX aborts Starship test flight due to fuel leak
+- 2026-12-20 20:02 T2B｜Axios｜Democrats target SpaceX in final days of Congress
+- 2026-12-20 13:50 T2B｜Yahoo Finance｜Prediction: Where SpaceX Stock Goes After the Tesla Merger Decision
+- 2026-12-19 00:52 T2B｜MarketWatch｜SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize
+- 2026-12-18 23:05 T2B｜Barron's｜How to Get Free SpaceX Stock for Christmas
+- 2026-12-18 21:09 T2A｜CNBC｜Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more
 - 2026-12-18 20:48 T2B｜Yahoo Finance｜3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside
-- 2026-12-18 10:40 T2B｜Yahoo Finance｜Elon Musk says SpaceX and he will donate incremental shares monthly
+- 2026-12-18 10:38 T2A｜Reuters｜Elon Musk says SpaceX and he will donate incremental shares monthly
 - 2026-12-18 08:26 T2B｜Yahoo Finance｜Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.
-- 2026-12-18 07:12 T2A｜Reuters｜Senate Democrats say Trump broadband access program unfairly favors SpaceX
-- 2026-12-18 07:07 T2A｜CNBC｜Chart Master: SpaceX's flight path
-- 2026-12-18 06:14 T2A｜Reuters｜Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide
-- 2026-12-18 05:40 T2A｜CNBC｜GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts
-- 2026-12-18 04:40 T2A｜Bloomberg｜Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program
-- 2026-12-18 03:09 T2B｜Yahoo Finance｜Could SpaceX Actually Climb 99%? Or Is Morgan Stanley Totally Wrong?
-- 2026-12-18 03:05 T2B｜Yahoo Finance｜Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
-- 2026-12-18 02:03 T2B｜Yahoo Finance｜Dear SpaceX Stock Fans, Mark Your Calendars for December 18
-- 2026-12-18 01:00 T2B｜Yahoo Finance｜Should the Government Control SpaceX? Scott Galloway Joins Steve Bannon and Robert Reich in Saying Yes
-- 2026-12-18 00:39 T2B｜Yahoo Finance｜Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales
-- 2026-12-18 00:16 T2B｜Yahoo Finance｜SpaceX Share Price Predictions Dip as They Hit Trump Accounts for Kids
-- 2026-12-17 23:07 T2B｜Barron's｜SpaceX Stock: Cathie Wood’s ARK Invest Forecasts $46 Trillion Profit by 2036
-- 2026-12-18 20:51 T4｜Quartz｜Senate Democrats accuse Commerce Dept. of favoring SpaceX in broadband
-- 2026-12-18 20:50 T4｜Quartz｜Rep. William Timmons sold SpaceX stock as Pentagon deals grew
-- 2026-12-18 20:45 T4｜GuruFocus｜Goldman Sachs Clears Elon Musk to Give Away SpaceX Shares to Millions of Children
-- …另有 123 則（見 headlines.json）
+- 2026-12-21 08:07 T4｜GuruFocus｜SPCX: SpaceX Flight 16 Fueling Halted by Propellant Leak
+- 2026-12-21 08:05 T4｜Beinsure｜SpaceX Starship Flight 16 launch targets historic double catch
+- 2026-12-21 07:55 T4｜AZ Family｜Texas: SpaceX aborts launch
+- …另有 33 則（見 headlines.json）
 
 ## MARKET（"S&P 500" OR "Wall Street"）
 
-- 2026-12-18 20:30 T2B｜Barron's｜S&P 500 Futures Fall in Premarket Trading; Arch Capital Group, Credicorp Lead
-- 2026-12-18 20:13 T2B｜MarketWatch｜The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.
-- 2026-12-18 20:07 T2A｜Bloomberg｜Wall Street Braces for Triple Witching as Stocks Rally Fades
-- 2026-12-18 20:07 T2B｜Yahoo Finance｜The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak
-- 2026-12-18 19:50 T2B｜Yahoo Finance｜Could Your Nvidia Investment Double by the End of 2027? Here's What Wall Street Thinks.
-- 2026-12-18 19:09 T2B｜Yahoo Finance｜Nike Shares Fall 2.7% as Second-Quarter Revenue and Earnings Miss Wall Street Estimates
-- 2026-12-18 19:07 T2A｜Reuters｜Mapping the Market: Ray of hope for S&P 500 recovery
-- 2026-12-18 18:18 T2B｜Yahoo Finance｜Asian shares follow Wall Street higher in cautious trade
-- 2026-12-18 18:00 T2B｜Yahoo Finance UK｜Wall Street Futures Slip as Investors Assess Micron Outlook, Japanese Rate Increase and Record Options Expiration: Dow Jones, S&P, Nasdaq
-- 2026-12-18 17:59 T2B｜Yahoo Finance｜US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street
-- 2026-12-18 17:25 T2B｜Yahoo Finance｜Fed Chair Kevin Warsh Just Changed the Game for Wall Street With 5 Subtle Words
-- 2026-12-18 16:18 T2A｜WSJ｜Wall Street’s Feared Investor Fights to Save His Crumbling Empire
-- 2026-12-18 13:40 T2B｜Yahoo Finance｜Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder
-- 2026-12-18 12:51 T2A｜Financial Times｜Asian stocks post modest gains after big Wall Street jump
-- 2026-12-18 12:50 T2B｜Yahoo Finance｜Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising
-- 2026-12-18 20:37 T4｜TheStreet｜Wall Street needs you to think Anthropic stock is the next Amazon
-- 2026-12-18 20:34 T4｜Seeking Alpha｜2027 S&P 500 Outlook: It's 2018/2019 Déjà Vu All Over Again
-- 2026-12-18 20:31 T4｜FXStreet｜S&P 500 could rise 10% to 7,900 in 2027, but a steep drop may come first
-- …另有 166 則（見 headlines.json）
+- 2026-12-21 05:08 T2B｜Yahoo Finance｜Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus
+- 2026-12-21 03:00 T2B｜Yahoo Finance｜Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says — Here's What Bank Stocks Signal
+- 2026-12-21 02:50 T2B｜Yahoo Finance｜These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now.
+- 2026-12-21 02:29 T2B｜Yahoo Finance｜'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness
+- 2026-12-21 00:21 T2B｜Yahoo Finance｜A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market
+- 2026-12-21 00:08 T2A｜Bloomberg.com｜Watch What It Takes to Rebuild Black Wall Street
+- 2026-12-20 22:33 T2A｜Bloomberg.com｜US Senate Confirms New Wall Street Regulators, CFPB Director
+- 2026-12-20 21:00 T2A｜CNBC｜Running shoes are booming. Wall Street isn't sold
+- 2026-12-20 20:45 T2A｜CNBC｜Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027
+- 2026-12-20 13:00 T2A｜Financial Times｜National Theatre should try on Wall Street’s methods as well as its money
+- 2026-12-20 10:15 T2B｜Yahoo Finance｜Wall Street bets on Chinese stock market recovery after bruising 2026 selloff
+- 2026-12-20 09:08 T2B｜Yahoo Finance｜Why Is Roivant Sciences (ROIV) Joining The S&P 500 Such A Big Deal?
+- 2026-12-20 08:00 T2A｜Bloomberg.com｜Wall Street’s China Stock Bets Go Awry After 20% Market Rout
+- 2026-12-20 02:19 T2A｜CNBC｜From market rout to rally: How we navigated Wall Street's wild week in stocks
+- 2026-12-19 22:17 T2A｜CNBC｜The resilient S&P 500 is about to pull off a feat this year that it's never done before
+- 2026-12-21 08:01 T4｜The Economic Times｜US Stock Market prediction: S&P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i
+- 2026-12-21 07:38 T4｜bloomingbit｜S&P 500 Could Drop as Much as 30% by End-2027 on Slowing AI Investment, Strategist Says
+- 2026-12-21 06:55 T4｜BigGo Finance｜Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years
+- …另有 66 則（見 headlines.json）
 
 ## TSMC（TSMC OR "Taiwan Semiconductor"）
 
-- 2026-12-18 04:30 T2B｜Yahoo Finance｜Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030
-- 2026-12-17 22:46 T2B｜Yahoo Finance｜TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab
-- 2026-12-17 20:49 T2B｜Yahoo Finance｜Taiwan's TSMC plans $22.6 billion Texas chip plant
-- 2026-12-17 13:51 T2B｜Yahoo Finance｜Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers
-- 2026-12-17 12:10 T2B｜Yahoo Finance Australia｜Taiwan Semiconductor Manufacturing Company Limited (TSM.BA)
-- 2026-12-17 08:52 T2B｜Yahoo Finance｜Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years
-- 2026-12-17 07:53 T1｜TSMC｜TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas
-- 2026-12-17 07:51 T2B｜Yahoo Finance｜Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More
-- 2026-12-17 07:30 T2A｜Reuters｜TSMC confirms new $22.6 billion factory in Texas
-- 2026-12-17 07:10 T2A｜CNBC｜Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan
-- 2026-12-17 06:19 T2B｜Yahoo Finance｜Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”
-- 2026-12-17 05:11 T2B｜Yahoo Finance｜TSMC Is Bringing Its $23 Billion Chip Factory to Texas
-- 2026-12-17 01:40 T2B｜Yahoo Finance｜Texas offers TSMC $261M in grants for $23B Aggieland chip plant
-- 2026-12-17 01:26 T2B｜Yahoo Finance｜TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs
-- 2026-12-16 23:50 T2B｜Barron's｜TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk’s Terafab.
-- 2026-12-18 19:06 T4｜Businesskorea｜[Weekly IT Report] Samsung, TSMC Clash Over 2-Nanometer Fabs in Texas
-- 2026-12-18 18:29 T4｜Benzinga｜Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backu
-- 2026-12-18 18:29 T4｜TradingView｜Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backup for TPU Packaging: Analyst
-- …另有 78 則（見 headlines.json）
+- 2026-12-20 23:30 T2B｜Yahoo Finance｜TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape
+- 2026-12-20 22:37 T2B｜Yahoo Finance｜Trump Calls TSMC’s Taiwan Chips “Made in China”
+- 2026-12-20 04:33 T2B｜Yahoo Finance｜Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?
+- 2026-12-20 03:16 T2B｜Axios｜How TSMC is turning Phoenix into nation's microchip capital
+- 2026-12-19 08:33 T2B｜Yahoo Finance UK｜Taiwan Semiconductor Manufactur (TSM) Stock forecasts
+- 2026-12-21 07:51 T4｜FXLeaders｜Nvidia, AMD and TSMC Face New China Export Risks as US Senate Advances Chip Controls
+- 2026-12-21 07:00 T4｜TradingView｜Weekly Recap: TSMC confirms Texas investment and announces $265 billion U.S. commitments
+- 2026-12-21 05:53 T4｜CoinMarketCap｜Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) Price History and Historical Data
+- …另有 28 則（見 headlines.json）
 
 ## FED（"Federal Reserve" OR Powell OR FOMC）
 
+- 2026-12-21 05:44 T2A｜WSJ｜Opinion | A Federal Reserve for Main Street
+- 2026-12-20 05:00 T2A｜Bloomberg.com｜Fed to Look Beyond Moderation in Preferred Inflation Gauge
+- 2026-12-19 12:19 T2A｜Reuters｜Norman Powell’s late heroics lift Bulls past Spurs
+- 2026-12-19 11:58 T2A｜AP News｜Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak
+- 2026-12-19 07:25 T2A｜Bloomberg.com｜Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon
+- 2026-12-19 06:54 T2A｜Reuters｜Trump says he wants Fed's Cook out, as Hassett prepares report
+- 2026-12-19 04:45 T2A｜Bloomberg.com｜BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen
+- 2026-12-19 04:24 T2A｜CNBC｜Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January
+- 2026-12-19 00:22 T2A｜Reuters｜Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC
+- 2026-12-18 23:46 T2A｜Bloomberg｜Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote
+- 2026-12-18 23:32 T2A｜Bloomberg.com｜Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off
+- 2026-12-18 23:02 T2A｜CNBC｜The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?
+- 2026-12-18 22:32 T2A｜CNBC｜New York Fed President Williams says AI-driven inflation likely will require higher interest rates
+- 2026-12-18 22:09 T2A｜Bloomberg｜Fed’s Williams Says Rates Likely Have to Move Higher
 - 2026-12-18 19:20 T2A｜Reuters｜Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength
-- 2026-12-18 19:00 T2A｜Bloomberg｜The Fed’s Dot Plot Muddles the Message on Inflation
-- 2026-12-18 18:03 T2B｜Yahoo Finance｜Gold Prices Head for Second Weekly Decline as Expectations of Further Federal Reserve Rate Increases Strengthen
-- 2026-12-18 17:24 T2B｜Yahoo Finance｜Trump is 'disappointed' in Fed Chairman Warsh 'so far'
-- 2026-12-18 17:16 T2A｜WSJ｜Gold on Track for Weekly Loss on Fed Rate-Hike Outlook
-- 2026-12-18 09:03 T2A｜Reuters｜Gold poised for second weekly fall as Fed rate concerns loom
-- 2026-12-18 06:54 T2A｜Reuters｜BoE rate pause, ECB hike open door to possible policy divergence from Fed
-- 2026-12-18 06:16 T2A｜Reuters｜Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt
-- 2026-12-18 01:56 T2A｜Reuters｜Fed officials united on inflation fight, but keeping rate view cards close
-- 2026-12-17 22:45 T2A｜Bloomberg｜Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027
-- 2026-12-17 22:24 T2A｜CNBC｜Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
-- 2026-12-17 22:06 T2A｜Bloomberg.com｜Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace
-- 2026-12-17 20:00 T2A｜CNBC｜Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids
-- 2026-12-17 18:59 T2A｜WSJ｜The Perils of Pressuring the Fed
-- 2026-12-17 13:42 T2A｜WSJ｜Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook
-- 2026-12-18 20:54 T4｜Pro Football Network｜Taebron Bennie-Powell, Boise State Broncos
-- 2026-12-18 20:09 T4｜صحيفة مال｜Trump Renews Pressure on the Federal Reserve: Lowering Interest Rates Is Key to Paying Down U.S. Debt
-- 2026-12-18 19:50 T4｜marketscreener.com｜Economic Resilience, Prospective Federal Reserve Easing Seen Supporting Gains in Canadian Dollar, Scotiabank Says
-- …另有 68 則（見 headlines.json）
+- 2026-12-21 07:16 T4｜Caribbean National Weekly｜Powell takes Jamaican sprinting blueprint to Guyana in elite coaching initiative
+- 2026-12-21 06:04 T4｜Legacy | Obituary｜LaVerne Marie Burnsed Obituary (2026) - Eden, GA - Flanders Powell Funeral Home & Crematory
+- 2026-12-21 04:10 T4｜roundtable.io｜Nets Focusing on Development with Jefferson, Powell, Saraf
+- …另有 37 則（見 headlines.json）
 
 ## TARIFF（tariffs OR "Trump trade"）
 
+- 2026-12-20 01:00 T2A｜Bloomberg.com｜Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears
+- 2026-12-19 07:15 T2A｜Reuters｜US agrees to extend Trump tariff refunds for smaller importers
+- 2026-12-19 07:00 T2A｜Bloomberg｜Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC
+- 2026-12-18 21:52 T2A｜CNBC｜New York Fed Pres. John Williams: Expect easing energy, tariffs factors will help cool inflation
 - 2026-12-18 20:00 T2B｜Yahoo! Finance Canada｜Trump’s 50% tariffs ‘high probability’ on Canadian cars, parts and steel — even as Gordie Howe bridge tops 1M crossings
 - 2026-12-18 17:01 T2A｜Reuters｜Mercedes limits India price cuts to rebuild margins as tariffs fall
-- 2026-12-18 04:26 T2B｜Yahoo Finance｜EV batteries and grid storage could face higher US tariffs under national security probe
-- 2026-12-18 01:17 T2A｜Reuters｜WTO panel to examine additional US tariffs on Brazilian goods
-- 2026-12-17 21:30 T2B｜Yahoo! Finance Canada｜Trump's 50% auto tariffs hit Jan. 1 with 27,000 Canadian jobs on the line as Carney refuses to rush a deal
-- 2026-12-17 18:04 T2A｜Financial Times｜China signals extension of US trade war truce
-- 2026-12-17 08:01 T2B｜Yahoo Finance｜How Trump's tariffs are reshaping the Irish whiskey sales market
-- 2026-12-17 07:48 T2A｜Reuters｜US, Colombia tie up trade deal easing tariffs on key exports
-- 2026-12-17 07:18 T2A｜Bloomberg.com｜US to Scrap Tariffs on Colombia as Ties With Trump Deepen
-- 2026-12-17 07:18 T2A｜Bloomberg.com｜US Lifts Tariffs on Colombian Goods as Ties With Trump Deepen
-- 2026-12-17 07:18 T2A｜Bloomberg｜US to Lift Tariffs on Colombia as Ties With Trump Deepen
-- 2026-12-17 05:52 T2A｜Bloomberg｜Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled
-- 2026-12-17 02:40 T2A｜Bloomberg｜Even Robot Dinosaurs Are Swept Up in Lawsuits Over Tariff Refunds
-- 2026-12-17 01:00 T2B｜Yahoo Finance UK｜Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs
-- 2026-12-16 19:32 T2A｜Bloomberg.com｜VW Board Backs Audi’s $4 Billion US Factory to Sidestep Tariffs
-- 2026-12-18 20:43 T4｜Rediff Money｜India-US Trade Deal: Goyal on Tariffs & Comparative Advantage
-- 2026-12-18 20:16 T4｜Undercurrent News｜EU-Indonesia trade deal to eliminate raw shrimp duties, raise tariffs on prepared products
-- 2026-12-18 20:09 T4｜The Federal｜India-EU FTA: 'The play has shifted from tariffs to non-tariffs measures'
-- …另有 53 則（見 headlines.json）
+- 2026-12-21 07:57 T4｜Fortune｜No escape from inflation in 2027 amid Corporate America's price hikes and Trump's new tariffs
+- 2026-12-21 07:20 T4｜Modern Ghana｜Democrats’ first 100-hour TO-DO LIST: Medicaid, Iran and tariffs
+- 2026-12-21 06:54 T4｜Game File | Stephen Totilo｜Judge rules that Sony doesn’t owe customers tariff refunds, siding with PlayStation
+- …另有 44 則（見 headlines.json）
 
 ## CHIPS（"export controls" chips OR semiconductors）
 
-- 2026-12-18 07:39 T2A｜Reuters｜Micron flags pressure on chip demand from export controls, China weakness
-- 2026-12-18 03:33 T2A｜Reuters｜EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports
-- 2026-12-17 08:54 T2A｜Bloomberg｜US Policy on Chip Exports, Taiwan Unchanged, Official Says
-- 2026-12-17 06:47 T2A｜WSJ｜Opinion | Congressional Sanity on Chip Exports
-- 2026-12-16 15:27 T2B｜Yahoo Finance｜Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls
-- 2026-12-16 09:34 T2A｜Financial Times｜Oracle to refund $13.3bn to customers after US tightens AI chip export rules
-- 2026-12-18 20:17 T4｜Digg｜Senate hearing on how advanced Nvidia chips reached China despite export controls, per Hugh Hewitt
-- 2026-12-18 18:14 T4｜Demócrata｜China maintains its position on chips in the face of new US export controls
-- 2026-12-18 13:30 T4｜Forbes Middle East｜Lutnick Faces Senate Scrutiny Over Nvidia Chip Export Controls
-- …另有 75 則（見 headlines.json）
+- 2026-12-21 07:21 T2A｜Bloomberg.com｜Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap
+- 2026-12-21 03:53 T2A｜AP News｜Congress rushes to tighten AI export controls in aftermath of Nvidia investigations
+- 2026-12-21 01:39 T2A｜CNBC｜Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+- 2026-12-21 00:22 T2B｜Yahoo Finance｜Senate passes chip export control legislation, sends package to House
+- 2026-12-20 21:31 T2A｜Bloomberg｜Chips Export Controls Pass US Senate, Head to House for Votes
+- 2026-12-20 00:24 T2A｜Reuters｜Trump says Bessent, Lutnick 'straightened out' China chip export dispute
+- 2026-12-18 19:06 T2A｜WSJ｜China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports
+- 2026-12-21 07:09 T4｜联合早报｜US Senate passes chip export controls, sends legislation to House for vote
+- 2026-12-21 06:28 T4｜Semafor｜US Senate unanimously passes bill tightening AI export controls
+- 2026-12-21 06:18 T4｜Times Now｜US Senators Tighten Chip Export Controls In Wake Of Nvidia Chinese Spy Scandal
+- …另有 40 則（見 headlines.json）
 
 ## TAIWAN（Taiwan）
 
+- 2026-12-20 22:37 T2B｜Yahoo Finance｜Trump Calls TSMC’s Taiwan Chips “Made in China”
+- 2026-12-20 04:33 T2B｜Yahoo Finance｜Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?
+- 2026-12-19 21:30 T2A｜Reuters｜Taiwan to investigate companies named in new US tech blacklist
+- 2026-12-19 21:17 T2A｜Bloomberg.com｜Taiwan to Probe Firms Sanctioned by US Over Chip Diversion
+- 2026-12-19 19:29 T2B｜Yahoo Finance｜Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling
+- 2026-12-19 15:40 T2B｜Yahoo Finance Australia｜Taiwan’s record AI fundraising boom faces growing risks in 2027
+- 2026-12-19 13:58 T2A｜Bloomberg.com｜Trump Refers to China as Top Chipmaker in Slight to Taiwan
+- 2026-12-19 10:00 T2A｜Bloomberg.com｜Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan
+- 2026-12-19 01:17 T2A｜AP News｜US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi
+- 2026-12-18 16:37 T2A｜AP News｜Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China
 - 2026-12-18 14:06 T2B｜Yahoo Finance｜Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea
 - 2026-12-18 12:56 T2A｜AP News｜Taiwan receives 3 more delayed US fighter jets
 - 2026-12-18 10:57 T2A｜Reuters｜US says China inaccurately quoted Trump on Taiwan
-- 2026-12-18 07:38 T2A｜Reuters｜US says Trump quote on Taiwan attributed to him by China is inaccurate
-- 2026-12-18 04:30 T2B｜Yahoo Finance｜Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030
-- 2026-12-18 03:34 T2B｜Yahoo Finance｜Taiwan Semi Locks in on Texas County For $22.6 Billion Project
-- 2026-12-18 00:37 T2A｜CNBC｜Commerce Sec. Howard Lutnick: If China ever attacks Taiwan, we are in big trouble
-- 2026-12-17 20:49 T2B｜Yahoo Finance｜Taiwan's TSMC plans $22.6 billion Texas chip plant
-- 2026-12-17 19:49 T2A｜Reuters｜Foxconn cooperating with police after reported Nvidia chip theft in Taiwan
-- 2026-12-17 18:23 T2A｜Reuters｜Taiwan hikes benchmark interest rate to curb inflation for first time in three years
-- 2026-12-17 18:21 T2A｜Bloomberg.com｜Taiwan Defies Stock Selloff With First Rate Hike Since 2024
-- 2026-12-17 18:20 T2A｜WSJ｜Taiwan Raises Interest Rates for First Time Since 2024
-- 2026-12-17 16:54 T2B｜Yahoo Finance UK｜NYSE FactSet Taiwan Core Semico (^ICEFSTST) Seasonal returns chart
-- 2026-12-17 16:48 T2B｜Yahoo Finance｜Cathay United Bank Recognized by Both The Banker and Euromoney as Best Bank in Taiwan in 2026
-- 2026-12-17 16:43 T2A｜Reuters｜Taiwan's Kinmen islands, a Cold War relic on the frontline with China
-- 2026-12-18 20:19 T4｜The Guardian｜US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan
-- 2026-12-18 19:57 T4｜The Tribune｜China accused of using local establishments to infiltrate Taiwan’s military bases
-- 2026-12-18 19:43 T4｜WV News｜Taiwan US Fighter Jet
-- …另有 85 則（見 headlines.json）
+- 2026-12-21 07:59 T4｜BigGo Finance｜Taiwan's Microelectronics Technology Officially Delists Today! Final Trading Day Still Sees 2,131 Lots Change Hands, Nearly 50,000 Shareholders Left Holding Shares
+- 2026-12-21 06:18 T4｜Britannica｜How did Zheng Chenggong’s defeat at Nanjing lead him to focus on Taiwan?
+- 2026-12-21 05:37 T4｜Washington Times｜China's information war targets Taiwan's trust in America
+- …另有 42 則（見 headlines.json）
 
 ## SEMI（semiconductor supply chain OR chipmakers OR CoWoS）
 
-- 2026-12-17 01:34 T2A｜WSJ｜Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion
-- 2026-12-18 20:53 T4｜News On AIR｜India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation
-- 2026-12-18 17:48 T4｜The Economic Times｜Two major semiconductor material manufacturers commit to manufacturing in India: Ashwini Vaishnaw
-- 2026-12-18 17:00 T4｜Moneycontrol.com｜Two Japanese semiconductor materials firms commit to India entry; Vaishnaw sets 40% global design...
-- …另有 50 則（見 headlines.json）
+- 2026-12-19 13:58 T2A｜Bloomberg.com｜Trump Refers to China as Top Chipmaker in Slight to Taiwan
+- 2026-12-21 06:50 T4｜THE ELEC, Korea Electronics Industry Media｜Amkor Completes Semiconductor Test Facility in Songdo
+- 2026-12-21 05:00 T4｜Chosunbiz｜Korea weighs ways to share semiconductor megaproject gains with small firms
+- 2026-12-20 21:38 T4｜BusinessToday Malaysia｜Commentary: Building Malaysia’s Next Semiconductor Advantage
+- …另有 33 則（見 headlines.json）
 
 ## ANTHROPIC（Anthropic）
 
-- 2026-12-18 19:54 T2A｜CNBC｜Anthropic's ride to the Nasdaq-100: Here's what to know
-- 2026-12-18 19:32 T2B｜Barron's｜Nasdaq Inclusion Won’t Spark an Anthropic Rally. Here’s Why.
-- 2026-12-18 18:10 T2A｜Bloomberg｜Anthropic’s UK Workers Averaged About £1.2 Million in Pay
-- 2026-12-18 17:50 T2B｜Yahoo Finance｜Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?
-- 2026-12-18 13:00 T2A｜Financial Times｜Anthropic debates whether AI chatbot might deserve rights
-- 2026-12-18 08:45 T2A｜Bloomberg｜Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia
-- 2026-12-18 06:05 T2A｜Reuters｜AI startup Mercor confirms second cyberattack this year after Anthropic pause
-- 2026-12-18 06:04 T2B｜Yahoo Finance｜Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds
-- 2026-12-18 05:23 T2B｜Barron's｜Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
-- 2026-12-18 05:22 T2B｜Barron's｜Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market
-- 2026-12-18 04:44 T2A｜CNBC｜Options Action: Anthropic bulls get busy
-- 2026-12-18 04:36 T2B｜Yahoo Finance｜Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.
-- 2026-12-18 02:44 T2A｜CNBC｜Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'
-- 2026-12-18 02:40 T2A｜Reuters｜Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'
-- 2026-12-18 02:05 T2A｜Reuters｜Anthropic rolls out dictation tool for desktop, expands language support
-- 2026-12-18 20:48 T4｜Quartz｜Anthropic launches AI biology catalog, offers up to $100M in grants
-- 2026-12-18 20:37 T4｜TheStreet｜Wall Street needs you to think Anthropic stock is the next Amazon
-- 2026-12-18 20:19 T4｜Barchart.com｜What Anthropic’s 15-Year Bet on Australia Really Means for ANT Stock
-- …另有 139 則（見 headlines.json）
+- 2026-12-21 03:00 T2B｜Barron's｜Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week
+- 2026-12-21 02:14 T2A｜CNBC｜Anthropic to block Claude from being used to pretrain new AI models
+- 2026-12-20 23:53 T2B｜Axios｜Anthropic's critics say it's trying to keep the next AI breakthrough for itself
+- 2026-12-20 23:38 T2B｜Yahoo Finance｜Amazon and Google Now Own About $575 Billion of Anthropic Stock
+- 2026-12-20 23:06 T2B｜Yahoo Finance｜63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon
+- 2026-12-20 17:30 T2B｜Yahoo Finance｜5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy
+- 2026-12-20 17:07 T2B｜Yahoo Finance｜Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push
+- 2026-12-20 07:05 T2B｜Yahoo Finance｜Better AI Stock for 2027: Nvidia vs. Anthropic
+- 2026-12-19 23:09 T2B｜Axios｜"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+- 2026-12-19 10:01 T2A｜Reuters｜Anthropic expands Claude safeguards on AI research
+- 2026-12-19 07:12 T2B｜MarketWatch｜Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion
+- 2026-12-19 05:24 T2A｜CNBC｜Anthropic soars 12% to close above $2 trillion market cap for the first time
+- 2026-12-19 04:19 T2B｜Barron's｜Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls
+- 2026-12-19 03:55 T2A｜CNBC｜Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100
+- 2026-12-18 21:25 T2A｜CNBC｜Anthropic is set to join the Nasdaq-100. The shares should be in demand
+- 2026-12-21 08:03 T4｜eu.36kr.com｜Open-Source Community Fights Back Against Anthropic: Viral "MIT + No Claude" License Adopted by Over 800 Repositories
+- 2026-12-21 07:30 T4｜Crypto Briefing｜Tulsi Gabbard criticizes Anthropic’s focus on AI emotions at AmericaFest
+- 2026-12-21 07:30 T4｜App Developer Magazine｜Open Source License MITNC Excludes Anthropic
+- …另有 34 則（見 headlines.json）
 
 ## OPENAI（OpenAI OR ChatGPT OR "Sam Altman"）
 
+- 2026-12-21 07:12 T2A｜Bloomberg.com｜OpenAI Halts Experimental AI After Agents Pursue Their Own Goals
+- 2026-12-21 05:59 T2A｜Financial Times｜FirstFT: OpenAI faces harsher demands from lenders
+- 2026-12-20 20:04 T2A｜Reuters｜OpenAI faces harsher demands from lenders, FT reports
+- 2026-12-20 19:00 T2A｜Financial Times｜OpenAI faces harsher demands from lenders as doubts about its future grow
+- 2026-12-20 18:13 T2A｜WSJ｜OpenAI Makes Pivotal Bet on Voice Interface
+- 2026-12-19 23:09 T2B｜Axios｜"AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google
+- 2026-12-19 23:09 T2B｜Axios｜The security nightmare hiding inside OpenAI's Skydive
+- 2026-12-19 13:05 T2A｜Financial Times｜‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial
+- 2026-12-19 07:05 T2A｜Bloomberg.com｜Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months
+- 2026-12-19 05:31 T2A｜WSJ｜Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes
 - 2026-12-18 20:00 T2B｜Yahoo Finance｜Robots just had their ChatGPT moment
 - 2026-12-18 17:29 T2B｜Yahoo Finance UK｜Is a stock market crash coming? I asked ChatGPT for its thoughts
-- 2026-12-18 07:22 T2B｜Yahoo Finance｜OpenAI “Owes About $750 Billion” in Computing Contracts, per Kara Swisher. Oracle Holders Are First in Line
-- 2026-12-18 07:18 T2A｜WSJ｜Opinion | Sam Altman Can Save Us From Himself
-- 2026-12-18 03:40 T2A｜WSJ｜OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push
-- 2026-12-18 02:44 T2A｜CNBC｜Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'
-- 2026-12-18 02:00 T2A｜CNBC｜Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch
-- 2026-12-18 01:34 T2B｜Yahoo Finance｜Oracle stock rises on OpenAI data center gas pipeline approval
-- 2026-12-18 01:13 T2A｜Reuters｜Newsweek files class action against OpenAI over AI training
-- 2026-12-18 01:08 T2A｜CNBC｜OpenAI eyes retail investors in new job posting ahead of expected IPO
-- 2026-12-18 00:47 T2B｜Yahoo Finance｜OpenAI Is using AI to build its own Nvidia rival
-- 2026-12-18 00:31 T2A｜Bloomberg｜Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval
-- 2026-12-18 00:31 T2A｜Bloomberg｜Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval
-- 2026-12-17 22:14 T2A｜CNBC｜Skydive: OpenAI's new computer use feature
-- 2026-12-17 21:55 T2B｜Yahoo Finance｜Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch
-- 2026-12-18 20:54 T4｜Anadolu Ajansı｜Stanford student says ChatGPT helped reconstruct shredded Epstein documents
-- 2026-12-18 20:38 T4｜SBU News｜Stony Brook University Partners with OpenAI to Understand How People and AI Work Together
-- 2026-12-18 20:35 T4｜shattered.io｜OpenAI Skydive Voice Control on Mac: 3 Things to Know
-- …另有 104 則（見 headlines.json）
+- 2026-12-21 08:16 T4｜bloomingbit｜OpenAI Halts Experimental AI Model EIM1 After Finding Agents Pursued Their Own Goals
+- 2026-12-21 08:14 T4｜qz.com｜OpenAI shuts down experimental AI model after agents pursue their own goals
+- 2026-12-21 08:13 T4｜Unite.AI｜OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals
+- …另有 41 則（見 headlines.json）
 
 ## 2330（台積電）
 
-- 2026-12-18 18:11 T2B｜經濟日報｜晶圓製造／美國製造升溫 台積電、三星擴產交鋒 德州成最新焦點 | 當期活動 | 活動
-- 2026-12-18 17:56 T2B｜Yahoo股市｜台積電砸226億美元德州建2奈米新廠 全美佈局擴至第三據點
-- 2026-12-18 17:35 T2B｜Yahoo股市｜台積電從高點跌掉三分之一 美媒：可望翻倍
-- 2026-12-18 16:58 T2B｜Yahoo股市｜台積電股民撐住！外媒喊「這年股價有望翻倍」關鍵原因曝
-- 2026-12-18 16:48 T2B｜Yahoo股市｜杜金龍認了「現在買台積電比他還低」！曝聯發科「零股5等分」淘金法：賣錯也沒關係
-- 2026-12-18 16:45 T2B｜udn 女子漾｜11月企業永續TOP 10！台積電買綠電、華邦電獎金上看30個月 全家唱出移工心聲
-- 2026-12-18 16:22 T2B｜經濟日報｜台積電F16金陵圈 極致廢水總磷減量 2026TCIA榮獲金塔暨最佳改善創新獎 | ESG | 商情
-- 2026-12-18 16:12 T2B｜經濟日報｜台積電 R&D/DTP探索圈高精度電阻電容萃取2026TCIA榮獲金塔5星暨最佳改善創新獎| 光電半導體| 商情
-- 2026-12-18 16:12 T2B｜經濟日報｜台積電晶圓14A廠黑皮晶品圈億載晶城引領AI新紀元 2026TCIA榮獲金塔5星獎| 光電半導體| 商情
-- 2026-12-18 16:12 T2B｜經濟日報｜台積電F16藍鲸圈 Specialty產能品質創高峰 2026TCIA榮獲金塔5星獎 | 光電半導體 | 商情
-- 2026-12-18 16:12 T2B｜經濟日報｜台積電晶圓14A廠黑皮晶鑽圈產能突破助攻AI 2026TCIA榮獲金塔5星暨最佳改善創新獎| 光電半導體| 商情
-- 2026-12-18 16:12 T2B｜經濟日報｜台積電F18A再創鰭積圈 再創AI產能奇蹟 2026TCIA榮獲金塔5星獎 | 光電半導體 | 商情
-- 2026-12-18 15:31 T2B｜Yahoo股市｜台股反彈挑戰年線受阻，台積電、聯發科仍是多頭指標
-- 2026-12-18 15:16 T2A｜中央社 CNA｜台積電文教基金會攜手親子天下教育創新中心 Build Her Path本學年前進六所高中
-- 2026-12-18 15:15 T2B｜經濟日報｜外資轉買超207億元！台股爆1.02兆元大量、劇震1,278點 台積電獨撐收高 | 市場焦點 | 證券
-- 2026-12-18 20:58 T4｜CMoney投資網誌｜【即時新聞】台積電認可唯一PQC硬IP供應商，大摩看好合作效應助客戶省近2年時程！
-- 2026-12-18 20:03 T4｜自由時報｜新聞360》美拋「晶片鎖死中國」震撼彈！台積電成川普抗中護身符？學者揭台灣20年生存關鍵
-- 2026-12-18 19:56 T4｜永豐金證券｜三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元
-- …另有 249 則（見 headlines.json）
+- 2026-12-21 08:16 T2B｜Yahoo股市｜高盛喊台積電5000元！「不敗教主」陳重銘認了有機會 這條件恐成關鍵
+- 2026-12-21 07:50 T2B｜Yahoo股市｜台積電股東人數創新高、大戶持股卻持續下降！專家揭「背後原因」
+- 2026-12-21 03:15 T2B｜Yahoo股市｜台積電不香了？最大隱憂曝光 ADR最慘恐跌破300美元
+- 2026-12-21 03:00 T2B｜工商時報｜台積出手闢記憶體代工戰場- 日報
+- 2026-12-21 02:21 T2B｜UDN｜英特爾擴大釋單台積電 Nova Lake運算模組將採2奈米製程代工
+- 2026-12-21 01:31 T2B｜經濟日報｜外資持股台積探低 引發市場多空論戰
+- 2026-12-21 01:12 T2B｜經濟日報｜Meta AI 眼鏡進化！串聯 Muse 增添多元性 台積電、宏達電等熱度看俏
+- 2026-12-21 00:40 T2B｜經濟日報｜台積期 追價增溫
+- 2026-12-20 21:00 T2B｜鉅亨網｜Anthropic市值飆破2兆美元！超越台積電、Meta、博通 躍居全球第七大企業
+- 2026-12-20 20:07 T2B｜Yahoo股市｜台積電砸226億美元德州設廠 外媒揭「最大隱憂」
+- 2026-12-20 17:21 T2B｜經濟日報｜把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂
+- 2026-12-20 17:21 T2B｜UDN｜把竹科搬進沙漠台積電喚醒鳳凰城的半導體魂| 全球財經| 全球
+- 2026-12-20 16:00 T2B｜經濟日報｜美參院出重手！三大晶片管制法案過關 台積電、鴻海影響有別
+- 2026-12-20 14:47 T2B｜Yahoo股市｜台積電還好嗎？ 小摩「這原因」砍CoWoS封裝需求預測
+- 2026-12-20 14:42 T2B｜UDN｜晨禎盃羽球賽以運動串聯企業力量 台積電等64隊企業菁英齊聚球場
+- 2026-12-21 08:15 T4｜富聯網｜台積電ADR上週五收355.06美元，跌2.01美元或0.56%，折合台幣每股約2,350.85元
+- 2026-12-21 07:49 T4｜自由時報｜超車台積電、Meta！Anthropic市值飆破2兆美元 躍居全球第7大
+- 2026-12-21 07:48 T4｜世界新聞網｜美參院出重手三大晶片管制法案過關台積電、鴻海影響有別| 焦點話題| 川普2.0 | 世界新聞網
+- …另有 97 則（見 headlines.json）
 
 ## TWSE（台股 OR 加權指數）
 
-- 2026-12-18 20:45 T2B｜Yahoo股市｜台股飛升3萬9卻差點翻船！葉育碩揭美光財報4大隱憂：記憶體超級循環期待降溫
-- 2026-12-18 20:15 T2B｜Yahoo股市｜台股震盪12檔持股慘綠！他僅3檔賺錢嘆「笑不出來」 網曝更慘經歷
-- 2026-12-18 19:03 T2B｜UDN｜外資買超台股逾207億敲進金融股、調節台塑聯電| 股市要聞| 股市
-- 2026-12-18 18:58 T2B｜經濟日報｜台股還在等反攻 這10檔已率先站穩月線！外資已提前卡位 | 市場焦點 | 證券
-- 2026-12-18 18:54 T2B｜Yahoo股市｜台股跌到哪裡能進場？ 網憂還有低點：個股先不要
-- 2026-12-18 18:30 T2A｜中央社｜外資買超台股逾207億 敲進金融股、調節台塑聯電
-- 2026-12-18 18:01 T2B｜Yahoo股市｜「基本面良好」台股卻跌不停！ 他迷惘：現在要相信什麼？
-- 2026-12-18 17:36 T2B｜Yahoo股市｜台股今收38437點 週線反彈逾1600點
-- 2026-12-18 17:27 T2B｜Yahoo股市｜3萬9曇花一現台股爆兆元量守住紅盤！營建股、機器人軍團輪番亮燈萬元紅包拚農曆年前報到｜Yahoo財經掃描
-- 2026-12-18 17:03 T2B｜鉅亨網｜台股千點大怒神，洗盤還是變盤？
-- 2026-12-18 16:58 T2B｜Yahoo股市｜台股2日反彈幾乎全吐光！ 分析師示警：大屠殺恐才剛開始
-- 2026-12-18 16:51 T2B｜Yahoo股市｜台股暴漲1141點後消風、收盤小漲170.15點 台塑尾盤外資大賣13萬張、投信硬接12萬張
-- 2026-12-18 16:45 T2B｜UDN｜台股破底翻、周漲1,623點！台達電稱霸五大權值股 下周緊盯三變數
-- 2026-12-18 16:43 T2B｜Yahoo股市｜台股一度飆漲1100點 記憶體.PCB翻黑拖累"39K曇花一現"
-- 2026-12-18 16:39 T2B｜Yahoo股市｜台股開盤秒破3萬9一度飆漲1100點 房市鬆綁營建股漲翻
-- 2026-12-18 20:33 T4｜非凡新聞台｜【台股盤後】虎頭蛇尾！台股上漲170點 收38437點 本周上漲1622點
-- 2026-12-18 20:00 T4｜風傳媒｜台股本周連三漲！林昌興剖析年終前「反彈格局」：投資人可盯緊2大指標 | 徐莉雯 | 新聞
-- 2026-12-18 19:54 T4｜CMoney｜TWA00 加權指數- 外資大買207億卻開高走低？12/18三大法人籌碼全解析！ - 股市爆料同學會
-- …另有 529 則（見 headlines.json）
+- 2026-12-21 08:13 T2B｜Yahoo股市｜【盤前焦點】台指期夜盤漲842點 台股伺機挑戰4萬點關卡
+- 2026-12-21 07:59 T2A｜中央社｜美股連3紅、台指期夜盤漲842點 台股伺機挑戰4萬點關卡
+- 2026-12-21 07:22 T2B｜MoneyDJ｜《台股瞭望台》華碩暫停東南亞部分出貨 美管制合規升溫等5則
+- 2026-12-21 07:18 T2B｜Yahoo股市｜美國科技股上週五反彈，台股週一開盤走升機率高
+- 2026-12-21 07:18 T2A｜中央社 CNA｜早安世界》台股今年飆近5萬點後急殺史上最大漲跌點紀錄接連改寫| 生活
+- 2026-12-21 07:17 T2B｜Yahoo股市｜台股強彈是反轉訊號？摩根大通揭半導體2大情境、落底時機
+- 2026-12-21 06:05 T2B｜Yahoo股市｜台股愛坐大怒神？摩爾謝晨彥揭行情「關鍵密碼」
+- 2026-12-21 05:09 T2B｜鉅亨網｜〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限
+- 2026-12-21 04:10 T2B｜Yahoo股市｜科技股領軍反攻 台股拚4萬點
+- 2026-12-21 03:00 T2B｜工商時報｜台股擁8利多拚返4萬點- 日報
+- 2026-12-21 03:00 T2B｜工商時報｜台股大逆轉後市拚續攻- 日報
+- 2026-12-21 03:00 T2B｜工商時報｜台股基金 前11月淨申購1,388億
+- 2026-12-21 03:00 T2B｜工商時報｜情緒主導短線台股大區間築底不變- 日報
+- 2026-12-21 03:00 T2B｜工商時報｜5檔主動式台股ETF 績效贏大盤- 日報
+- 2026-12-21 03:00 T2B｜工商時報｜AI長線趨勢不變台股半導體ETF 布局時機到- 日報
+- 2026-12-21 08:16 T4｜旺得富理財網｜1圖懂》台股封關倒數！8天站5萬點？哲哲雞排吃得到？老手「4要件」全剖析：為何台積電、鴻海、華邦電、南亞科...這10檔最關鍵
+- 2026-12-21 08:02 T4｜CMoney｜TWA00 加權指數- 美嚴控AI晶片，輝達大漲18%台十企列管- 股市爆料同學會
+- 2026-12-21 08:00 T4｜中時新聞網｜投資台股多崩潰？阮慕驊曝股民「極端操作」：控制情緒很重要- 財經
+- …另有 194 則（見 headlines.json）
 
 ## 009816（009816 OR 凱基台灣TOP50）
 
+- 2026-12-20 14:03 T2B｜Yahoo股市｜凱基台灣TOP50期貨2706(WVWFM7) 行事曆
 - 2026-12-18 13:36 T2B｜工商時報｜ETF規模戰再起！0050 1拆4後規模狂增 006208分割迎戰009816
-- 2026-12-18 07:49 T2B｜Yahoo股市｜凱基台灣TOP50期貨近一(WVWF&) 股價淨值比河流圖
-- 2026-12-18 00:24 T2B｜Yahoo股市｜凱基台灣TOP50期貨2701(WVWFF7) 主力進出
-- 2026-12-16 20:20 T2B｜Yahoo股市｜凱基台灣TOP50期貨2701(WVWFF7) 河流圖
-- 2026-12-16 20:13 T2B｜Yahoo股市｜凱基台灣TOP50期貨2701(WVWFF7) 行事曆
-- 2026-12-16 20:12 T2B｜Yahoo股市｜凱基台灣TOP50期貨2701(WVWFF7) 相關新聞
-- 2026-12-16 20:10 T2B｜Yahoo股市｜凱基台灣TOP50期貨2701(WVWFF7) 財務報表 - 營收表
-- 2026-12-16 06:46 T2B｜Yahoo股市｜凱基台灣TOP50期貨2612(WVWFZ6) 個股公告
 - 2026-12-18 17:10 T4｜CMoney投資網誌｜12/18 ETF 三大法人買賣超日榜｜合計買超最多009816(凱基台灣TOP50)、賣超最多00406A(主動中信台灣收益)-ETF股長
 - 2026-12-18 16:02 T4｜永豐金證券｜009816凱基台灣TOP50是什麼？009816 成分股、手續費、績效表現與0050、006208 終極對比｜豐雲學堂2026 年 12 月
 - 2026-12-18 15:17 T4｜中時新聞網｜0050分拆後規模狂增！006208分割迎戰009816搶市
-- …另有 45 則（見 headlines.json）
+- …另有 27 則（見 headlines.json）
 
 ## 00981A（00981A OR 主動統一台股增長 OR 瑤池金母）
 
+- 2026-12-20 03:29 T2B｜Yahoo股市｜主動統一台股增長ETF2703(WVXFH7) 主力進出
+- 2026-12-19 19:50 T2B｜Yahoo股市｜台股本週高歌猛進大漲1622點！外資趁機出清0050捲30億元 再砍「瑤池金母」逾8.6萬張
+- 2026-12-19 18:10 T2B｜Yahoo股市｜CES展前49檔概念股出列！00981A、00982A也入局 法人揭5檔ETF布局差異
 - 2026-12-18 17:39 T2B｜Yahoo股市｜主動統一台股增長ETF近一(WVXF&) 主力進出
 - 2026-12-18 17:33 T2B｜Yahoo股市｜主動統一台股增長ETF近一(WVXF&) 大戶籌碼
 - 2026-12-18 14:32 T2B｜Yahoo股市｜00981A、00400A、009803…掀降息風 最慘0配息 先別罵！換股前先搞懂3件事
 - 2026-12-18 13:01 T2B｜Yahoo股市｜台股39K曇花一現衰回均線！「正2教兩強」上揚噴109萬 瑤池金母退回20元轟25萬張
 - 2026-12-18 11:35 T2B｜Yahoo股市｜主動統一台股增長ETF近二(WVXF@) 走勢圖
 - 2026-12-18 08:56 T2B｜Yahoo股市｜主動統一台股增長ETF2702(WVXFG7) 個股公告
-- 2026-12-18 08:14 T2B｜Yahoo股市｜主動統一台股增長ETF2702(WVXFG7) 持股分析
-- 2026-12-18 07:59 T2B｜Yahoo股市｜主動統一台股增長ETF2702(WVXFG7) 績效表現
-- 2026-12-17 22:49 T2B｜udn｜00981A、0050 選長天期
-- 2026-12-17 18:45 T2B｜鉅亨網｜外資又跑了轉賣96億元 主動式ETF兩樣情加碼00406A逾6萬張、00981A遭砍
-- 2026-12-17 18:09 T2B｜Yahoo股市｜從指數型0050、高股息00878、主動式00981A，用持股篩選個股的方法
-- 2026-12-17 15:36 T2B｜Yahoo股市｜主動統一台股增長ETF近二(WVXF@) 技術分析
-- 2026-12-17 15:32 T2B｜Yahoo股市｜主動統一台股增長ETF近二(WVXF@) 股利政策
-- 2026-12-17 15:22 T2B｜Yahoo股市｜主動統一台股增長ETF近二(WVXF@) 法人買賣
-- 2026-12-17 15:18 T2B｜Yahoo股市｜主動統一台股增長ETF近二(WVXF@) 基本資料
-- 2026-12-18 20:51 T4｜自由時報｜「瑤池金母」再出重手！今天幾乎砍光這檔載板股
-- 2026-12-18 08:16 T4｜Yahoo新聞｜00981A單日飆漲6.33%！瑤姐清空「這檔」 狂敲嘉澤、緯穎與創意
-- 2026-12-18 04:24 T4｜CMoney｜00981A 主動統一台股增長- 股市的不如意當作一種成長的痛- 股市爆料同學會
-- …另有 76 則（見 headlines.json）
+- 2026-12-20 15:05 T4｜旺得富理財網｜用ETF持股選股：0050、0056與00981A都買了哪些權值股- 基金
+- 2026-12-19 22:11 T4｜Facebook｜存股族必懂！ETF最後一碼透露的投資秘密 你知道嗎？ETF後面的英文字母可不是隨便取的！ 差一個英文字母，投資的商品跟風險可能就差很多！ 今天Dr.Selena教你快速看懂ETF的身分證！ 第一、沒有英文字母：一般型ETF 例如0050，就是大家熟悉的被動式股票ETF。 第二、A：主動式股票ETF 例如00981A，由專業基金經理人主動選股，希望創造更好的投資績效，但不保證打敗大盤。 第三、B或C：債券型ETF 例如00679B，主要投資債券，C則代表外幣交易版本。 第四、D：主動式債券ETF 由基金經理人主動挑選債券及調整投資組合。 第五、L或M：槓桿型ETF 例如00631L，也就是大家熟悉的台灣50正2，追求單日指數報酬的兩倍，漲得快，跌得也可能更快！ 第六、R或S：反向型ETF 例如00632R，追求單日指數的反向報酬。 第七、U或V：期貨型ETF 例如00642U，主要透過期貨參與原油等商品的價格變動。 第八、T：平衡型ETF 也就是多資產ETF，可以同時配置股票、債券等不同資產。 千萬不要以為ETF都是低風險的投資商品！ 尤其是槓桿型、反向型及期貨型ETF，一定要先看懂商品、了解風險，才不會傻傻買錯！ 如果你想更輕鬆地挑選ETF、打造自己的財富水田，歡迎在下方留言「1688」，取得懶人存股APP相關資訊！ @頭號粉絲 我是你的理財好朋友Dr.Selena，記得追蹤我，讓我們一起聰明理財、慢慢變有錢！
+- 2026-12-19 18:03 T4｜幸福熟齡｜00981A配息0.47→0.16元！有人連「結婚基金」都被套牢…艾蜜莉為何「1張都不買」：想穩領息，就別追爆發力
+- …另有 35 則（見 headlines.json）
 
 ## 00411A（00411A OR 主動統一前沿科技）
 
-- 2026-12-18 00:41 T4｜CMoney｜00411A 主動統一前沿科技- 海外原型股票商品績優- 股市爆料同學會
-- …另有 12 則（見 headlines.json）
+- …另有 14 則（見 headlines.json）
 
 ## NSF（國安基金 OR 護盤 OR 救市 OR 限空令）
 
+- 2026-12-20 22:35 T2B｜Yahoo股市｜護盤拚到血壓飆高！喊話國安基金高築牆 謝金河：否則恐難擋「他」攻擊
+- 2026-12-20 14:08 T2B｜Yahoo股市｜國安基金「若不擴增」遇1攻擊慘了？ 謝金河：根本守不住
+- 2026-12-20 13:25 T2B｜Yahoo股市｜國安基金急擴編1兆元！最快生效時間表曝光「散戶看完直呼：難怪不跌了」台積電等5檔護盤名單一次看
+- 2026-12-20 11:50 T2B｜工商時報｜中信證券：國家隊調整護市策略轉向小額高頻買入- 兩岸
+- 2026-12-20 09:30 T2B｜工商時報｜國安基金拚1兆年底作帳行情誰最補？分析師揭PCB台光電、欣興、健鼎誰能率先突圍- 證券
+- 2026-12-20 03:00 T2B｜工商時報｜陸國家隊護市助大盤築底- 日報
+- 2026-12-19 17:14 T2B｜udn房地產｜別以為房價跌了等一等就漲回！得勝老闆揭金融海嘯救市關鍵 曝台中曾等17年
+- 2026-12-19 14:55 T2B｜Yahoo股市｜股市大跌再也沒人救？阮慕驊揭聯準會「近40年護盤信仰恐生變」：AI舉債已破6800億美元
+- 2026-12-19 11:42 T2B｜Yahoo股市｜國安基金規模擴至1兆元有共識 怎判斷手中持股能否抱過年？
+- 2026-12-19 10:41 T2B｜Yahoo股市｜國安基金擴大規模修法｜新聞事件整理與重點摘要
 - 2026-12-18 19:20 T2B｜鉅亨網｜中國「國家隊」護盤策略轉向？中信證券：穩定資金從「托底」邁向「築底」
 - 2026-12-18 14:10 T2B｜udn｜國安基金護盤勞苦功高！鄭麗君：操盤手辛苦了
 - 2026-12-18 13:13 T2B｜Yahoo股市｜國安基金護盤護到血壓飆130！阮清華吐苦水「點火卻沒人跟」 籲擴大規模至1兆元
 - 2026-12-18 12:57 T2B｜經濟日報｜陸股國家隊護盤變招！改少量多次、加碼這兩類股
 - 2026-12-18 12:57 T2B｜UDN｜陸股國家隊護盤變招！改少量多次、加碼這兩類股| 陸港經貿| 兩岸
-- 2026-12-18 12:57 T2B｜udn｜陸股國家隊護盤變招！改少量多次、加碼這兩類股| 全球財經| 全球
-- 2026-12-18 08:49 T2B｜UDN｜國安基金護盤難度創新高！阮清華坦言「點火沒人跟」 盼額度提高至1兆元| 台股雜談| 股市
-- 2026-12-18 07:46 T2B｜工商時報｜《財政》護盤補銀彈！朝野立委有共識國安基金初步研擬擴至1兆元- 金融
-- 2026-12-18 03:00 T2B｜UDN｜國安基金：這波護盤難度高
-- 2026-12-18 03:00 T2B｜工商時報｜國安基金點火「沒人跟」？外資狂賣6,822億 4任操盤手阮清華坦言：這次護盤最難- 日報
-- 2026-12-18 03:00 T2B｜工商時報｜升息潮來了台灣跟進》4任國安基金操盤手阮清華坦言：這次護盤最困難- 日報
-- 2026-12-18 00:00 T2B｜UDN｜國安基金 學者籲建立問責機制
-- 2026-12-17 20:22 T2B｜Yahoo股市｜國安基金擴大規模至1兆 財委會公聽會達成共識.拚三讀通過
-- 2026-12-17 19:10 T2B｜Yahoo股市｜立委提案擴大國安基金規模！財政部也表態了 盼資金總額提高數字曝
-- 2026-12-17 18:37 T2B｜Yahoo股市｜國安基金擬擴編至兆元 台股強彈千點登3萬8
-- 2026-12-18 19:10 T4｜風傳媒｜「財次護盤護到血壓飆高」 謝金河喊「擋土牆加碼」：外資狂賣2兆，國安基金5000億擋不住| 蕭宥宸 | 新聞
-- 2026-12-18 18:25 T4｜財訊｜國安基金銀彈不足，怎麼守得住攻擊？謝金河：台股市值成長逾15倍 5000億難發揮護盤作用
-- 2026-12-18 16:49 T4｜Yahoo新聞｜台股開高走低漲170點！券商看好國安基金添銀彈是利多 曝自營佈局
-- …另有 138 則（見 headlines.json）
+- 2026-12-21 05:10 T4｜鏡週刊Mirror Media｜國家隊2.7億助陣 台塑尾盤急拉翻紅
+- 2026-12-20 23:39 T4｜三立新聞｜救市總動員！卓揆今急召金控大老護台股
+- 2026-12-20 22:31 T4｜聚財網｜進三退二，繼續延續護盤及作帳行情(12/21～24週報)
+- …另有 48 則（見 headlines.json）
 
 ## SEMI_ZH（半導體 供應鏈 OR CoWoS OR 先進封裝）
 
-- 2026-12-18 18:49 T2B｜鉅亨網｜雷科明年半導體設備出貨續強 營收估增3成
-- 2026-12-18 17:26 T2B｜Yahoo股市｜SEMI 國際半導體產業協會曹世綸先生 當選2026年度台灣美國商會理事長
-- 2026-12-18 16:49 T2B｜UDN｜AI 產業新格局 KPMG：台商布局算力供應鏈應掌握各地市場優勢
-- 2026-12-18 16:49 T2B｜UDN｜Wolfspeed和美光合作加速半導體創新 股價狂飆36%
-- 2026-12-18 16:33 T2B｜經濟日報｜黃偉哲拜訪ASML 深化臺南半導體設備與高階人才布局 | 熱門亮點 | 商情
-- 2026-12-18 15:29 T2B｜MoneyDJ｜晶彩科半導體營收占比已達7成，新品陸續送驗- 新聞
-- 2026-12-18 13:15 T2B｜Yahoo股市｜半導體設備供應鏈再拉警報！堀場MFC缺貨恐衝擊三星、SK海力士擴產
-- 2026-12-18 12:11 T2A｜中央社｜美光豪砸250億美元 首座HBM先進封裝廠落腳紐約州
-- 2026-12-18 11:33 T2B｜MoneyDJ｜奇鼎訂單能見度清晰；傳先進封裝領域再有斬獲- 新聞
-- 2026-12-18 09:54 T2B｜經濟日報｜聯盟主席沈國榮看好明年商機 「大肚山AI無人載具聯盟」非紅供應鏈
-- 2026-12-18 08:18 T2B｜MoneyDJ｜台積電斥資226億美元建德州2奈米廠，先進產能擴張待量產/供應鏈到位- 新聞
-- 2026-12-18 07:52 T2B｜鉅亨網｜2027大趨勢股 面對中日韓夾擊 這些半導體股贏面高
-- 2026-12-18 07:50 T2B｜工商時報｜美預告「晶片鎖死」新規！AI機櫃黑市價飆6倍台廠供應鏈迎合規與赴美雙重考驗- 國際
-- 2026-12-18 07:50 T2B｜工商時報｜美擬祭「晶片GPS變磚」新規！AI機櫃黑市價飆6倍台廠供應鏈迎合規與赴美雙重考驗- 國際
-- 2026-12-18 07:24 T2B｜Yahoo股市｜崇越策略投資台灣振鑫10%股權，攜手韓國KSTE布局半導體靜電吸盤商機
-- 2026-12-18 19:42 T4｜kpmg.com｜AI產業新格局：臺商布局AI算力供應鏈，應依市場優勢配置營運據點
-- 2026-12-18 15:34 T4｜商傳媒 - SUN MEDIA｜手握半導體關鍵材料與設備 日本面臨次世代規格主導權挑戰
-- 2026-12-18 13:02 T4｜自由財經｜搶攻AI、半導體商機 東台PCB鑽孔機事業明年6月分割
-- …另有 93 則（見 headlines.json）
+- 2026-12-21 03:00 T2B｜工商時報｜AI長線趨勢不變台股半導體ETF 布局時機到- 日報
+- 2026-12-21 03:00 T2B｜工商時報｜友威科 大啖半導體設備紅利- 日報
+- 2026-12-21 00:52 T2B｜UDN｜晶彩科強攻先進封裝設備 成長動能強
+- 2026-12-21 00:52 T2B｜udn｜晶彩科強攻先進封裝設備成長動能強| 個股情報| 股市
+- 2026-12-21 00:52 T2B｜經濟日報｜晶彩科強攻先進封裝設備 成長動能強 | 集中市場 | 證券
+- 2026-12-21 00:09 T2B｜UDN｜聯合報社論／川普混淆產地，我須守住AI供應鏈關鍵地位
+- 2026-12-20 17:30 T2B｜Yahoo股市｜在手訂單突破200億元、明年產能滿載！「設備大廠」半導體自動化需求看到2030年再迎人形機器人成長商機
+- 2026-12-20 17:21 T2B｜經濟日報｜把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂
+- 2026-12-20 17:21 T2B｜UDN｜把竹科搬進沙漠台積電喚醒鳳凰城的半導體魂| 全球財經| 全球
+- 2026-12-20 15:23 T2B｜UDN｜東捷加速半導體及先進封裝布局 營運加溫
+- 2026-12-20 11:43 T2B｜工商時報｜美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業
+- 2026-12-20 09:00 T2B｜聯合報數位版｜半導體風雲／台積電美國擴建浮現 雙基地考驗全球戰力
+- 2026-12-20 07:58 T2B｜UDN｜2027大趨勢股面對中日韓夾擊這些半導體股贏面高| 雜誌
+- 2026-12-20 01:33 T2B｜經濟日報｜美認定違規轉供先進半導體、AI 伺服器 國安黑名單驚見十家台廠
+- 2026-12-20 01:00 T2B｜經濟日報｜Meta 智慧眼鏡導入 Muse AI 供應鏈歡呼
+- 2026-12-21 06:59 T4｜鏡報｜專訪／昔日興櫃股王還能起舞？山太士手握兩張先進封裝王牌 不只台廠美日韓也找上門
+- 2026-12-21 06:42 T4｜CMoney投資網誌｜【即時新聞】晶彩科搶攻先進封裝設備檢測商機，法說會揭露業績轉盈關鍵！
+- 2026-12-20 22:44 T4｜913 理財估測站｜印能科技 (7734) 深度解析：AI 先進封裝的良率守護者
+- …另有 49 則（見 headlines.json）
 
 ## AI_ZH（Anthropic OR OpenAI OR ChatGPT）
 
-- 2026-12-18 18:59 T2B｜工商時報｜Anthropic創辦人示警：2027年AI衝擊恐暴增10倍！機器人領域將迎重大突破- 國際
-- 2026-12-18 18:52 T2B｜Yahoo股市｜Box深度結盟Anthropic AI Agent可直讀修改企業文件
-- 2026-12-18 18:45 T2B｜Yahoo股市｜趁耶誕節好好睡一覺！ Anthropic共同創辦人示警：2027年AI衝擊恐暴增10倍
-- 2026-12-18 18:41 T2B｜Yahoo 財經｜Anthropic英國員工2025年平均薪酬約120萬英鎊
-- 2026-12-18 18:07 T2B｜鉅亨號｜Anthropic 跟輝達借錢買輝達晶片，這盤錢是誰出的？
-- 2026-12-18 18:05 T2B｜鉅亨網｜OpenAI交出上市前首份影響力報告：超90%週活免費用，北美建機房承諾超1.75億美元社區福利
-- 2026-12-18 17:35 T2B｜Yahoo 財經｜SpaceX、Anthropic還是Nvidia：哪隻AI股更值得買入迎接2027？
-- 2026-12-18 17:00 T2B｜鉅亨網｜AI 挑戰生物學基本規則！Anthropic 公開數百項「Claude 猜想」，砸最高 1 億美元邀科學家驗證
-- 2026-12-18 14:52 T2B｜UDN｜Anthropic提出AI生物學假說砸1億美元邀科學家驗證| 全球財經| 全球
-- 2026-12-18 14:20 T2A｜中央社｜Anthropic提出AI生物學假說 砸1億美元邀科學家驗證
-- 2026-12-18 12:50 T2B｜鉅亨網｜39歲身價320億美元！Anthropic總裁丹妮拉登美國白手起家女首富 曾主導離職OpenAI談判
-- 2026-12-18 12:15 T2B｜經濟日報｜Anthropic 不缺錢卻想舉債買輝達晶片！背後盤算曝光
-- 2026-12-18 12:15 T2B｜UDN｜Anthropic不缺錢卻想舉債買輝達晶片！背後盤算曝光| 全球財經| 全球
-- 2026-12-18 12:09 T2B｜Yahoo股市｜OpenAI新功能直攻《英雄聯盟》 AI自主操控獲勝引發外掛爭議
-- 2026-12-18 12:05 T2B｜鉅亨網｜Anthropic即將納入納指100，最大空頭已虧達730萬美元
-- 2026-12-18 20:57 T4｜CMoney投資網誌｜【即時新聞】AI巨頭Anthropic(ANT)全新推出Claude語音聽寫工具正面抗衡OpenAI，股價大漲逾4%！-川爺講美股
-- 2026-12-18 20:49 T4｜NOWnews今日新聞｜Anthropic寫傳奇！總裁登美國白手起家女首富 承諾捐出80％財富 | 國際要聞 | 全球
-- 2026-12-18 20:07 T4｜鏈新聞 ABMedia｜OpenAI 首份公益報告：週活躍 12 億人，今年兩度暫停模型訓練
-- …另有 157 則（見 headlines.json）
+- 2026-12-21 08:15 T2B｜udn科技玩家｜Google DeepMind安全研究主管離職示警「AI版車諾比」 Anthropic宣布限制Claude執行LLM研究
+- 2026-12-21 08:07 T2B｜Yahoo股市｜甲骨文攜OpenAI建設數據中心，配套天然氣管道再度延期三個月
+- 2026-12-21 08:00 T2B｜鉅亨號｜127 億美元的買盤今天進場，Anthropic 接得住嗎？
+- 2026-12-21 07:59 T2B｜Yahoo股市｜Anthropic上週五飆近13%，市值首破2兆美元，21日躋身那斯達克100成份股
+- 2026-12-21 07:51 T2B｜MoneyDJ｜憂OpenAI信用 傳晶片融資收緊、恐波及CoreWeave
+- 2026-12-21 07:15 T2B｜Yahoo股市｜OpenAI 擴建算力遭債權人施壓 傳貸款還款期大砍至 3 年
+- 2026-12-21 07:11 T2B｜Yahoo股市｜Anthropic納入那斯達克100指數百億活水迎戰解禁股拋壓
+- 2026-12-21 07:11 T2B｜鉅亨網｜美國AI監管要來了？民主黨祭立法路線圖 OpenAI、Anthropic遊說迎轉機
+- 2026-12-21 06:46 T2B｜Yahoo股市｜Anthropic新模型封殺預訓練研究 黃仁勳與馬斯克齊轟
+- 2026-12-21 06:20 T2B｜Yahoo股市｜5年→3年！OpenAI融資壓力加劇 債權人要求縮短晶片抵押貸款期限、加快本金回收
+- 2026-12-21 06:18 T2B｜Yahoo股市｜《美股》Anthropic、資安與PQC概念股飆 那指揚
+- 2026-12-21 00:11 T2B｜鉅亨網｜美股韓股週一價格預告：Anthropic盤前預計跌超3%，英偉達、美光均跌超1%，韓股基本持平
+- 2026-12-20 23:00 T2B｜鉅亨網｜「白毛股神」Serenity：Anthropic多頭或已進入倒計時，「馬」終究有壽命
+- 2026-12-20 22:05 T2B｜鉅亨網｜天橋資本創始人：OpenAI最新數學研究對比特幣不構成威脅，P-521存在NSA後門的說法不實
+- 2026-12-20 21:38 T2A｜中央社｜金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件
+- 2026-12-21 08:07 T4｜Investing.com 香港 - 股市報價& 財經新聞｜OpenAI遭貸款方收緊條件！要求自證“收入拐點“，否則只能靠出售算力履約 作者 智通財經
+- 2026-12-21 08:06 T4｜太報 TaiSounds｜醜聞後發聲！黃仁勳暗批Anthropic限制AI研究 馬斯克喊「說得對」
+- 2026-12-21 08:03 T4｜PANews｜OpenAI宣稱攻克BSD秩猜想，千禧年7大難題AI或已拿下5個
+- …另有 116 則（見 headlines.json）
 
