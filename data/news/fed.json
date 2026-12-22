@@ -1,11 +1,11 @@
 {
- "generated_at_taipei": "2026-12-21 21:00",
+ "generated_at_taipei": "2026-12-22 08:20",
  "days": 7,
  "feeds": [
   {
    "name": "Fed 新聞稿",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Fed 演講",
@@ -14,6 +14,14 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-22",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "type": "press",
+   "published_taipei": "2026-12-22 05:00",
+   "published_utc": "2026-12-21T21:00:00Z"
+  },
   {
    "date": "2026-12-19",
    "title": "Bowman, Opening Remarks",
