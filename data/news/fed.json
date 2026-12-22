@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-22 16:30",
+ "generated_at_taipei": "2026-12-22 21:00",
  "days": 7,
  "feeds": [
   {
@@ -10,7 +10,7 @@
   {
    "name": "Fed 演講",
    "ok": true,
-   "count": 3
+   "count": 2
   }
  ],
  "items": [
@@ -61,14 +61,6 @@
    "type": "speech",
    "published_taipei": "2026-12-16 22:00",
    "published_utc": "2026-12-16T14:00:00Z"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Bowman, Introductory Remarks",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-   "type": "speech",
-   "published_taipei": "2026-12-15 20:00",
-   "published_utc": "2026-12-15T12:00:00Z"
   }
  ]
 }
