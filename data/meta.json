@@ -860,36 +860,36 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-22 08:20",
-   "items": 1729,
+   "last": "2026-12-22 11:10",
+   "items": 1833,
    "by_tier": {
-    "2": 1313,
-    "4": 403,
+    "2": 1415,
+    "4": 405,
     "1": 12,
     "3": 1
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1026,
-   "url_total": 1029,
-   "time_suspect_detected": 59,
-   "time_fixed": 59,
-   "time_removed": 0
+   "url_ok": 1107,
+   "url_total": 1123,
+   "time_suspect_detected": 52,
+   "time_fixed": 51,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-22",
-   "checked_at_taipei": "2026-12-22 08:20",
+   "checked_at_taipei": "2026-12-22 11:10",
    "items": 7
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-22 05:56",
-   "items": 201,
+   "last": "2026-12-22 10:40",
+   "items": 220,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-22 08:20"
+   "checked_at_taipei": "2026-12-22 11:10"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -943,22 +943,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-22 08:20",
+   "last": "2026-12-22 11:10",
    "days_available": 30,
    "rising_topic": "export_controls",
    "rising_terms": [
+    "美材",
+    "誠美",
     "passes",
-    "條新",
-    "頭條",
     "東典",
-    "美材"
+    "條新"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-11-23",
-   "checked_at_taipei": "2026-12-22 08:20",
+   "checked_at_taipei": "2026-12-22 11:10",
    "items": 10
   }
  },
