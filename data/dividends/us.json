@@ -1,13 +1,9 @@
 {
- "generated_at_taipei": "2026-12-22 06:15",
+ "generated_at_taipei": "2026-12-24 06:15",
  "source": "Yahoo chart API events=div（range=5y）",
  "symbols": {
   "VOO": {
    "events": [
-    {
-     "ex_date": "2021-12-21",
-     "cash": 1.533
-    },
     {
      "ex_date": "2022-03-24",
      "cash": 1.374
@@ -83,13 +79,17 @@
     {
      "ex_date": "2026-09-28",
      "cash": 1.823
+    },
+    {
+     "ex_date": "2026-12-21",
+     "cash": 2.044
     }
    ],
-   "ttm_cash": 7.428,
+   "ttm_cash": 7.701,
    "ttm_count": 4,
    "last": {
-    "ex_date": "2026-09-28",
-    "cash": 1.823
+    "ex_date": "2026-12-21",
+    "cash": 2.044
    }
   },
   "GOOGL": {
