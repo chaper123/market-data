@@ -1,28 +1,28 @@
 {
- "fetched_at_taipei": "2026-12-25 06:15",
+ "fetched_at_taipei": "2026-12-26 06:15",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
    "kind": "etf",
-   "fwd_pe": 18.08,
+   "fwd_pe": 18.07,
    "peg": null,
-   "pe": 22.19,
+   "pe": 22.2,
    "price": 680.68,
    "price_date": "2026-12-24",
    "price_time": "Dec 24, 2026, 1:00 PM EST",
    "market_state": "closed",
    "source": "https://stockanalysis.com/etf/voo/",
-   "implied_eps": 30.6751,
+   "implied_eps": 30.6613,
    "week": {
     "ref_date": "2026-12-17",
     "ref_ratio": 21.5,
-    "eps_change_pct": -0.22
+    "eps_change_pct": -0.26
    }
   },
   "GOOGL": {
    "kind": "stock",
    "fwd_pe": 21.25,
-   "peg": 1.19,
+   "peg": 1.21,
    "pe": 15.32,
    "price": 292.91,
    "price_date": "2026-12-24",
