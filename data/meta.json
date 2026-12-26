@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-26T01:06:10Z",
- "generated_at_taipei": "2026-12-26 09:06",
+ "generated_at_utc": "2026-12-26T02:36:27Z",
+ "generated_at_taipei": "2026-12-26 10:36",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -797,7 +797,7 @@
    "last_close": 37988,
    "last_change": -299,
    "last_change_pct": -0.78,
-   "checked_at_taipei": "2026-12-26 09:06",
+   "checked_at_taipei": "2026-12-26 10:36",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
