@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-25T22:15:20Z",
- "generated_at_taipei": "2026-12-26 06:15",
+ "generated_at_utc": "2026-12-26T01:06:10Z",
+ "generated_at_taipei": "2026-12-26 09:06",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -262,10 +262,10 @@
   "fx/usdtwd_mid": {
    "status": "ok",
    "source": "Yahoo TWD=X 收盤（市場中間價，不是台銀即期賣出）",
-   "rows": 518,
+   "rows": 517,
    "first": "2024-12-25",
-   "last": "2026-12-25",
-   "last_rate": 32.983
+   "last": "2026-12-24",
+   "last_rate": 33.0537
   },
   "macro/SPX": {
    "status": "ok",
@@ -334,7 +334,7 @@
    "last_close": 106.05999755859375,
    "prev_close": 106.37000274658203,
    "name": "美元指數",
-   "cutoff": "2026-12-25",
+   "cutoff": "2026-12-24",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "2026-12-24 收盤 106.05999755859375 vs cnyes 106.064（差 -0.00%）",
    "cross_check_ok": true
@@ -348,7 +348,7 @@
    "last_close": 3646.699951171875,
    "prev_close": 3618.60009765625,
    "name": "COMEX 黃金期貨（近月）",
-   "cutoff": "2026-12-25",
+   "cutoff": "2026-12-24",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
@@ -361,7 +361,7 @@
    "last_close": 80.93000030517578,
    "prev_close": 81.29000091552734,
    "name": "WTI 原油期貨（近月）",
-   "cutoff": "2026-12-25",
+   "cutoff": "2026-12-24",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
@@ -797,7 +797,7 @@
    "last_close": 37988,
    "last_change": -299,
    "last_change_pct": -0.78,
-   "checked_at_taipei": "2026-12-26 06:15",
+   "checked_at_taipei": "2026-12-26 09:06",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
