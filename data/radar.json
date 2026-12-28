@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-28 08:58",
+ "tv_fetched_at_taipei": "2026-12-28 10:20",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -638,16 +638,16 @@
    "close": 13.05,
    "change_pct": 2.352941176470602,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "買進",
-    "all_value": -0.3090909090909091
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 29.5 > 25，空方主導）",
    "position": "站上 1/12 條（SMA10）；只站上短均線，屬反彈，不是翻多",
    "contradictions": [
-    "均線評分強力賣出、振盪評分買進 → 趨勢與動能方向相反"
+    "訊號一致"
    ],
    "support": [
     {
@@ -688,7 +688,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 215,
-   "rating_skipped": null
+   "rating_skipped": "收盤 12.91 ≠ 13.05（可能是盤中數字）"
   },
   "00981A": {
    "code": "00981A",
@@ -696,10 +696,10 @@
    "close": 19.5,
    "change_pct": 4.557640750670244,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "中立",
-    "all_value": -0.4454545454545455
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 29.1 > 25，空方主導）",
@@ -746,7 +746,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 388,
-   "rating_skipped": null
+   "rating_skipped": "收盤 19.27 ≠ 19.50（可能是盤中數字）"
   },
   "00411A": {
    "code": "00411A",
@@ -754,17 +754,15 @@
    "close": 9.81,
    "change_pct": 3.2631578947368567,
    "rating": {
-    "all": "買進",
-    "ma": "強力買進",
-    "osc": "中立",
-    "all_value": 0.4090909090909091
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "盤整格局，看區間上下緣，不看均線排列",
    "structure": "盤整（ADX 16.5 < 20）：均線排列參考性低，改看 Pivot 區間上下緣",
    "position": "8 條均線全數站上（樣本不足：EMA100、SMA100、EMA200、SMA200）",
    "contradictions": [
-    "綜合評分買進，但 ADX 16.5 < 20 → 沒有趨勢支撐，突破容易失敗",
-    "綜合評分買進，但 W%R -6.6 超買 → 短線過熱，追高風險高",
     "中長均線都在下方，唯獨 Hull(9) 9.88 在現價之上 → 最快的均線先轉弱，常是回檔第一個訊號",
     "現價已在月 R1 9.43 之上 4.0% → 本月上漲空間已走完不少"
    ],
@@ -803,7 +801,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 82,
-   "rating_skipped": null
+   "rating_skipped": "收盤 9.78 ≠ 9.81（可能是盤中數字）"
   },
   "0050": {
    "code": "0050",
@@ -811,16 +809,16 @@
    "close": 89.25,
    "change_pct": 2.52728317059161,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "買進",
-    "all_value": -0.3090909090909091
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "空方趨勢成立，不宜接刀",
    "structure": "有趨勢（ADX 27.1 > 25，空方主導）",
    "position": "站上 1/12 條（SMA10）；只站上短均線，屬反彈，不是翻多",
    "contradictions": [
-    "均線評分強力賣出、振盪評分買進 → 趨勢與動能方向相反"
+    "訊號一致"
    ],
    "support": [
     {
@@ -861,7 +859,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 475,
-   "rating_skipped": null
+   "rating_skipped": "收盤 88.35 ≠ 89.25（可能是盤中數字）"
   },
   "2330": {
    "code": "2330",
@@ -869,16 +867,16 @@
    "close": 2120.0,
    "change_pct": 2.6634382566586012,
    "rating": {
-    "all": "賣出",
-    "ma": "強力賣出",
-    "osc": "買進",
-    "all_value": -0.2424242424242424
+    "all": "無資料",
+    "ma": "無資料",
+    "osc": "無資料",
+    "all_value": null
    },
    "one_line": "趨勢不明，等方向確認",
    "structure": "趨勢不明（ADX 22.4，介於 20～25）",
    "position": "站上 2/12 條（EMA10、SMA10）；只站上短均線，屬反彈，不是翻多",
    "contradictions": [
-    "均線評分強力賣出、振盪評分買進 → 趨勢與動能方向相反"
+    "訊號一致"
    ],
    "support": [
     {
@@ -919,7 +917,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 480,
-   "rating_skipped": null
+   "rating_skipped": "收盤 2,100.00 ≠ 2,120.00（可能是盤中數字）"
   }
  }
 }
