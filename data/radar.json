@@ -1,6 +1,6 @@
 {
  "generated_from": "repo 日線（indicators.py）；綜合評分來自 TradingView",
- "tv_fetched_at_taipei": "2026-12-28 10:20",
+ "tv_fetched_at_taipei": "2026-12-28 11:44",
  "rules": {
   "trend_adx": 25,
   "range_adx": 20
@@ -688,7 +688,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 215,
-   "rating_skipped": "收盤 12.91 ≠ 13.05（可能是盤中數字）"
+   "rating_skipped": "收盤 12.97 ≠ 13.05（可能是盤中數字）"
   },
   "00981A": {
    "code": "00981A",
@@ -746,7 +746,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 388,
-   "rating_skipped": "收盤 19.27 ≠ 19.50（可能是盤中數字）"
+   "rating_skipped": "收盤 19.38 ≠ 19.50（可能是盤中數字）"
   },
   "00411A": {
    "code": "00411A",
@@ -859,7 +859,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 475,
-   "rating_skipped": "收盤 88.35 ≠ 89.25（可能是盤中數字）"
+   "rating_skipped": "收盤 88.70 ≠ 89.25（可能是盤中數字）"
   },
   "2330": {
    "code": "2330",
@@ -867,10 +867,10 @@
    "close": 2120.0,
    "change_pct": 2.6634382566586012,
    "rating": {
-    "all": "無資料",
-    "ma": "無資料",
-    "osc": "無資料",
-    "all_value": null
+    "all": "賣出",
+    "ma": "強力賣出",
+    "osc": "中立",
+    "all_value": -0.26666666666666666
    },
    "one_line": "趨勢不明，等方向確認",
    "structure": "趨勢不明（ADX 22.4，介於 20～25）",
@@ -917,7 +917,7 @@
    },
    "last_date": "2026-12-24",
    "rows": 480,
-   "rating_skipped": "收盤 2,100.00 ≠ 2,120.00（可能是盤中數字）"
+   "rating_skipped": null
   }
  }
 }
