@@ -887,16 +887,16 @@
   "longterm/tw_business_cycle": {
    "status": "ok",
    "source": "data.gov.tw 資料集 6099（國發會景氣指標及燈號 zip）＋國發會景氣指標查詢系統 JSON 核對",
-   "rows": 514,
+   "rows": 515,
    "first": "1984-01",
-   "last": "2026-10",
-   "last_score": 40,
+   "last": "2026-11",
+   "last_score": 39,
    "last_light": "紅",
-   "last_initial_score": 40,
-   "last_first_seen_taipei": "2026-11-28 03:09",
-   "last_release": "2026-11-26",
-   "next_release_est": "2026-12-30",
-   "zip_last": "2026-10",
+   "last_initial_score": 39,
+   "last_first_seen_taipei": "2026-12-29 04:17",
+   "last_release": "2026-12-28",
+   "next_release_est": "2027-02-01",
+   "zip_last": "2026-11",
    "api_last": null,
    "api_latest_date": null,
    "cross_check": "只有一個來源，未核對",
@@ -908,7 +908,7 @@
    "warnings": [
     "國發會查詢系統 JSON: https://index.ndc.gov.tw/n/zh_tw/data/eco -> HTTP 403"
    ],
-   "checked_at_taipei": "2026-12-28 00:36"
+   "checked_at_taipei": "2026-12-29 04:17"
   },
   "longterm/buffett_indicator": {
    "status": "ok",
