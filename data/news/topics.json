@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-28 08:20",
+ "generated_at_taipei": "2026-12-28 11:10",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-24",
@@ -7,25 +7,25 @@
   {
    "topic": "fed",
    "label": "Fed／利率",
-   "count_1d": 23,
-   "count_7d": 96,
-   "count_30d": 901,
-   "rise": 0.46,
+   "count_1d": 27,
+   "count_7d": 100,
+   "count_30d": 905,
+   "rise": 0.47,
    "sample_ids": [
     "d531088ef6edefd4",
-    "a31c7e62ed3f7320",
-    "3ad39889bc87e747",
-    "b21753e1ed17a9ac",
-    "dc4056aa341ebb9e"
+    "078799b4cd2c76e1",
+    "a5819aa49469be0d",
+    "284bdeb00abf077b",
+    "76990749cd0ae218"
    ]
   },
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 22,
-   "count_7d": 86,
-   "count_30d": 301,
-   "rise": 1.22,
+   "count_1d": 24,
+   "count_7d": 88,
+   "count_30d": 303,
+   "rise": 1.24,
    "sample_ids": [
     "fea311fd499dfce9",
     "4d37488896e5ebe9",
@@ -37,56 +37,57 @@
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 19,
-   "count_7d": 123,
-   "count_30d": 244,
-   "rise": 2.16,
+   "count_1d": 21,
+   "count_7d": 120,
+   "count_30d": 241,
+   "rise": 2.13,
    "sample_ids": [
+    "71a64a322bb1ba7a",
+    "2538bf51bd180644",
+    "6295c6ba2658e29b",
     "9dfa885d670fad8d",
-    "11d6154c4769ec80",
-    "6727ace33866fceb",
-    "05279a7334c04c4b",
-    "da411c03887cf606"
+    "11d6154c4769ec80"
    ]
   },
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 65,
-   "count_7d": 253,
-   "count_30d": 971,
-   "rise": 1.12,
+   "count_1d": 72,
+   "count_7d": 260,
+   "count_30d": 978,
+   "rise": 1.14,
    "sample_ids": [
-    "81921dc2b3fedb24",
-    "9dfa885d670fad8d",
-    "65afdf444df2bc5f",
-    "11d6154c4769ec80",
-    "6727ace33866fceb"
+    "b13d791f31dd005e",
+    "4f57230b60acf136",
+    "61debf05feb81d9d",
+    "ac76c917c27267e7",
+    "71a64a322bb1ba7a"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 36,
-   "count_7d": 165,
-   "count_30d": 782,
-   "rise": 0.9,
+   "count_1d": 51,
+   "count_7d": 178,
+   "count_30d": 795,
+   "rise": 0.96,
    "sample_ids": [
-    "65afdf444df2bc5f",
-    "d63ab049e2400139",
-    "049baab200ca47ce",
-    "1ff068966e52c56f",
-    "7ee833c6b6e7c50e"
+    "b13d791f31dd005e",
+    "786e7c39013ad918",
+    "61debf05feb81d9d",
+    "44b6c892488ef689",
+    "71a64a322bb1ba7a"
    ]
   },
   {
    "topic": "oil",
    "label": "油價",
-   "count_1d": 0,
-   "count_7d": 16,
-   "count_30d": 80,
-   "rise": 0.86,
+   "count_1d": 1,
+   "count_7d": 17,
+   "count_30d": 81,
+   "rise": 0.9,
    "sample_ids": [
+    "c0455fd725adb2f8",
     "dc4056aa341ebb9e",
     "4b82b3c34f087bab"
    ]
@@ -94,31 +95,30 @@
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 16,
-   "count_7d": 51,
-   "count_30d": 136,
-   "rise": 1.61,
+   "count_1d": 19,
+   "count_7d": 54,
+   "count_30d": 139,
+   "rise": 1.66,
    "sample_ids": [
-    "d027826dea79e7f0",
-    "83ffc30d291c8f29",
     "65afdf444df2bc5f",
+    "ea022769696c3995",
     "ebdd660ad148b877",
+    "5194cc6951bf90c3",
     "f26dc7e4a2beee24"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 3,
-   "count_7d": 29,
-   "count_30d": 163,
-   "rise": 0.76,
+   "count_1d": 2,
+   "count_7d": 28,
+   "count_30d": 162,
+   "rise": 0.74,
    "sample_ids": [
+    "86014788cbeb13c4",
     "4f95a9fe8d4a9424",
     "2d019ed1f0a1494f",
-    "70ca8e40693b7b50",
-    "d8726c5d9a0cc6d6",
-    "b326443b867ea888"
+    "70ca8e40693b7b50"
    ]
   },
   {
@@ -133,16 +133,16 @@
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 7,
-   "count_7d": 57,
-   "count_30d": 565,
-   "rise": 0.43,
+   "count_1d": 6,
+   "count_7d": 58,
+   "count_30d": 566,
+   "rise": 0.44,
    "sample_ids": [
+    "56171238b3a3c00a",
+    "91cbcf3a7600bca0",
     "0d546cdc035feee9",
     "520989104127f48f",
-    "d80ffba8eefba3d1",
-    "aad9ed1bfebc882e",
-    "a6cbe49db07e4d04"
+    "d80ffba8eefba3d1"
    ]
   },
   {
@@ -157,13 +157,13 @@
   {
    "topic": "merger",
    "label": "併購",
-   "count_1d": 0,
+   "count_1d": 1,
    "count_7d": 15,
    "count_30d": 255,
    "rise": 0.25,
    "sample_ids": [
-    "80cbb37c2d6aedf6",
-    "e9163339772098aa"
+    "732ee77506d21309",
+    "80cbb37c2d6aedf6"
    ]
   }
  ],
@@ -171,93 +171,132 @@
  "rising_terms": [
   {
    "term": "封關",
-   "count_1d": 23,
-   "count_30d": 31,
-   "score": 18.03,
+   "count_1d": 28,
+   "count_30d": 38,
+   "score": 20.82,
    "sample_ids": [
+    "8d3168c59cf1b198",
+    "ee512d2b84e921fc",
+    "a73502956dec697a",
     "0100581dbea8cf79",
-    "7b81c895b994b22f",
-    "d5f93514794f4798",
-    "88d34d56aaba5863",
-    "194912fc2ddcf884"
-   ]
-  },
-  {
-   "term": "inevitable",
-   "count_1d": 9,
-   "count_30d": 9,
-   "score": 9.0,
-   "sample_ids": [
-    "65afdf444df2bc5f",
-    "3fb7a3946095a9bb",
-    "80f18b9abe8e10eb",
-    "0e5c81094677cc88",
-    "2cd26e13300668f7"
-   ]
-  },
-  {
-   "term": "bill",
-   "count_1d": 27,
-   "count_30d": 86,
-   "score": 8.9,
-   "sample_ids": [
-    "2cf03ba6e62892b2",
-    "65afdf444df2bc5f",
-    "11d6154c4769ec80",
-    "ebdd660ad148b877",
-    "6727ace33866fceb"
-   ]
-  },
-  {
-   "term": "台股封",
-   "count_1d": 9,
-   "count_30d": 10,
-   "score": 8.7,
-   "sample_ids": [
-    "194912fc2ddcf884",
-    "bd086a6024cba88a",
-    "f89b48f275a5cd6c",
-    "2a8941a612d3bfd5",
-    "56f822f2db8e1ed1"
+    "9a63d603e5982d65"
    ]
   },
   {
    "term": "關倒",
-   "count_1d": 9,
-   "count_30d": 11,
-   "score": 8.42,
+   "count_1d": 17,
+   "count_30d": 20,
+   "score": 15.41,
    "sample_ids": [
+    "8d3168c59cf1b198",
+    "ee512d2b84e921fc",
+    "a73502956dec697a",
     "0100581dbea8cf79",
-    "7b81c895b994b22f",
-    "d5f93514794f4798",
-    "381d7e2da4b58345",
-    "f89b48f275a5cd6c"
+    "9a63d603e5982d65"
    ]
   },
   {
-   "term": "january",
-   "count_1d": 10,
-   "count_30d": 17,
-   "score": 8.06,
+   "term": "dangerous",
+   "count_1d": 14,
+   "count_30d": 14,
+   "score": 14.0,
    "sample_ids": [
-    "771ece08fb14d408",
-    "322378972bce39bc",
-    "632b02be97fbb73c",
-    "df8d3bd85de34e99",
-    "ed05bd84fa823811"
+    "078799b4cd2c76e1",
+    "44cc2fcdbc966bc2",
+    "f1a12dc0bb3ae162",
+    "6f546c85dc680dc1",
+    "f3d5b3afe45ff20d"
    ]
   },
   {
-   "term": "attack",
-   "count_1d": 9,
-   "count_30d": 13,
-   "score": 7.91,
+   "term": "law",
+   "count_1d": 14,
+   "count_30d": 14,
+   "score": 14.0,
    "sample_ids": [
-    "fdbb9deea8e51bb5",
-    "d63ab049e2400139",
-    "1a11816323234807",
-    "0e5c81094677cc88",
-    "2cd26e13300668f7"
+    "6295c6ba2658e29b",
+    "5ab4428f7e21fb14",
+    "2cf03ba6e62892b2",
+    "9dfa885d670fad8d",
+    "11d6154c4769ec80"
+   ]
+  },
+  {
+   "term": "倒數",
+   "count_1d": 17,
+   "count_30d": 25,
+   "score": 13.32,
+   "sample_ids": [
+    "8d3168c59cf1b198",
+    "ee512d2b84e921fc",
+    "a73502956dec697a",
+    "0100581dbea8cf79",
+    "9a63d603e5982d65"
+   ]
+  },
+  {
+   "term": "bill",
+   "count_1d": 32,
+   "count_30d": 85,
+   "score": 11.32,
+   "sample_ids": [
+    "e0827d5708f76f3a",
+    "65afdf444df2bc5f",
+    "6295c6ba2658e29b",
+    "5ab4428f7e21fb14",
+    "2cf03ba6e62892b2"
+   ]
+  },
+  {
+   "term": "enemy",
+   "count_1d": 11,
+   "count_30d": 11,
+   "score": 11.0,
+   "sample_ids": [
+    "078799b4cd2c76e1",
+    "44cc2fcdbc966bc2",
+    "f1a12dc0bb3ae162",
+    "f3d5b3afe45ff20d",
+    "1901a2fb328ba16b"
+   ]
+  },
+  {
+   "term": "become",
+   "count_1d": 11,
+   "count_30d": 15,
+   "score": 9.67,
+   "sample_ids": [
+    "6295c6ba2658e29b",
+    "5ab4428f7e21fb14",
+    "2cf03ba6e62892b2",
+    "9dfa885d670fad8d",
+    "11d6154c4769ec80"
+   ]
+  },
+  {
+   "term": "sign",
+   "count_1d": 16,
+   "count_30d": 39,
+   "score": 8.92,
+   "sample_ids": [
+    "6295c6ba2658e29b",
+    "5ab4428f7e21fb14",
+    "6727ace33866fceb",
+    "8a6195fd9fd51864",
+    "a7882aba671bdc89"
+   ]
+  },
+  {
+   "term": "won't",
+   "count_1d": 8,
+   "count_30d": 8,
+   "score": 8.0,
+   "sample_ids": [
+    "5ab4428f7e21fb14",
+    "6727ace33866fceb",
+    "8a6195fd9fd51864",
+    "8df46924f465638a",
+    "da8055c6afd0e211"
    ]
   },
   {
@@ -274,42 +313,29 @@
    ]
   },
   {
-   "term": "倒數",
+   "term": "台股封",
+   "count_1d": 8,
+   "count_30d": 10,
+   "score": 7.48,
+   "sample_ids": [
+    "ee512d2b84e921fc",
+    "09f5cedcb845885f",
+    "194912fc2ddcf884",
+    "194912fc2ddcf884",
+    "bd086a6024cba88a"
+   ]
+  },
+  {
+   "term": "january",
    "count_1d": 9,
-   "count_30d": 16,
-   "score": 7.25,
+   "count_30d": 15,
+   "score": 7.46,
    "sample_ids": [
-    "0100581dbea8cf79",
-    "7b81c895b994b22f",
-    "d5f93514794f4798",
-    "381d7e2da4b58345",
-    "f89b48f275a5cd6c"
-   ]
-  },
-  {
-   "term": "sign",
-   "count_1d": 13,
-   "count_30d": 37,
-   "score": 7.11,
-   "sample_ids": [
-    "6727ace33866fceb",
-    "8a6195fd9fd51864",
-    "d9e2e0e4cdffd421",
-    "da8055c6afd0e211",
-    "5f83e2337b23d46f"
-   ]
-  },
-  {
-   "term": "law",
-   "count_1d": 7,
-   "count_30d": 7,
-   "score": 7.0,
-   "sample_ids": [
-    "2cf03ba6e62892b2",
-    "9dfa885d670fad8d",
-    "11d6154c4769ec80",
-    "da8055c6afd0e211",
-    "c51d2ec1c6820945"
+    "c852bd6957874a62",
+    "32d08ba57d881232",
+    "900a5a2b0dcd0ae2",
+    "771ece08fb14d408",
+    "54443337db696711"
    ]
   },
   {
@@ -318,50 +344,24 @@
    "count_30d": 7,
    "score": 7.0,
    "sample_ids": [
-    "b6b44e57041623aa",
-    "320ede1db00e93b4",
-    "649b2211e2f5e5a9",
-    "576d5ced69f2307f",
-    "a049af2d40471563"
+    "ac583d5afa5b21fc",
+    "406767c570a7d8ed",
+    "a02573ea9e02491e",
+    "bf07c9b01b75eea5",
+    "b6b44e57041623aa"
    ]
   },
   {
-   "term": "抵制",
-   "count_1d": 8,
-   "count_30d": 15,
-   "score": 6.44,
+   "term": "市融",
+   "count_1d": 7,
+   "count_30d": 7,
+   "score": 7.0,
    "sample_ids": [
-    "6771e6535171e5d4",
-    "5c4b7d1c2e6e1f85",
-    "67262f02c9bc4a45",
-    "8500c0b1a2d5a4e9",
-    "f1e76cfa3e3bfe09"
-   ]
-  },
-  {
-   "term": "片管制",
-   "count_1d": 16,
-   "count_30d": 60,
-   "score": 6.36,
-   "sample_ids": [
-    "b5f18fd5a9206c34",
-    "679ab598e03b99c5",
-    "9ae78644b182ec8f",
-    "c22a073ff7e05922",
-    "00a6a836e58a06a5"
-   ]
-  },
-  {
-   "term": "晶片管",
-   "count_1d": 16,
-   "count_30d": 61,
-   "score": 6.27,
-   "sample_ids": [
-    "b5f18fd5a9206c34",
-    "679ab598e03b99c5",
-    "9ae78644b182ec8f",
-    "c22a073ff7e05922",
-    "00a6a836e58a06a5"
+    "7f53d39edf2c9d59",
+    "713f5d360245c668",
+    "db0efa271161a500",
+    "df29379c6ec89791",
+    "484ad8c9b70a0172"
    ]
   }
  ]
