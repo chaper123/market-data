@@ -854,35 +854,35 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-28 11:10",
-   "items": 1087,
+   "last": "2026-12-28 13:40",
+   "items": 1128,
    "by_tier": {
-    "2": 703,
-    "4": 383,
+    "4": 390,
+    "2": 737,
     "1": 1
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 491,
-   "url_total": 494,
-   "time_suspect_detected": 58,
-   "time_fixed": 53,
-   "time_removed": 5
+   "url_ok": 556,
+   "url_total": 560,
+   "time_suspect_detected": 52,
+   "time_fixed": 51,
+   "time_removed": 1
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-22",
-   "checked_at_taipei": "2026-12-28 11:10",
+   "checked_at_taipei": "2026-12-28 13:40",
    "items": 1
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-28 10:34",
-   "items": 114,
+   "last": "2026-12-28 13:20",
+   "items": 119,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-28 11:10"
+   "checked_at_taipei": "2026-12-28 13:40"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -936,22 +936,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-28 11:10",
+   "last": "2026-12-28 13:40",
    "days_available": 30,
    "rising_topic": "export_controls",
    "rising_terms": [
     "封關",
-    "關倒",
-    "dangerous",
     "law",
-    "倒數"
+    "become",
+    "singapore",
+    "charges"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2026-12-28 11:10",
+   "checked_at_taipei": "2026-12-28 13:40",
    "items": 10
   }
  },
