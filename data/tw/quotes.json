@@ -1,70 +1,70 @@
 {
- "fetched_at_taipei": "2026-12-26 15:48",
+ "fetched_at_taipei": "2026-12-28 08:58",
  "quotes": {
   "TWS:009816:STOCK": {
    "price": 13.05,
    "change": 0.3,
    "change_pct": 2.35,
-   "open": 12.96,
-   "high": 13.11,
-   "low": 12.91,
-   "prev_close": 12.75,
-   "volume_lots": 62790.608,
-   "time_taipei": "2026-12-24 13:30"
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 13.05,
+   "volume_lots": null,
+   "time_taipei": null
   },
   "TWS:00981A:STOCK": {
    "price": 19.5,
    "change": 0.85,
    "change_pct": 4.56,
-   "open": 19.11,
-   "high": 19.52,
-   "low": 18.97,
-   "prev_close": 18.65,
-   "volume_lots": 152582.951,
-   "time_taipei": "2026-12-24 13:30"
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 19.5,
+   "volume_lots": null,
+   "time_taipei": null
   },
   "TWS:00411A:STOCK": {
    "price": 9.81,
    "change": 0.31,
    "change_pct": 3.26,
-   "open": 9.72,
-   "high": 9.82,
-   "low": 9.71,
-   "prev_close": 9.5,
-   "volume_lots": 7317.0,
-   "time_taipei": "2026-12-24 13:30"
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 9.81,
+   "volume_lots": null,
+   "time_taipei": null
   },
   "TWS:0050:STOCK": {
    "price": 89.25,
    "change": 2.2,
    "change_pct": 2.53,
-   "open": 88.7,
-   "high": 89.7,
-   "low": 88.2,
-   "prev_close": 87.05,
-   "volume_lots": 75187.897,
-   "time_taipei": "2026-12-24 13:30"
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 89.25,
+   "volume_lots": null,
+   "time_taipei": null
   },
   "TWS:2330:STOCK": {
    "price": 2120.0,
    "change": 55.0,
    "change_pct": 2.66,
-   "open": 2100.0,
-   "high": 2140.0,
-   "low": 2095.0,
-   "prev_close": 2065.0,
-   "volume_lots": 14879.244,
-   "time_taipei": "2026-12-24 13:30"
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 2120.0,
+   "volume_lots": null,
+   "time_taipei": null
   },
   "TWS:TSE01:INDEX": {
    "price": 38040.02,
    "change": 768.89,
    "change_pct": 2.06,
-   "open": 37460.48,
-   "high": 38215.63,
-   "low": 37460.48,
-   "prev_close": 37271.13,
-   "volume_lots": 7991929.0,
+   "open": null,
+   "high": null,
+   "low": null,
+   "prev_close": 38040.02,
+   "volume_lots": null,
    "time_taipei": "2026-12-24 13:33"
   }
  }
