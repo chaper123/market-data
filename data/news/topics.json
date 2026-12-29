@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-29 13:40",
+ "generated_at_taipei": "2026-12-29 16:30",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-25",
@@ -8,9 +8,9 @@
    "topic": "fed",
    "label": "Fed／利率",
    "count_1d": 27,
-   "count_7d": 93,
-   "count_30d": 907,
-   "rise": 0.44,
+   "count_7d": 95,
+   "count_30d": 909,
+   "rise": 0.45,
    "sample_ids": [
     "4f5cffee053a28dd",
     "bbda4273b5fc0a84",
@@ -22,129 +22,132 @@
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 27,
-   "count_7d": 82,
-   "count_30d": 302,
-   "rise": 1.16,
+   "count_1d": 28,
+   "count_7d": 83,
+   "count_30d": 303,
+   "rise": 1.17,
    "sample_ids": [
+    "ccd81f3f278274bc",
     "dc67844d887d50ab",
     "784a3011ab9d71c5",
     "0d227f5b612a5f1b",
-    "045bc80c6f62924e",
-    "ae604bbb28581e16"
+    "045bc80c6f62924e"
    ]
   },
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 22,
-   "count_7d": 94,
-   "count_30d": 251,
-   "rise": 1.61,
+   "count_1d": 25,
+   "count_7d": 97,
+   "count_30d": 254,
+   "rise": 1.64,
    "sample_ids": [
     "90cd30d852d0cf35",
     "1933669b452a395f",
     "4d6a2952983e4f8e",
-    "fd3431a8a3f219e4",
-    "66c648f986605dde"
+    "9dfa885d670fad8d",
+    "fd3431a8a3f219e4"
    ]
   },
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 70,
-   "count_7d": 264,
-   "count_30d": 1007,
-   "rise": 1.12,
+   "count_1d": 78,
+   "count_7d": 275,
+   "count_30d": 1018,
+   "rise": 1.16,
    "sample_ids": [
+    "8e17e26a9d168589",
     "c40af2b43fc975b9",
-    "37fe4cfc6e162951",
-    "90cd30d852d0cf35",
-    "784a3011ab9d71c5",
-    "10ff38b989855094"
+    "c375ec933c41384c",
+    "a00f1ddc6d3745b0",
+    "0abb12cb0e0ede80"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 51,
-   "count_7d": 182,
-   "count_30d": 796,
-   "rise": 0.98,
+   "count_1d": 55,
+   "count_7d": 190,
+   "count_30d": 804,
+   "rise": 1.01,
    "sample_ids": [
     "c299df4ea3cd3f6b",
-    "f6d1885dfdc32f69",
-    "8fe57a1e55098d1f",
-    "64220ca016720b48",
-    "0c491d5738ec4e9d"
+    "30a8275f801c995e",
+    "1fb67669a328d4b4",
+    "a517ba0203a83fdd",
+    "f6d1885dfdc32f69"
    ]
   },
   {
    "topic": "oil",
    "label": "油價",
-   "count_1d": 7,
-   "count_7d": 21,
-   "count_30d": 87,
-   "rise": 1.03,
+   "count_1d": 9,
+   "count_7d": 23,
+   "count_30d": 89,
+   "rise": 1.11,
    "sample_ids": [
-    "49dd48df9a1c04f3",
-    "c8d31cd2d279cc18",
+    "388fa86f878829d6",
+    "12230673bacaf6e2",
     "1c135e015164c652",
-    "c255cfb0ab20dfbb",
-    "5c1da9efc9c84a86"
+    "38ad737660e1ff5a",
+    "b28b5bb7ee0fd857"
    ]
   },
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 40,
-   "count_7d": 81,
-   "count_30d": 167,
-   "rise": 2.08,
+   "count_1d": 45,
+   "count_7d": 87,
+   "count_30d": 173,
+   "rise": 2.16,
    "sample_ids": [
+    "22956715934b9154",
+    "a00f1ddc6d3745b0",
     "c8e2b140c61a374e",
-    "6cdae840e134fa4c",
-    "a56af38cb5be65aa",
-    "b9a5401e787ff62b",
-    "d7a267cea85be777"
+    "08e8b95d6e22ec28",
+    "2b4b292eaa87a917"
    ]
   },
   {
    "topic": "cpi",
    "label": "通膨",
-   "count_1d": 1,
-   "count_7d": 24,
-   "count_30d": 163,
-   "rise": 0.63,
+   "count_1d": 4,
+   "count_7d": 27,
+   "count_30d": 166,
+   "rise": 0.7,
    "sample_ids": [
+    "5c61b857a4cc9972",
+    "4f09d2e93f26605d",
     "e8bfb03a0c05250b",
     "86014788cbeb13c4",
-    "4f95a9fe8d4a9424",
-    "2d019ed1f0a1494f"
+    "4f95a9fe8d4a9424"
    ]
   },
   {
    "topic": "jobs",
    "label": "就業",
-   "count_1d": 0,
-   "count_7d": 2,
-   "count_30d": 24,
-   "rise": 0.36,
-   "sample_ids": []
+   "count_1d": 1,
+   "count_7d": 3,
+   "count_30d": 25,
+   "rise": 0.51,
+   "sample_ids": [
+    "c10310d856a67df7"
+   ]
   },
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 19,
-   "count_7d": 69,
-   "count_30d": 579,
-   "rise": 0.51,
+   "count_1d": 23,
+   "count_7d": 77,
+   "count_30d": 587,
+   "rise": 0.56,
    "sample_ids": [
+    "f7561f145559c06b",
+    "3725fb2fbae6cf52",
+    "d9f2aede713332b1",
     "81a00f28504ca0f0",
-    "e70a9421ac9ce955",
-    "10ff38b989855094",
-    "f8c01a3ac5a9be20",
-    "66085265e797a238"
+    "e70a9421ac9ce955"
    ]
   },
   {
@@ -159,7 +162,7 @@
   {
    "topic": "merger",
    "label": "併購",
-   "count_1d": 3,
+   "count_1d": 2,
    "count_7d": 15,
    "count_30d": 256,
    "rise": 0.25,
@@ -167,8 +170,8 @@
     "8dd5052de565186e",
     "732ee77506d21309",
     "80cbb37c2d6aedf6",
-    "93e1884e10338147",
-    "23fe824248fd548e"
+    "ff509126dc9b8e10",
+    "d271bac95c8ffb82"
    ]
   }
  ],
@@ -176,35 +179,35 @@
  "rising_terms": [
   {
    "term": "古巴",
-   "count_1d": 59,
-   "count_30d": 66,
-   "score": 47.53,
+   "count_1d": 62,
+   "count_30d": 74,
+   "score": 43.85,
    "sample_ids": [
-    "d8aaead3aaabf8e2",
-    "6cdae840e134fa4c",
-    "5c44d846924497fa",
-    "873d8868bcd4b059",
-    "b9a5401e787ff62b"
+    "9e4312da0726004f",
+    "38ad737660e1ff5a",
+    "20c78a8a9a2bdec2",
+    "a00f1ddc6d3745b0",
+    "08e8b95d6e22ec28"
    ]
   },
   {
    "term": "cuba",
-   "count_1d": 35,
-   "count_30d": 35,
-   "score": 35.0,
+   "count_1d": 37,
+   "count_30d": 37,
+   "score": 37.0,
    "sample_ids": [
-    "97d895bcb72a1aaf",
-    "369490abaa10ea71",
     "c40af2b43fc975b9",
-    "37656bffe8029e94",
-    "e88a26492cb952b5"
+    "2d11e964d57ce670",
+    "9ab67285421ff1e2",
+    "97d895bcb72a1aaf",
+    "369490abaa10ea71"
    ]
   },
   {
    "term": "哈瓦",
    "count_1d": 19,
-   "count_30d": 19,
-   "score": 19.0,
+   "count_30d": 20,
+   "score": 18.37,
    "sample_ids": [
     "a9ce0ecf0915e38f",
     "47acdb4af5ee4a5d",
@@ -216,8 +219,8 @@
   {
    "term": "瓦那",
    "count_1d": 19,
-   "count_30d": 19,
-   "score": 19.0,
+   "count_30d": 20,
+   "score": 18.37,
    "sample_ids": [
     "a9ce0ecf0915e38f",
     "47acdb4af5ee4a5d",
@@ -228,67 +231,93 @@
   },
   {
    "term": "擊古",
-   "count_1d": 17,
-   "count_30d": 17,
-   "score": 17.0,
+   "count_1d": 18,
+   "count_30d": 19,
+   "score": 17.4,
    "sample_ids": [
+    "f204297252db3d3f",
+    "7139a011658324ab",
     "93a423a5babedccc",
     "6d4a162e90271efb",
-    "bf3a1f00f9144411",
-    "6f49fbcef8253a06",
-    "0c941b386536002d"
+    "bf3a1f00f9144411"
    ]
   },
   {
    "term": "空襲",
-   "count_1d": 14,
-   "count_30d": 15,
-   "score": 13.53,
+   "count_1d": 15,
+   "count_30d": 16,
+   "score": 14.5,
    "sample_ids": [
+    "08e8b95d6e22ec28",
     "6cdae840e134fa4c",
     "b9a5401e787ff62b",
     "6eb1749ca43cbe1b",
-    "e1c6d778c1cddfa8",
-    "8cb8ee9184c69c0f"
+    "e1c6d778c1cddfa8"
+   ]
+  },
+  {
+   "term": "進製",
+   "count_1d": 14,
+   "count_30d": 24,
+   "score": 10.41,
+   "sample_ids": [
+    "1db4ca41c9e0c2df",
+    "bb11c27c82d6b5ea",
+    "178caae1d396aa7a",
+    "3ee819964643e676",
+    "812b82c7cc7fc5bf"
    ]
   },
   {
    "term": "打擊",
-   "count_1d": 12,
+   "count_1d": 11,
    "count_30d": 13,
-   "score": 11.6,
+   "score": 10.29,
    "sample_ids": [
+    "7139a011658324ab",
     "bf3a1f00f9144411",
     "b2ef53b9b0a4ebc5",
     "79026ff62dfde4c0",
-    "2609b73e2206c071",
-    "5dfa73bcc939d272"
+    "2609b73e2206c071"
    ]
   },
   {
-   "term": "倒數",
-   "count_1d": 18,
-   "count_30d": 38,
-   "score": 10.65,
+   "term": "美軍",
+   "count_1d": 12,
+   "count_30d": 17,
+   "score": 10.24,
    "sample_ids": [
-    "d199f8ced912c3f3",
-    "90a879424d94ddf1",
-    "a49aeb02f4c2519b",
-    "8927d90d454247ef",
-    "938f547a33c06ccb"
+    "20c78a8a9a2bdec2",
+    "7139a011658324ab",
+    "d8aaead3aaabf8e2",
+    "6eb1749ca43cbe1b",
+    "a49aeb02f4c2519b"
    ]
   },
   {
-   "term": "desktop",
+   "term": "strikes",
    "count_1d": 10,
    "count_30d": 10,
    "score": 10.0,
    "sample_ids": [
-    "71e3d41e20bd7736",
-    "708b5f1be60aec05",
-    "5168b7f24b2a8666",
-    "376ad25c49bd9be4",
-    "f8e228908751709c"
+    "2d11e964d57ce670",
+    "983c984b8ba10026",
+    "17f3f7bc71508b9e",
+    "e88a26492cb952b5",
+    "e31a031c2d98073a"
+   ]
+  },
+  {
+   "term": "漲價",
+   "count_1d": 10,
+   "count_30d": 10,
+   "score": 10.0,
+   "sample_ids": [
+    "ff650a82d0406d63",
+    "5898dad88ac91ee0",
+    "2d68eee4d1bcd3ac",
+    "1db4ca41c9e0c2df",
+    "178caae1d396aa7a"
    ]
   },
   {
@@ -297,76 +326,50 @@
    "count_30d": 10,
    "score": 10.0,
    "sample_ids": [
+    "08e8b95d6e22ec28",
     "6cdae840e134fa4c",
     "b9a5401e787ff62b",
     "e35d8f377c2cd69c",
-    "6eb1749ca43cbe1b",
-    "511af2dab7abedc2"
+    "6eb1749ca43cbe1b"
+   ]
+  },
+  {
+   "term": "倒數",
+   "count_1d": 15,
+   "count_30d": 37,
+   "score": 8.53,
+   "sample_ids": [
+    "509f9b66b6d1d7f5",
+    "f07bf56a3a72da8b",
+    "d199f8ced912c3f3",
+    "90a879424d94ddf1",
+    "a49aeb02f4c2519b"
    ]
   },
   {
    "term": "封關",
-   "count_1d": 21,
-   "count_30d": 55,
-   "score": 9.67,
+   "count_1d": 19,
+   "count_30d": 56,
+   "score": 8.35,
    "sample_ids": [
-    "d199f8ced912c3f3",
-    "90a879424d94ddf1",
-    "a49aeb02f4c2519b",
-    "8927d90d454247ef",
-    "6670a73c5521032c"
+    "6b1ad060ec47f4b8",
+    "585a2e9fea4c2638",
+    "c83844a4ddb07ee7",
+    "8100bb7eb650b2ed",
+    "509f9b66b6d1d7f5"
    ]
   },
   {
-   "term": "進製",
-   "count_1d": 13,
-   "count_30d": 23,
-   "score": 9.67,
+   "term": "攻擊",
+   "count_1d": 16,
+   "count_30d": 43,
+   "score": 8.29,
    "sample_ids": [
-    "bb11c27c82d6b5ea",
-    "178caae1d396aa7a",
-    "3ee819964643e676",
-    "812b82c7cc7fc5bf",
-    "3c49fcf915d56faf"
-   ]
-  },
-  {
-   "term": "美軍",
-   "count_1d": 11,
-   "count_30d": 16,
-   "score": 9.38,
-   "sample_ids": [
-    "d8aaead3aaabf8e2",
-    "6eb1749ca43cbe1b",
-    "a49aeb02f4c2519b",
+    "f204297252db3d3f",
+    "93a423a5babedccc",
     "6d4a162e90271efb",
-    "034a5177acd71229"
-   ]
-  },
-  {
-   "term": "strike",
-   "count_1d": 9,
-   "count_30d": 9,
-   "score": 9.0,
-   "sample_ids": [
-    "990936530d31ebf2",
-    "6d38c47129ffc13a",
-    "599e7e083472646e",
-    "69ac67ff6763d086",
-    "a76df40ecdf6d11d"
-   ]
-  },
-  {
-   "term": "關倒",
-   "count_1d": 13,
-   "count_30d": 28,
-   "score": 8.57,
-   "sample_ids": [
-    "d199f8ced912c3f3",
-    "90a879424d94ddf1",
-    "a49aeb02f4c2519b",
-    "8927d90d454247ef",
-    "f8f9d66f8c55e143"
+    "cbc761848639af24",
+    "04142e41d32bf175"
    ]
   }
  ]
