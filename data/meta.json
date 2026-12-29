@@ -858,37 +858,37 @@
    "source": "統一投信 ezmoney"
   },
   "news/headlines": {
-   "status": "partial",
+   "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-29 16:30",
-   "items": 1712,
+   "last": "2026-12-29 21:01",
+   "items": 1810,
    "by_tier": {
-    "2": 1314,
-    "4": 397,
+    "4": 403,
+    "2": 1406,
     "1": 1
    },
-   "feeds_ok": "49/50",
-   "errors": 1,
-   "url_ok": 1028,
-   "url_total": 1028,
-   "time_suspect_detected": 19,
-   "time_fixed": 19,
+   "feeds_ok": "50/50",
+   "errors": 0,
+   "url_ok": 1085,
+   "url_total": 1085,
+   "time_suspect_detected": 11,
+   "time_fixed": 11,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": null,
-   "checked_at_taipei": "2026-12-29 16:30",
+   "checked_at_taipei": "2026-12-29 21:01",
    "items": 0
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-29 15:44",
-   "items": 272,
+   "last": "2026-12-29 20:40",
+   "items": 309,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-29 16:30"
+   "checked_at_taipei": "2026-12-29 21:01"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -942,22 +942,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-29 16:30",
+   "last": "2026-12-29 21:01",
    "days_available": 30,
    "rising_topic": "war",
    "rising_terms": [
-    "古巴",
     "cuba",
-    "哈瓦",
-    "瓦那",
-    "擊古"
+    "古巴",
+    "空襲",
+    "襲古",
+    "美軍"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2026-12-29 16:30",
+   "checked_at_taipei": "2026-12-29 21:01",
    "items": 10
   }
  },
@@ -965,7 +965,7 @@
  "us_cutoff_ny": "2026-12-28",
  "tw_cutoff_taipei": "2026-12-28",
  "summary": {
-  "ok": 66,
+  "ok": 67,
   "stale": 1,
   "fail": 0
  },
