@@ -1,54 +1,54 @@
 {
- "fetched_at_taipei": "2026-12-30 06:15",
- "time_utc": "2026-12-29T21:56:07+00:00",
- "score": 49.17,
- "rating": "neutral",
- "previous_close": 52.29,
- "previous_1_week": 48.89,
- "previous_1_month": 29.46,
- "previous_1_year": 47.89,
+ "fetched_at_taipei": "2026-12-31 06:15",
+ "time_utc": "2026-12-30T21:59:19+00:00",
+ "score": 44.43,
+ "rating": "fear",
+ "previous_close": 49.17,
+ "previous_1_week": 51.74,
+ "previous_1_month": 30.03,
+ "previous_1_year": 46.11,
  "components": {
   "market_momentum_sp500": {
-   "score": 17.6,
+   "score": 15,
    "rating": "extreme fear",
-   "time_utc": "2026-12-29T21:36:57Z",
-   "value": 7393.4
+   "time_utc": "2026-12-30T21:31:57Z",
+   "value": 7331.44
   },
   "stock_price_strength": {
-   "score": 52.2,
+   "score": 51.2,
    "rating": "neutral",
-   "time_utc": "2026-12-29T21:56:07Z",
-   "value": -5.04613032495962
+   "time_utc": "2026-12-30T21:59:19Z",
+   "value": -5.1636590405328695
   },
   "stock_price_breadth": {
-   "score": 73.6,
+   "score": 74,
    "rating": "greed",
-   "time_utc": "2026-12-29T21:56:07Z",
-   "value": 739.24714135374
+   "time_utc": "2026-12-30T21:59:19Z",
+   "value": 740.930024798421
   },
   "put_call_options": {
-   "score": 83.6,
-   "rating": "extreme greed",
-   "time_utc": "2026-12-29T21:25:01Z",
-   "value": 0.725067773054534
+   "score": 67.4,
+   "rating": "greed",
+   "time_utc": "2026-12-30T21:41:59Z",
+   "value": 0.750626491268036
   },
   "market_volatility_vix": {
    "score": 50,
    "rating": "neutral",
-   "time_utc": "2026-12-29T21:15:01Z",
-   "value": 15.55
+   "time_utc": "2026-12-30T21:15:01Z",
+   "value": 16.82
   },
   "junk_bond_demand": {
-   "score": 16.6,
+   "score": 13.2,
    "rating": "extreme fear",
-   "time_utc": "2026-12-29T21:10:00Z",
-   "value": 1.26975907602933
+   "time_utc": "2026-12-30T21:10:00Z",
+   "value": 1.28082037068218
   },
   "safe_haven_demand": {
-   "score": 50.6,
-   "rating": "neutral",
-   "time_utc": "2026-12-29T20:59:56Z",
-   "value": -0.48763307194502103
+   "score": 40.2,
+   "rating": "fear",
+   "time_utc": "2026-12-30T20:59:59Z",
+   "value": -1.4902733478391499
   }
  },
  "source": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata"
