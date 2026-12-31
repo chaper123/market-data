@@ -860,35 +860,35 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-31 13:40",
-   "items": 2382,
+   "last": "2026-12-31 16:30",
+   "items": 2381,
    "by_tier": {
-    "4": 405,
-    "2": 1973,
-    "1": 4
+    "4": 398,
+    "2": 1980,
+    "1": 3
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 1021,
-   "url_total": 1030,
-   "time_suspect_detected": 34,
-   "time_fixed": 28,
-   "time_removed": 6
+   "url_ok": 1091,
+   "url_total": 1091,
+   "time_suspect_detected": 16,
+   "time_fixed": 12,
+   "time_removed": 4
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-31",
-   "checked_at_taipei": "2026-12-31 13:40",
+   "checked_at_taipei": "2026-12-31 16:30",
    "items": 2
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-31 12:50",
-   "items": 428,
+   "last": "2026-12-31 16:03",
+   "items": 422,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-31 13:40"
+   "checked_at_taipei": "2026-12-31 16:30"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -942,22 +942,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-31 13:40",
+   "last": "2026-12-31 16:30",
    "days_available": 30,
    "rising_topic": "war",
    "rising_terms": [
-    "grok",
     "封關日",
-    "minutes",
+    "封關",
+    "grok",
     "copper",
-    "封關"
+    "全年"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2026-12-31 13:40",
+   "checked_at_taipei": "2026-12-31 16:30",
    "items": 10
   }
  },
