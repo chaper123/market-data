@@ -858,37 +858,37 @@
    "source": "統一投信 ezmoney"
   },
   "news/headlines": {
-   "status": "partial",
+   "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2026-12-31 08:20",
-   "items": 2377,
+   "last": "2026-12-31 11:10",
+   "items": 2371,
    "by_tier": {
-    "2": 1974,
-    "4": 399,
+    "4": 402,
+    "2": 1965,
     "1": 4
    },
-   "feeds_ok": "49/50",
-   "errors": 1,
-   "url_ok": 1001,
-   "url_total": 1001,
-   "time_suspect_detected": 37,
-   "time_fixed": 32,
-   "time_removed": 5
+   "feeds_ok": "50/50",
+   "errors": 0,
+   "url_ok": 1013,
+   "url_total": 1013,
+   "time_suspect_detected": 35,
+   "time_fixed": 28,
+   "time_removed": 7
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-31",
-   "checked_at_taipei": "2026-12-31 08:20",
+   "checked_at_taipei": "2026-12-31 11:10",
    "items": 2
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2026-12-31 06:17",
-   "items": 428,
+   "last": "2026-12-31 10:47",
+   "items": 424,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2026-12-31 08:20"
+   "checked_at_taipei": "2026-12-31 11:10"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -942,22 +942,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2026-12-31 08:20",
+   "last": "2026-12-31 11:10",
    "days_available": 30,
    "rising_topic": "war",
    "rising_terms": [
-    "minutes",
     "grok",
-    "cuba",
-    "train",
-    "尾盤"
+    "封關日",
+    "minutes",
+    "封關",
+    "train"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2026-12-31 08:20",
+   "checked_at_taipei": "2026-12-31 11:10",
    "items": 10
   }
  },
@@ -965,7 +965,7 @@
  "us_cutoff_ny": "2026-12-30",
  "tw_cutoff_taipei": "2026-12-30",
  "summary": {
-  "ok": 66,
+  "ok": 67,
   "stale": 1,
   "fail": 0
  },
