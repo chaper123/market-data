@@ -1,10 +1,10 @@
 {
- "fetched_at_taipei": "2027-01-01 20:44",
+ "fetched_at_taipei": "2027-01-02 06:15",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
    "kind": "etf",
-   "fwd_pe": 17.57,
+   "fwd_pe": 17.56,
    "peg": null,
    "pe": 21.61,
    "price": 665.01,

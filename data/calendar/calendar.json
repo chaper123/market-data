@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2027-01-01 20:44",
+ "generated_at_taipei": "2027-01-02 06:15",
  "tw_market": {
   "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "entries": [
@@ -432,7 +432,7 @@
  ],
  "earnings": {
   "source": "Yahoo quoteSummary（經 data/valuation/us.json）",
-  "fetched_at_taipei": "2027-01-01 20:44",
+  "fetched_at_taipei": "2027-01-02 06:15",
   "symbols": {
    "GOOGL": {
     "dates": [
@@ -479,7 +479,7 @@
   "name": "中央銀行理監事聯席會議",
   "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
   "source_title": "116年中央銀行理監事聯席會議預定日期",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "dates": [
    "2027-03-18",
    "2027-06-17",
