@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2027-01-01 06:15",
+ "generated_at_taipei": "2027-01-01 18:21",
  "tw_market": {
   "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "entries": [
@@ -432,7 +432,7 @@
  ],
  "earnings": {
   "source": "Yahoo quoteSummary（經 data/valuation/us.json）",
-  "fetched_at_taipei": "2027-01-01 06:15",
+  "fetched_at_taipei": "2027-01-01 18:21",
   "symbols": {
    "GOOGL": {
     "dates": [
@@ -477,19 +477,43 @@
  },
  "cbc": {
   "name": "中央銀行理監事聯席會議",
-  "url": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
-  "source_title": "115年中央銀行理監事聯席會議預定日期（中央銀行新聞稿 (114)新聞發布第213號，114年12月18日發布）",
-  "checked": "2026-12-11",
-  "dates": [],
-  "next": null,
+  "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+  "source_title": "116年中央銀行理監事聯席會議預定日期",
+  "checked": "2027-01-01",
+  "dates": [
+   "2027-03-18",
+   "2027-06-17",
+   "2027-09-23",
+   "2027-12-16"
+  ],
+  "next": "2027-03-18",
   "year_dates": {
    "2026": [
     "2026-03-19",
     "2026-06-18",
     "2026-09-17",
     "2026-12-17"
+   ],
+   "2027": [
+    "2027-03-18",
+    "2027-06-17",
+    "2027-09-23",
+    "2027-12-16"
    ]
   },
-  "note": "手動維護（config.json 的 cbc）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期"
+  "sources": {
+   "2026": {
+    "url": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
+    "title": "115年中央銀行理監事聯席會議預定日期",
+    "published": "2025-12-18"
+   },
+   "2027": {
+    "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+    "title": "116年中央銀行理監事聯席會議預定日期",
+    "published": "2026-12-17"
+   }
+  },
+  "attribution": "資料出處：中央銀行（新聞稿）；政府資料開放授權條款－第 1 版",
+  "note": "自動取得（央行新聞稿 RSS）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期；config.json 的 cbc 是手動寫的備援"
  }
 }

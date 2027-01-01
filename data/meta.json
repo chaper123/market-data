@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-31T22:15:30Z",
- "generated_at_taipei": "2027-01-01 06:15",
+ "generated_at_utc": "2027-01-01T10:21:24Z",
+ "generated_at_taipei": "2027-01-01 18:21",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -262,10 +262,10 @@
   "fx/usdtwd_mid": {
    "status": "ok",
    "source": "Yahoo TWD=X 收盤（市場中間價，不是台銀即期賣出）",
-   "rows": 517,
-   "first": "2024-12-31",
+   "rows": 516,
+   "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_rate": 33.117
+   "last_rate": 33.0668
   },
   "macro/SPX": {
    "status": "ok",
@@ -285,10 +285,10 @@
    "rows": 501,
    "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_close": 24493.16796875,
+   "last_close": 24493.169921875,
    "prev_close": 24729.8203125,
    "name": "Nasdaq 綜合指數",
-   "cross_check": "2026-12-31 收盤 24493.16796875 vs cnyes 24493.168（差 -0.00%）",
+   "cross_check": "2026-12-31 收盤 24493.169921875 vs cnyes 24493.168（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/SOX": {
@@ -297,17 +297,17 @@
    "rows": 501,
    "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_close": 9339.9208984375,
+   "last_close": 9339.919921875,
    "prev_close": 9491.349609375,
    "name": "費城半導體指數",
-   "cross_check": "2026-12-31 收盤 9339.9208984375 vs cnyes 9339.921（差 -0.00%）",
+   "cross_check": "2026-12-31 收盤 9339.919921875 vs cnyes 9339.921（差 -0.00%）",
    "cross_check_ok": true
   },
   "macro/VIX": {
    "status": "ok",
    "source": "yahoo ^VIX",
-   "rows": 505,
-   "first": "2024-12-31",
+   "rows": 504,
+   "first": "2025-01-02",
    "last": "2026-12-31",
    "last_close": 17.690000534057617,
    "prev_close": 16.81999969482422,
@@ -328,24 +328,24 @@
   "macro/DXY": {
    "status": "ok",
    "source": "yahoo DX-Y.NYB",
-   "rows": 504,
-   "first": "2024-12-31",
+   "rows": 503,
+   "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_close": 107.46199798583984,
+   "last_close": 107.44000244140625,
    "prev_close": 107.0,
    "name": "美元指數",
    "cutoff": "2026-12-31",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
-   "cross_check": "2026-12-31 收盤 107.46199798583984 vs cnyes 107.462（差 -0.00%）",
+   "cross_check": "2026-12-31 收盤 107.44000244140625 vs cnyes 107.44（差 +0.00%）",
    "cross_check_ok": true
   },
   "macro/GOLD": {
    "status": "ok",
    "source": "yahoo GC=F",
-   "rows": 504,
-   "first": "2024-12-31",
+   "rows": 503,
+   "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_close": 3588.89990234375,
+   "last_close": 3596.699951171875,
    "prev_close": 3533.60009765625,
    "name": "COMEX 黃金期貨（近月）",
    "cutoff": "2026-12-31",
@@ -355,10 +355,10 @@
   "macro/WTI": {
    "status": "ok",
    "source": "yahoo CL=F",
-   "rows": 504,
-   "first": "2024-12-31",
+   "rows": 503,
+   "first": "2025-01-02",
    "last": "2026-12-31",
-   "last_close": 80.63999938964844,
+   "last_close": 80.87000274658203,
    "prev_close": 76.36000061035156,
    "name": "WTI 原油期貨（近月）",
    "cutoff": "2026-12-31",
@@ -399,10 +399,10 @@
    "rows": 316,
    "first": "2025-10-15",
    "last": "2026-12-31",
-   "last_score": 40.77,
-   "score_now": 40.77,
+   "last_score": 40.69,
+   "score_now": 40.69,
    "rating_now": "fear",
-   "time_utc": "2026-12-31T21:57:12+00:00",
+   "time_utc": "2027-01-01T01:00:00+00:00",
    "components": 7,
    "cross_check": "無第二來源，未核對"
   },
@@ -415,7 +415,7 @@
    "last_rate": 33.14,
    "last_spot_buy": 33.04,
    "last_cash_sell": 33.36,
-   "cross_check": "2026-12-31 即期賣出 33.14 vs Yahoo 中間價 33.117（差 +0.023 元，正常 -0.3～+0.4）",
+   "cross_check": "2026-12-31 即期賣出 33.14 vs Yahoo 中間價 33.0668（差 +0.073 元，正常 -0.3～+0.4）",
    "cross_check_ok": true
   },
   "valuation/earnings": {
@@ -463,7 +463,7 @@
    "last": "2026-12-31",
    "price": 134.85,
    "fwd_pe": 9.34,
-   "peg": 0.21,
+   "peg": 0.2,
    "pe": 14.49,
    "cross_check": "2026-12-31 頁面股價 134.85 vs repo 收盤 134.85（差 +0.00%）",
    "cross_check_ok": true,
@@ -476,8 +476,8 @@
    "last": "2026-12-31",
    "price": 389.99,
    "fwd_pe": 183.1,
-   "peg": 5.29,
-   "pe": 428.48,
+   "peg": 5.32,
+   "pe": 428.47,
    "cross_check": "2026-12-31 頁面股價 389.99 vs repo 收盤 389.99（差 +0.00%）",
    "cross_check_ok": true,
    "week_check": "隱含 EPS 較 2026-12-24 -0.5%（超過 ±20% 要人工確認）",
@@ -489,7 +489,7 @@
    "last": "2026-12-31",
    "price": 152.34,
    "fwd_pe": 49.15,
-   "peg": 1.08,
+   "peg": 1.09,
    "pe": null,
    "cross_check": "2026-12-31 頁面股價 152.34 vs repo 收盤 152.34（差 +0.00%）",
    "cross_check_ok": true,
@@ -502,7 +502,7 @@
    "last": "2026-12-31",
    "price": 337.33,
    "fwd_pe": 35.83,
-   "peg": 4.09,
+   "peg": 4.05,
    "pe": 37.56,
    "cross_check": "2026-12-31 頁面股價 337.33 vs repo 收盤 337.33（差 +0.00%）",
    "cross_check_ok": true,
@@ -535,17 +535,19 @@
    "cross_check": "官方單一來源，未核對"
   },
   "calendar/cbc": {
-   "status": "stale",
-   "source": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html",
-   "rows": 4,
+   "status": "ok",
+   "source": "https://www.cbc.gov.tw/tw/rss-302-1.xml",
+   "rows": 8,
    "years": [
-    "2026"
+    "2026",
+    "2027"
    ],
-   "last": "2026-12-17",
-   "next": null,
-   "checked": "2026-12-11",
-   "cross_check": "官方單一來源（新聞稿原文），手動維護",
-   "error": "已經沒有今天以後的預定日期，請依央行公布補進 config.json 的 cbc.year_dates"
+   "last": "2027-12-16",
+   "next": "2027-03-18",
+   "checked": "2027-01-01",
+   "cross_check": "官方單一來源（央行新聞稿 RSS）；config.json 的 cbc 為備援",
+   "auto_check_ok": true,
+   "auto_check": "RSS 裡有 2 個年度的預定日期公告：2026、2027"
   },
   "chips/tw_market_insti": {
    "status": "ok",
@@ -553,9 +555,7 @@
    "rows": 58,
    "first": "2026-10-07",
    "last": "2026-12-31",
-   "added": [
-    "2026-12-31"
-   ],
+   "added": [],
    "latest_foreign": -21471246986,
    "latest_total": -19935232501,
    "cross_check": "合計＝分項加總",
@@ -567,9 +567,7 @@
    "rows": 58,
    "first": "2026-10-07",
    "last": "2026-12-31",
-   "added": [
-    "2026-12-31"
-   ],
+   "added": [],
    "latest_margin_amount_k": 421880970,
    "cross_check": "單一來源，未核對"
   },
@@ -579,9 +577,7 @@
    "rows": 290,
    "first": "2026-10-07",
    "last": "2026-12-31",
-   "added": [
-    "2026-12-31"
-   ],
+   "added": [],
    "latest_total": {
     "00411A": 1579567,
     "0050": 2343172,
@@ -725,7 +721,7 @@
    "codes": [
     "2330"
    ],
-   "changed": 1,
+   "changed": 0,
    "cross_check": "單一來源，未核對"
   },
   "chips/tw_holders": {
@@ -737,7 +733,7 @@
    "codes": [
     "2330"
    ],
-   "changed": 17,
+   "changed": 0,
    "cross_check": "分級加總＝合計、占比 100%",
    "cross_check_ok": true
   },
@@ -804,10 +800,17 @@
    "last_close": 38366,
    "last_change": -509,
    "last_change_pct": -1.31,
-   "checked_at_taipei": "2027-01-01 06:15",
+   "checked_at_taipei": "2027-01-01 18:21",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
+  },
+  "news/nsf": {
+   "status": "ok",
+   "source": "財政部 國家金融安定基金訊息",
+   "last": "2026-12-23",
+   "checked_at_taipei": "2027-01-01 18:21",
+   "items": 10
   },
   "tw/nav": {
    "status": "disabled",
@@ -953,21 +956,14 @@
     "copper",
     "ends"
    ]
-  },
-  "news/nsf": {
-   "status": "ok",
-   "source": "財政部 國家金融安定基金訊息",
-   "last": "2026-12-23",
-   "checked_at_taipei": "2027-01-01 16:30",
-   "items": 10
   }
  },
  "errors": [],
  "us_cutoff_ny": "2026-12-31",
- "tw_cutoff_taipei": "2026-12-31",
+ "tw_cutoff_taipei": "2027-01-01",
  "summary": {
-  "ok": 67,
-  "stale": 1,
+  "ok": 68,
+  "stale": 0,
   "fail": 0
  },
  "cross_check_conflicts": []

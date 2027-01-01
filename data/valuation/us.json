@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2027-01-01 06:15",
+ "fetched_at_taipei": "2027-01-01 18:21",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
@@ -43,7 +43,7 @@
   "NVDA": {
    "kind": "stock",
    "fwd_pe": 9.34,
-   "peg": 0.21,
+   "peg": 0.2,
    "pe": 14.49,
    "price": 134.85,
    "price_date": "2026-12-31",
@@ -64,8 +64,8 @@
   "TSLA": {
    "kind": "stock",
    "fwd_pe": 183.1,
-   "peg": 5.29,
-   "pe": 428.48,
+   "peg": 5.32,
+   "pe": 428.47,
    "price": 389.99,
    "price_date": "2026-12-31",
    "price_time": "Dec 31, 2026, 4:00 PM EST",
@@ -85,7 +85,7 @@
   "SPCX": {
    "kind": "stock",
    "fwd_pe": 49.15,
-   "peg": 1.08,
+   "peg": 1.09,
    "pe": null,
    "price": 152.34,
    "price_date": "2026-12-31",
@@ -106,7 +106,7 @@
   "AAPL": {
    "kind": "stock",
    "fwd_pe": 35.83,
-   "peg": 4.09,
+   "peg": 4.05,
    "pe": 37.56,
    "price": 337.33,
    "price_date": "2026-12-31",
