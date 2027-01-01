@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2027-01-01 08:20",
+ "generated_at_taipei": "2027-01-01 11:10",
  "rule": "count_1d＝最近 24 小時；count_7d／count_30d＝最近 7／30 個台北日曆日（含今天）；rise＝(count_7d/7)÷(count_30d/30)，歷史不足時分母用已有天數；rising_terms 的 score＝近 24 小時則數÷(今天以外的日平均＋1)。固定規則計數，不做預測",
  "days_available": 30,
  "history_since": "2026-11-28",
@@ -7,7 +7,7 @@
   {
    "topic": "fed",
    "label": "Fed／利率",
-   "count_1d": 34,
+   "count_1d": 29,
    "count_7d": 125,
    "count_30d": 922,
    "rise": 0.58,
@@ -22,70 +22,70 @@
   {
    "topic": "tariff",
    "label": "關稅",
-   "count_1d": 59,
-   "count_7d": 74,
-   "count_30d": 320,
-   "rise": 0.99,
+   "count_1d": 64,
+   "count_7d": 80,
+   "count_30d": 326,
+   "rise": 1.05,
    "sample_ids": [
-    "a42a55b35bc85b5c",
-    "8ff6c5caf520b312",
-    "97693aaa1eedd8cd",
-    "7d3054af776265e6",
-    "2a84347830925b84"
+    "b5499f22f20a74aa",
+    "8451486990b0ad3c",
+    "d976b6cdb922462f",
+    "2a84347830925b84",
+    "84098127bbc5178e"
    ]
   },
   {
    "topic": "export_controls",
    "label": "出口管制",
-   "count_1d": 10,
-   "count_7d": 36,
-   "count_30d": 234,
-   "rise": 0.66,
+   "count_1d": 9,
+   "count_7d": 38,
+   "count_30d": 236,
+   "rise": 0.69,
    "sample_ids": [
+    "88012a3b9da8105c",
     "8f3d6634d69af4a8",
     "20f22eebb76462ac",
-    "f3d03af0893a035d",
-    "2f9d449f02154646",
-    "0a96e198679b32a2"
+    "3817c5f2b5e57234",
+    "f3d03af0893a035d"
    ]
   },
   {
    "topic": "china",
    "label": "中國",
-   "count_1d": 61,
-   "count_7d": 213,
-   "count_30d": 982,
-   "rise": 0.93,
+   "count_1d": 72,
+   "count_7d": 229,
+   "count_30d": 998,
+   "rise": 0.98,
    "sample_ids": [
-    "a8684c74d274082e",
-    "c5c5460fe1df55ff",
-    "d022234809ec387c",
-    "abdee867a47fd7b2",
-    "37bb250f94241229"
+    "88012a3b9da8105c",
+    "32cc1c0f4d3f3f73",
+    "b760056587642821",
+    "1db726799a49959c",
+    "a8684c74d274082e"
    ]
   },
   {
    "topic": "taiwan",
    "label": "台灣",
-   "count_1d": 65,
-   "count_7d": 173,
-   "count_30d": 816,
-   "rise": 0.91,
+   "count_1d": 62,
+   "count_7d": 180,
+   "count_30d": 823,
+   "rise": 0.94,
    "sample_ids": [
-    "a8684c74d274082e",
-    "de3c2767255ca860",
-    "855607d2bdfdd4ca",
-    "dfd9b9e559305c2a",
-    "13a94fe9be4ce0dd"
+    "32cc1c0f4d3f3f73",
+    "74781c279caf5c00",
+    "3cb7264ebd1aaea4",
+    "b760056587642821",
+    "085e09e3365e5cc8"
    ]
   },
   {
    "topic": "oil",
    "label": "油價",
-   "count_1d": 20,
-   "count_7d": 30,
-   "count_30d": 97,
-   "rise": 1.33,
+   "count_1d": 18,
+   "count_7d": 28,
+   "count_30d": 95,
+   "rise": 1.26,
    "sample_ids": [
     "c5eab804d6f273cd",
     "31c2fb3a1377b049",
@@ -97,16 +97,16 @@
   {
    "topic": "war",
    "label": "戰爭與地緣",
-   "count_1d": 17,
-   "count_7d": 85,
-   "count_30d": 195,
-   "rise": 1.87,
+   "count_1d": 19,
+   "count_7d": 89,
+   "count_30d": 199,
+   "rise": 1.92,
    "sample_ids": [
-    "7d3054af776265e6",
-    "33766f96a6204fdd",
-    "3b328a6e77c5ca3d",
-    "31c2fb3a1377b049",
-    "c6555894b106c3b9"
+    "8f5fa39725711d91",
+    "79b233125691d230",
+    "bb41ab6c618b0e58",
+    "2a84347830925b84",
+    "3b328a6e77c5ca3d"
    ]
   },
   {
@@ -127,27 +127,25 @@
   {
    "topic": "jobs",
    "label": "就業",
-   "count_1d": 1,
-   "count_7d": 1,
-   "count_30d": 22,
-   "rise": 0.19,
-   "sample_ids": [
-    "2d3102b592789510"
-   ]
+   "count_1d": 0,
+   "count_7d": 0,
+   "count_30d": 21,
+   "rise": 0.0,
+   "sample_ids": []
   },
   {
    "topic": "earnings",
    "label": "財報",
-   "count_1d": 12,
-   "count_7d": 57,
-   "count_30d": 571,
-   "rise": 0.43,
+   "count_1d": 14,
+   "count_7d": 59,
+   "count_30d": 573,
+   "rise": 0.44,
    "sample_ids": [
-    "ca24e5f8aae454fe",
-    "70c79f73b01d445c",
-    "d2b2188b0c7afef2",
-    "dc748e99ecab9d70",
-    "52b4ad5841f2d110"
+    "d893928ea67dde7f",
+    "de49b5d1008dd92b",
+    "6fce961ab6911400",
+    "21a24e93632d2239",
+    "ca24e5f8aae454fe"
    ]
   },
   {
@@ -177,62 +175,23 @@
  "rising_topic": "war",
  "rising_terms": [
   {
-   "term": "封關日",
-   "count_1d": 41,
-   "count_30d": 42,
-   "score": 39.63,
-   "sample_ids": [
-    "baf63e46b2f0bea8",
-    "d2121bc4c9eb68f8",
-    "b649ec5089535124",
-    "32c14627717215b1",
-    "386a8ec3e61464cc"
-   ]
-  },
-  {
-   "term": "封關",
-   "count_1d": 104,
-   "count_30d": 179,
-   "score": 29.0,
-   "sample_ids": [
-    "7c66cff285836255",
-    "baf63e46b2f0bea8",
-    "d2121bc4c9eb68f8",
-    "fd33fc1beee2412b",
-    "3f1192092f98dbfe"
-   ]
-  },
-  {
-   "term": "股封",
-   "count_1d": 48,
-   "count_30d": 74,
-   "score": 25.31,
-   "sample_ids": [
-    "baf63e46b2f0bea8",
-    "d2121bc4c9eb68f8",
-    "fd33fc1beee2412b",
-    "b649ec5089535124",
-    "32c14627717215b1"
-   ]
-  },
-  {
    "term": "copper",
-   "count_1d": 26,
-   "count_30d": 30,
-   "score": 22.85,
+   "count_1d": 28,
+   "count_30d": 32,
+   "score": 24.61,
    "sample_ids": [
+    "b5499f22f20a74aa",
     "c5eab804d6f273cd",
     "c1f12d4e454cf121",
     "91e9ce3ed415b0fd",
-    "9a307e65e5f63c97",
-    "7c1179b5466d2242"
+    "9a307e65e5f63c97"
    ]
   },
   {
    "term": "全年",
-   "count_1d": 36,
-   "count_30d": 53,
-   "score": 22.7,
+   "count_1d": 37,
+   "count_30d": 54,
+   "score": 23.33,
    "sample_ids": [
     "aac85f1bc238d0e4",
     "d2121bc4c9eb68f8",
@@ -242,42 +201,68 @@
    ]
   },
   {
+   "term": "封關",
+   "count_1d": 88,
+   "count_30d": 175,
+   "score": 22.0,
+   "sample_ids": [
+    "7c66cff285836255",
+    "baf63e46b2f0bea8",
+    "d2121bc4c9eb68f8",
+    "9091acc072ff3893",
+    "3f1192092f98dbfe"
+   ]
+  },
+  {
+   "term": "關日",
+   "count_1d": 28,
+   "count_30d": 36,
+   "score": 21.95,
+   "sample_ids": [
+    "baf63e46b2f0bea8",
+    "d2121bc4c9eb68f8",
+    "b649ec5089535124",
+    "32c14627717215b1",
+    "386a8ec3e61464cc"
+   ]
+  },
+  {
+   "term": "年漲",
+   "count_1d": 29,
+   "count_30d": 40,
+   "score": 21.02,
+   "sample_ids": [
+    "20bb7417595863f4",
+    "aac85f1bc238d0e4",
+    "d2121bc4c9eb68f8",
+    "f6659ac2bd08e6e6",
+    "31c2fb3a1377b049"
+   ]
+  },
+  {
    "term": "canadian",
    "count_1d": 21,
    "count_30d": 21,
    "score": 21.0,
    "sample_ids": [
+    "2a84347830925b84",
     "a42a55b35bc85b5c",
     "8ff6c5caf520b312",
     "2a84347830925b84",
-    "69b9e6447b8d57a9",
-    "fffd278a67f53d06"
+    "69b9e6447b8d57a9"
    ]
   },
   {
-   "term": "年漲",
-   "count_1d": 25,
-   "count_30d": 36,
-   "score": 18.12,
+   "term": "股封",
+   "count_1d": 38,
+   "count_30d": 70,
+   "score": 18.07,
    "sample_ids": [
-    "aac85f1bc238d0e4",
+    "baf63e46b2f0bea8",
     "d2121bc4c9eb68f8",
-    "f6659ac2bd08e6e6",
-    "31c2fb3a1377b049",
-    "7e32356a8e2ef89d"
-   ]
-  },
-  {
-   "term": "parts",
-   "count_1d": 16,
-   "count_30d": 16,
-   "score": 16.0,
-   "sample_ids": [
-    "a42a55b35bc85b5c",
-    "69b9e6447b8d57a9",
-    "f82ded27a2d658da",
-    "570a07d055bdd40b",
-    "a767c06b59c1f0d5"
+    "9091acc072ff3893",
+    "b649ec5089535124",
+    "32c14627717215b1"
    ]
   },
   {
@@ -290,7 +275,20 @@
     "69b9e6447b8d57a9",
     "b61b1c18f5de4627",
     "c56578635bbe2557",
-    "fffd278a67f53d06"
+    "f82ded27a2d658da"
+   ]
+  },
+  {
+   "term": "新年",
+   "count_1d": 14,
+   "count_30d": 15,
+   "score": 13.53,
+   "sample_ids": [
+    "7f34c274a270a402",
+    "9a61ab8b52c70122",
+    "9266a2d97257897a",
+    "90dc6b15e5034178",
+    "37bb250f94241229"
    ]
   },
   {
@@ -307,68 +305,68 @@
    ]
   },
   {
-   "term": "新年",
-   "count_1d": 12,
-   "count_30d": 13,
-   "score": 11.6,
-   "sample_ids": [
-    "7f34c274a270a402",
-    "9a61ab8b52c70122",
-    "9266a2d97257897a",
-    "90dc6b15e5034178",
-    "37bb250f94241229"
-   ]
-  },
-  {
-   "term": "grok",
-   "count_1d": 20,
-   "count_30d": 44,
-   "score": 10.94,
-   "sample_ids": [
-    "6336bf06358a2e66",
-    "e7b04293868b9232",
-    "8e4ff060707c7476",
-    "61f78d7c1b7977fa",
-    "e1416d11639fe22d"
-   ]
-  },
-  {
-   "term": "tariff",
-   "count_1d": 17,
-   "count_30d": 35,
-   "score": 10.49,
-   "sample_ids": [
-    "a42a55b35bc85b5c",
-    "2a84347830925b84",
-    "b61b1c18f5de4627",
-    "e8226717c59ba7ff",
-    "873b0d0f7a0ca53e"
-   ]
-  },
-  {
    "term": "不排",
-   "count_1d": 10,
-   "count_30d": 10,
-   "score": 10.0,
+   "count_1d": 12,
+   "count_30d": 12,
+   "score": 12.0,
    "sample_ids": [
+    "ecdd7da34f78ab4e",
     "7be681f3ffaa5579",
     "9483f52711d90235",
     "3fecce3fc37d50d8",
-    "e0cd79027a25ca00",
-    "fbd722c4e861e820"
+    "e0cd79027a25ca00"
    ]
   },
   {
    "term": "建晶",
-   "count_1d": 10,
-   "count_30d": 10,
-   "score": 10.0,
+   "count_1d": 12,
+   "count_30d": 12,
+   "score": 12.0,
    "sample_ids": [
+    "ecdd7da34f78ab4e",
     "7be681f3ffaa5579",
     "9483f52711d90235",
     "3fecce3fc37d50d8",
-    "e0cd79027a25ca00",
-    "fbd722c4e861e820"
+    "e0cd79027a25ca00"
+   ]
+  },
+  {
+   "term": "排除",
+   "count_1d": 12,
+   "count_30d": 12,
+   "score": 12.0,
+   "sample_ids": [
+    "ecdd7da34f78ab4e",
+    "7be681f3ffaa5579",
+    "9483f52711d90235",
+    "3fecce3fc37d50d8",
+    "e0cd79027a25ca00"
+   ]
+  },
+  {
+   "term": "自建",
+   "count_1d": 12,
+   "count_30d": 12,
+   "score": 12.0,
+   "sample_ids": [
+    "ecdd7da34f78ab4e",
+    "7be681f3ffaa5579",
+    "9483f52711d90235",
+    "3fecce3fc37d50d8",
+    "e0cd79027a25ca00"
+   ]
+  },
+  {
+   "term": "除自",
+   "count_1d": 12,
+   "count_30d": 12,
+   "score": 12.0,
+   "sample_ids": [
+    "ecdd7da34f78ab4e",
+    "7be681f3ffaa5579",
+    "9483f52711d90235",
+    "3fecce3fc37d50d8",
+    "e0cd79027a25ca00"
    ]
   }
  ]
