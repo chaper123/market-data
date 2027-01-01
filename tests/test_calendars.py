@@ -116,6 +116,73 @@ CBC = {"url": "https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html", "source_ti
        "year_dates": {"2026": ["2026-03-19", "2026-06-18", "2026-09-17", "2026-12-17"]}}
 
 
+def rss_item(title, body_lines, pub="Thu, 17 Dec 2026 08:56:00 GMT", link="https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html"):
+    """央行新聞稿 RSS 的一個 item：說明欄是 CDATA 包的 HTML（標題、發布日期、日期每行一段）。"""
+    paras = "".join(f"<p>{x}</p>\n\n" for x in body_lines)
+    return (f"<item><title><![CDATA[{title}]]></title><link>{link}</link><description><![CDATA[<div>\n"
+            f"<p><strong>中央銀行新聞稿&nbsp;</strong>&nbsp; &nbsp; 115年12月17日發布</p>\n\n"
+            f"<p>&lt;網址：https://www.cbc.gov.tw&gt;&nbsp;&nbsp;（115）新聞發布第203號</p>\n</div>\n\n{paras}]]></description>"
+            f"<pubDate>{pub}</pubDate><source url=\"text\">{link}</source></item>")
+
+
+def rss(*items):
+    return ('<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title><![CDATA[新聞稿]]></title>'
+            + "".join(items) + "</channel></rss>").encode("utf-8")
+
+
+T2027 = "116年中央銀行理監事聯席會議預定日期"
+ITEM_2027 = rss_item(T2027, ["116年中央銀行理監事聯席會議預定日期", "茲預定本行116年理監事聯席會議日期如下：", "116年3月18日",
+                             "116年6月17日", "116年9月23日", "116年12月16日", "並將於會後舉行新聞記者會。", "備註：",
+                             "業務聯繫單位：秘書處機要科　電話：（02）2357-1502"])
+ITEM_2026 = rss_item("115年中央銀行理監事聯席會議預定日期",
+                     ["茲預定本行115年理監事聯席會議日期如下：", "115年3月19日", "115年6月18日", "115年9月17日",
+                      "115年12月17日", "並將於會後舉行新聞記者會。"], pub="Thu, 18 Dec 2025 08:33:00 GMT",
+                     link="https://www.cbc.gov.tw/tw/cp-302-189514-82841-1.html")
+OTHER = rss_item("115年11月準備貨幣", ["115年11月底 2,000 億元", "115年12月1日"], pub="Thu, 31 Dec 2026 08:20:00 GMT",
+                 link="https://www.cbc.gov.tw/tw/cp-302-197316-64749-1.html")
+
+
+class CbcAnnouncedTest(unittest.TestCase):
+    def test_parses_official_item(self):
+        found, problems = calendars.cbc_announced(rss(OTHER, ITEM_2027, ITEM_2026))
+        self.assertEqual(problems, [])
+        self.assertEqual(found["2027"], {"dates": ["2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"],
+                                         "url": "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html",
+                                         "title": T2027, "published": "2026-12-17"})
+        self.assertEqual(found["2026"]["dates"], ["2026-03-19", "2026-06-18", "2026-09-17", "2026-12-17"])
+        self.assertEqual(found["2026"]["published"], "2025-12-18")
+        self.assertEqual(sorted(found), ["2026", "2027"])  # 沒有把發布日期（115年12月17日發布）當成開會日
+
+    def test_unrelated_items_only(self):
+        self.assertEqual(calendars.cbc_announced(rss(OTHER)), ({}, []))
+
+    def test_later_announcement_for_same_year_wins(self):
+        revised = rss_item(T2027, ["如下：", "116年3月18日", "116年6月17日", "116年9月24日", "116年12月16日", "並將於會後"],
+                           pub="Mon, 05 Jul 2027 01:00:00 GMT", link="https://www.cbc.gov.tw/tw/cp-302-999999-x-1.html")
+        for order in ((ITEM_2027, revised), (revised, ITEM_2027)):
+            found, _ = calendars.cbc_announced(rss(*order))
+            self.assertEqual(found["2027"]["dates"][2], "2027-09-24")
+            self.assertTrue(found["2027"]["url"].endswith("999999-x-1.html"))
+
+    def test_bad_items_are_reported_not_used(self):
+        bad = {
+            "year mismatch": rss_item(T2027, ["如下：", "115年3月19日", "115年6月18日", "並將於會後"]),
+            "not ascending": rss_item(T2027, ["如下：", "116年6月17日", "116年3月18日", "並將於會後"]),
+            "no dates": rss_item(T2027, ["如下：", "另行公告", "並將於會後"]),
+            "impossible day": rss_item(T2027, ["如下：", "116年2月30日", "並將於會後"]),
+        }
+        for label, item in bad.items():
+            found, problems = calendars.cbc_announced(rss(item, ITEM_2026))
+            self.assertEqual(sorted(found), ["2026"], label)  # 好的那則照樣收
+            self.assertEqual(len(problems), 1, label)
+            self.assertIn(T2027, problems[0])
+
+    def test_empty_feed_raises(self):
+        for raw in (b"", b"<html>maintenance</html>", rss()):
+            with self.assertRaises(RuntimeError):
+                calendars.cbc_announced(raw)
+
+
 class CbcTest(unittest.TestCase):
     def test_upcoming_dates_and_meta(self):
         out, m = calendars.cbc(CBC, dt.date(2026, 12, 11))
@@ -138,6 +205,33 @@ class CbcTest(unittest.TestCase):
         out, m = calendars.cbc(conf, dt.date(2026, 12, 18))
         self.assertEqual((out["dates"], m["status"], m["years"]), (["2027-03-18", "2027-06-17"], "ok", ["2026", "2027"]))
 
+    def test_announced_beats_previous_beats_config(self):
+        prev = {"year_dates": {"2026": ["2026-03-19", "2026-06-18", "2026-09-17", "2026-12-18"],
+                               "2027": ["2027-03-18", "2027-06-17", "2027-09-22", "2027-12-16"]},
+                "sources": {"2027": {"url": "https://old", "title": "舊的"}}}
+        ann = {"2027": {"dates": ["2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"], "url": "https://new",
+                        "title": T2027, "published": "2026-12-17"}}
+        out, m = calendars.cbc(CBC, dt.date(2027, 1, 1), ann, prev)
+        self.assertEqual(out["year_dates"]["2026"][3], "2026-12-18")  # previous 蓋過 config
+        self.assertEqual(out["year_dates"]["2027"][2], "2027-09-23")  # announced 蓋過 previous
+        self.assertEqual((out["url"], out["sources"]["2027"]["title"], out["checked"]), ("https://new", T2027, "2027-01-01"))
+        self.assertEqual((out["next"], m["status"], m["years"], m["source"]), ("2027-03-18", "ok", ["2026", "2027"], calendars.CBC_RSS))
+
+    def test_previous_auto_years_survive_when_fetch_failed(self):
+        prev = {"year_dates": {"2027": ["2027-03-18", "2027-06-17"]}, "sources": {"2027": {"url": "https://old", "title": "舊的"}}}
+        out, m = calendars.cbc(CBC, dt.date(2027, 1, 1), None, prev)
+        self.assertEqual((out["dates"], out["url"], m["status"]), (["2027-03-18", "2027-06-17"], "https://old", "ok"))
+        self.assertEqual(out["checked"], CBC["checked"])  # 沒抓成功就不更新「上次對照日」
+
+    def test_broken_previous_year_is_skipped(self):
+        prev = {"year_dates": {"2027": ["2027-13-01"], "2028": ["2028-03-16"]}}
+        out, _ = calendars.cbc(CBC, dt.date(2027, 1, 1), None, prev)
+        self.assertEqual(sorted(out["year_dates"]), ["2026", "2028"])
+
+    def test_announced_with_bad_dates_raises(self):
+        with self.assertRaises(RuntimeError):
+            calendars.cbc(CBC, dt.date(2027, 1, 1), {"2027": {"dates": ["2027-06-17", "2027-03-18"]}}, None)
+
     def test_bad_config_raises(self):
         for bad in (None, {}, {"url": "x"}, {**CBC, "year_dates": {"2026": ["2026-13-01"]}},
                     {**CBC, "year_dates": {"2026": ["2026-06-18", "2026-03-19"]}},
@@ -150,7 +244,21 @@ class CbcTest(unittest.TestCase):
         with open(os.path.join(root, "config.json"), encoding="utf-8") as fh:
             conf = json.load(fh)["cbc"]
         self.assertEqual(conf["year_dates"]["2026"], ["2026-03-19", "2026-06-18", "2026-09-17", "2026-12-17"])
+        self.assertEqual(conf["year_dates"]["2027"], ["2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"])
         self.assertTrue(conf["url"].startswith("https://www.cbc.gov.tw/"))
+        for y, src in conf["year_sources"].items():
+            self.assertTrue(src["url"].startswith("https://www.cbc.gov.tw/tw/cp-302-") and str(int(y) - 1911) in src["title"])
+        out, m = calendars.cbc(conf, dt.date(2027, 1, 1))  # 設定檔本身要能通過驗證
+        self.assertEqual((out["next"], m["status"]), ("2027-03-18", "ok"))
+
+    def test_config_agrees_with_official_rss_format(self):
+        """設定檔手寫的兩年，跟官網 RSS 公布的內容（上面的 fixture）一致。"""
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(root, "config.json"), encoding="utf-8") as fh:
+            conf = json.load(fh)["cbc"]
+        found, _ = calendars.cbc_announced(rss(ITEM_2027, ITEM_2026))
+        self.assertEqual({y: v["dates"] for y, v in found.items()}, conf["year_dates"])
+        self.assertEqual({y: v["url"] for y, v in found.items()}, {y: v["url"] for y, v in conf["year_sources"].items()})
 
 
 class FetchCalendarCbcTest(unittest.TestCase):
@@ -172,6 +280,16 @@ class FetchCalendarCbcTest(unittest.TestCase):
         p = mock.patch.object(calendars, "earnings", lambda: {"symbols": {}})
         p.start()
         self.addCleanup(p.stop)
+        self.rss = (200, rss(OTHER, ITEM_2027, ITEM_2026))  # 測試改這個：(狀態碼, bytes) 或例外
+        p = mock.patch.object(calendars, "http", self.fake_http)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def fake_http(self, url, *a, **kw):
+        self.assertEqual(url, calendars.CBC_RSS)
+        if isinstance(self.rss, Exception):
+            raise self.rss
+        return self.rss
 
     def run_cal(self, cfg):
         meta = {"datasets": {}, "errors": []}
@@ -182,13 +300,46 @@ class FetchCalendarCbcTest(unittest.TestCase):
     def test_cbc_written_after_cpi_and_other_keys_kept(self):
         cal, meta = self.run_cal({"cbc": CBC})
         self.assertEqual(list(cal), ["generated_at_taipei", "tw_market", "fomc", "earnings", "cpi", "cbc"])
-        self.assertEqual(cal["cbc"]["dates"], ["2026-12-17"])
+        self.assertEqual(cal["cbc"]["dates"], ["2026-12-17", "2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"])
         self.assertEqual(meta["datasets"]["calendar/cbc"]["status"], "ok")
+
+    def test_rss_adds_next_year_and_records_check(self):
+        cal, meta = self.run_cal({"cbc": CBC})
+        self.assertEqual(cal["cbc"]["dates"], ["2026-12-17", "2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"])
+        self.assertEqual(cal["cbc"]["sources"]["2027"]["url"], "https://www.cbc.gov.tw/tw/cp-302-197354-6795d-1.html")
+        m = meta["datasets"]["calendar/cbc"]
+        self.assertEqual((m["status"], m["auto_check_ok"], m["checked"]), ("ok", True, "2026-12-11"))
+        self.assertIn("2026、2027", m["auto_check"])
+
+    def test_rss_failure_keeps_previous_auto_dates_and_stays_ok(self):
+        self.run_cal({"cbc": CBC})
+        for bad in ((500, b"oops"), RuntimeError("timeout"), (200, b"<html>maintenance</html>")):
+            self.rss = bad
+            cal, meta = self.run_cal({"cbc": CBC})
+            self.assertEqual(cal["cbc"]["year_dates"]["2027"][2], "2027-09-23", bad)  # 上次自動抓到的還在
+            m = meta["datasets"]["calendar/cbc"]
+            self.assertEqual((m["status"], m["auto_check_ok"]), ("ok", False), bad)
+            self.assertIn("失敗", m["auto_check"])
+            self.assertEqual(meta["errors"], [], bad)  # 不算錯誤：不會讓 meta 摘要變黃
+
+    def test_rss_without_announcement_is_not_a_failure(self):
+        self.rss = (200, rss(OTHER))
+        cal, meta = self.run_cal({"cbc": CBC})
+        m = meta["datasets"]["calendar/cbc"]
+        self.assertEqual((m["status"], m["auto_check_ok"], cal["cbc"]["dates"]), ("ok", True, ["2026-12-17"]))
+        self.assertIn("沒有預定日期公告", m["auto_check"])
+
+    def test_dates_used_up_and_nothing_new_marks_stale(self):
+        self.rss = RuntimeError("timeout")
+        with mock.patch.object(calendars, "NOW", dt.datetime(2026, 12, 20, 8, 0, tzinfo=dt.timezone.utc)):
+            cal, meta = self.run_cal({"cbc": CBC})
+        m = meta["datasets"]["calendar/cbc"]
+        self.assertEqual((m["status"], cal["cbc"]["dates"], m["auto_check_ok"]), ("stale", [], False))
 
     def test_bad_config_keeps_previous_cbc_and_marks_stale(self):
         self.run_cal({"cbc": CBC})
         cal, meta = self.run_cal({})
-        self.assertEqual(cal["cbc"]["dates"], ["2026-12-17"])
+        self.assertEqual(cal["cbc"]["dates"], ["2026-12-17", "2027-03-18", "2027-06-17", "2027-09-23", "2027-12-16"])
         self.assertEqual(meta["datasets"]["calendar/cbc"]["status"], "stale")
         self.assertTrue(meta["errors"])
 

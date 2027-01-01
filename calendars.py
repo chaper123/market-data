@@ -7,13 +7,17 @@
   fomc       FOMC 會議（今年與已公布的未來年度）：start、end、sep（Fed 標 *，會公布經濟預測）、note
   earnings   可買個股下次財報日（取自 data/valuation/us.json，來源 Yahoo，is_estimate＝尚未正式公告）
   cpi        未取得：BLS 對 GitHub 機房回 403，尚未找到替代來源
-  cbc        台灣央行理監事聯席會議（2026-12-11 加，晨報用）。**手動維護**：官方預定日期寫在 config.json 的 cbc
-             （url、source_title、checked＝上次對照官網的日期、year_dates＝各年度全部預定日期），這裡每次照抄並算出：
-             dates（今天以後的預定日期，升冪，跨年度）、next（下一次）。央行每年 12 月中旬才公布隔年的日期，
-             公布後把新的一年補進 config.json 的 cbc.year_dates；已經沒有今天以後的日期時 meta calendar/cbc 標 stale 提醒補
+  cbc        台灣央行理監事聯席會議（2026-12-11 加，晨報用）。2027-01-01 起**自動取得**：央行官網的新聞稿 RSS
+             （CBC_RSS，網站宣告採政府資料開放授權條款第 1 版、註明出處即可）每年 12 月中旬會有「N年中央銀行理監事聯席會議
+             預定日期」一則，說明欄寫了當年全部日期，這裡每次抓、解析出來併進去。各年度日期的來源優先順序：
+             RSS 這次抓到的 ＞ 上一次 calendar.json 裡留下的 ＞ config.json 的 cbc.year_dates（手動寫的起點與備援）。
+             輸出 dates（今天以後的預定日期，升冪，跨年度）、next（下一次）、sources（各年度的來源新聞稿）。
+             RSS 抓不到或解析不出來：沿用上一次的結果（meta 的 auto_check 寫原因）；已經沒有今天以後的日期時 meta 標 stale
 某一段失敗時保留上一次的內容，meta 標 stale。
 """
 import datetime as dt
+import email.utils
+import html
 import json
 import os
 import re
@@ -21,6 +25,8 @@ import re
 from common import DATA, NOW, TPE, get_json, http, mark_failed, write_json
 
 PATH = os.path.join(DATA, "calendar", "calendar.json")
+CBC_RSS = "https://www.cbc.gov.tw/tw/rss-302-1.xml"
+CBC_TITLE = re.compile(r"(\d{2,3})年中央銀行理監事聯席會議預定日期")
 TWSE_OPENAPI = "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule"
 FED_URL = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 MONTHS = {m: i for i, m in enumerate(("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct",
@@ -110,30 +116,95 @@ def earnings():
             "symbols": out}
 
 
-def cbc(conf, today):
-    """config.json 的 cbc（手動維護）→ calendar.json 的 cbc 與 meta。日期格式錯、沒有 url 或年度對不上就丟例外。"""
+def _tag(item, name):
+    m = re.search(rf"<{name}>(.*?)</{name}>", item, re.S)
+    return re.sub(r"<!\[CDATA\[|\]\]>", "", m.group(1)).strip() if m else ""
+
+
+def _year_days(y, ds):
+    """某一年度的預定日期：日期格式對、升冪、不重複、都在 y 年，否則丟 RuntimeError。"""
+    try:
+        days = [dt.date.fromisoformat(d) for d in ds]
+    except (TypeError, ValueError) as ex:
+        raise RuntimeError(f"cbc.year_dates[{y}] 日期格式錯：{ex}") from ex
+    if not days or days != sorted(set(days)) or any(str(d.year) != str(y) for d in days):
+        raise RuntimeError(f"cbc.year_dates[{y}] 要有日期、升冪、不重複，且都在 {y} 年")
+    return [d.isoformat() for d in days]
+
+
+def cbc_announced(raw):
+    """央行新聞稿 RSS（bytes）→ ({西元年: {dates, url, title, published}}, [解析不了的說明])。
+    只看標題是「N年中央銀行理監事聯席會議預定日期」的項目；日期取說明欄「如下」之後、「並將」之前的「N年M月D日」
+    （民國年），要求都在 N 年、升冪不重複。同一年有好幾則時用發布較晚的。整份 RSS 沒有任何項目就丟例外。"""
+    text = raw.decode("utf-8", "replace")
+    items = re.findall(r"<item>(.*?)</item>", text, re.S)
+    if not items:
+        raise RuntimeError("RSS 沒有任何項目")
+    found, problems = {}, []
+    for it in items:
+        title = clean(html.unescape(_tag(it, "title")))
+        m = CBC_TITLE.fullmatch(title)
+        if not m:
+            continue
+        roc = int(m.group(1))
+        body = re.sub(r"\s+", " ", html.unescape(clean(_tag(it, "description"))))
+        body = re.split(r"並將|備註", body.split("如下", 1)[-1])[0]
+        days = []
+        for y, mo, d in re.findall(r"(\d{2,3})年\s*(\d{1,2})月\s*(\d{1,2})日", body):
+            try:
+                days.append(dt.date(int(y) + 1911, int(mo), int(d)))
+            except ValueError:
+                days.append(None)
+        if not days or None in days or days != sorted(set(days)) or any(d.year != roc + 1911 for d in days):
+            problems.append(f"「{title}」的日期解析不出來：{body[:80]}")
+            continue
+        try:
+            published = email.utils.parsedate_to_datetime(_tag(it, "pubDate")).astimezone(TPE).date().isoformat()
+        except (TypeError, ValueError):
+            published = None
+        year = str(roc + 1911)
+        if year not in found or (published or "") >= (found[year]["published"] or ""):
+            found[year] = {"dates": [d.isoformat() for d in days], "url": _tag(it, "link") or None, "title": title,
+                           "published": published}
+    return found, problems
+
+
+def cbc(conf, today, announced=None, previous=None):
+    """各年度預定日期 → calendar.json 的 cbc 與 meta。來源優先順序：announced（這次從央行 RSS 抓到的）＞
+    previous（上一次 calendar.json 的 cbc，裡面自動抓過的會留著）＞ conf（config.json 的 cbc，手動寫的起點與備援）。
+    conf 的日期格式錯、沒有 url 或年度對不上就丟例外；previous 裡壞掉的年度直接略過。announced 是 None 表示這次沒抓成功。"""
     if not isinstance(conf, dict) or not conf.get("url") or not isinstance(conf.get("year_dates"), dict):
         raise RuntimeError("config.json 沒有 cbc（url、year_dates）")
-    years = {}
-    for y, ds in conf["year_dates"].items():
+    years = {str(y): _year_days(y, ds) for y, ds in conf["year_dates"].items()}
+    sources = {str(y): dict(v) for y, v in (conf.get("year_sources") or {}).items() if isinstance(v, dict)}
+    prev = previous if isinstance(previous, dict) else {}
+    for y, ds in (prev.get("year_dates") or {}).items():
         try:
-            days = [dt.date.fromisoformat(d) for d in ds]
-        except (TypeError, ValueError) as ex:
-            raise RuntimeError(f"cbc.year_dates[{y}] 日期格式錯：{ex}") from ex
-        if not days or days != sorted(set(days)) or any(str(d.year) != str(y) for d in days):
-            raise RuntimeError(f"cbc.year_dates[{y}] 要有日期、升冪、不重複，且都在 {y} 年")
-        years[str(y)] = [d.isoformat() for d in days]
+            years[str(y)] = _year_days(y, ds)
+        except RuntimeError:
+            continue
+        if isinstance((prev.get("sources") or {}).get(y), dict):
+            sources[str(y)] = dict(prev["sources"][y])
+    for y, v in (announced or {}).items():
+        years[y] = _year_days(y, v["dates"])
+        sources[y] = {k: v[k] for k in ("url", "title", "published") if v.get(k)}
+    years = dict(sorted(years.items()))
+    sources = {y: sources[y] for y in years if y in sources}
     allp = sorted(d for ds in years.values() for d in ds)
     upcoming = [d for d in allp if d >= today.isoformat()]
-    out = {"name": "中央銀行理監事聯席會議", "url": conf["url"], "source_title": conf.get("source_title"),
-           "checked": conf.get("checked"), "dates": upcoming, "next": upcoming[0] if upcoming else None,
-           "year_dates": dict(sorted(years.items())),
-           "note": "手動維護（config.json 的 cbc）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期"}
-    m = {"status": "ok" if upcoming else "stale", "source": conf["url"], "rows": len(allp), "years": sorted(years),
-         "last": allp[-1], "next": out["next"], "checked": conf.get("checked"),
-         "cross_check": "官方單一來源（新聞稿原文），手動維護"}
+    latest = sources[max(sources)] if sources else {}
+    checked = today.isoformat() if announced is not None else conf.get("checked")
+    out = {"name": "中央銀行理監事聯席會議", "url": latest.get("url") or conf["url"],
+           "source_title": latest.get("title") or conf.get("source_title"), "checked": checked,
+           "dates": upcoming, "next": upcoming[0] if upcoming else None, "year_dates": years, "sources": sources,
+           "attribution": "資料出處：中央銀行（新聞稿）；政府資料開放授權條款－第 1 版",
+           "note": "自動取得（央行新聞稿 RSS）；dates 是今天以後的預定日期；會後舉行記者會；央行每年 12 月中旬公布隔年日期；"
+                   "config.json 的 cbc 是手動寫的備援"}
+    m = {"status": "ok" if upcoming else "stale", "source": CBC_RSS, "rows": len(allp), "years": sorted(years),
+         "last": allp[-1], "next": out["next"], "checked": checked,
+         "cross_check": "官方單一來源（央行新聞稿 RSS）；config.json 的 cbc 為備援"}
     if not upcoming:
-        m["error"] = "已經沒有今天以後的預定日期，請依央行公布補進 config.json 的 cbc.year_dates"
+        m["error"] = "已經沒有今天以後的預定日期，央行還沒公布下一年度，或這次沒有抓到；config.json 的 cbc.year_dates 可手動補進"
     return out, m
 
 
@@ -158,8 +229,21 @@ def fetch_calendar(cfg, meta):
         if "earnings" in old:
             cal["earnings"] = dict(old["earnings"], stale=True)
     cal["cpi"] = {"status": "未取得", "reason": "BLS 時程頁對 GitHub 機房回 403，尚未找到替代來源"}
+    announced, auto_note = None, None
     try:
-        cal["cbc"], meta["datasets"]["calendar/cbc"] = cbc(cfg.get("cbc"), today)
+        status, raw = http(CBC_RSS)
+        if status != 200:
+            raise RuntimeError(f"HTTP {status}")
+        announced, problems = cbc_announced(raw)
+        auto_note = "；".join(problems) or None
+    except Exception as ex:  # noqa: BLE001 — 抓不到就沿用上一次的結果
+        announced, auto_note = None, f"失敗：{ex}"
+    try:
+        cal["cbc"], meta["datasets"]["calendar/cbc"] = cbc(cfg.get("cbc"), today, announced, old.get("cbc"))
+        m = meta["datasets"]["calendar/cbc"]
+        m["auto_check_ok"] = auto_note is None
+        m["auto_check"] = auto_note or (f"RSS 裡有 {len(announced)} 個年度的預定日期公告：{'、'.join(sorted(announced))}"
+                                        if announced else "RSS 裡沒有預定日期公告（沿用上一次與 config.json）")
     except Exception as ex:  # noqa: BLE001
         if "cbc" in old:
             cal["cbc"] = old["cbc"]
