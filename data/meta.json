@@ -861,35 +861,35 @@
   "news/headlines": {
    "status": "ok",
    "source": "Google News RSS（news.py）",
-   "last": "2027-01-01 11:10",
-   "items": 2368,
+   "last": "2027-01-01 13:40",
+   "items": 2343,
    "by_tier": {
-    "2": 1970,
-    "4": 395,
+    "4": 391,
+    "2": 1949,
     "1": 3
    },
    "feeds_ok": "50/50",
    "errors": 0,
-   "url_ok": 982,
-   "url_total": 988,
-   "time_suspect_detected": 37,
-   "time_fixed": 37,
+   "url_ok": 984,
+   "url_total": 985,
+   "time_suspect_detected": 34,
+   "time_fixed": 34,
    "time_removed": 0
   },
   "news/fed": {
    "status": "ok",
    "source": "federalreserve.gov RSS",
    "last": "2026-12-31",
-   "checked_at_taipei": "2027-01-01 11:10",
+   "checked_at_taipei": "2027-01-01 13:40",
    "items": 2
   },
   "news/cna": {
    "status": "ok",
    "source": "中央社官方 RSS",
-   "last": "2027-01-01 10:17",
-   "items": 404,
+   "last": "2027-01-01 13:14",
+   "items": 398,
    "feeds_ok": "4/4",
-   "checked_at_taipei": "2027-01-01 11:10"
+   "checked_at_taipei": "2027-01-01 13:40"
   },
   "longterm/tw_business_cycle": {
    "status": "ok",
@@ -943,22 +943,22 @@
   "news/topics": {
    "status": "ok",
    "source": "headlines.json 的 topics 與標題詞（topics.py）",
-   "last": "2027-01-01 11:10",
+   "last": "2027-01-01 13:40",
    "days_available": 30,
    "rising_topic": "war",
    "rising_terms": [
-    "copper",
     "全年",
-    "封關",
-    "關日",
-    "年漲"
+    "canadian",
+    "年漲",
+    "封關日",
+    "copper"
    ]
   },
   "news/nsf": {
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2027-01-01 11:10",
+   "checked_at_taipei": "2027-01-01 13:40",
    "items": 10
   }
  },
