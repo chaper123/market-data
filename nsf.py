@@ -1,14 +1,11 @@
 """國安基金新聞稿（財政部「國家金融安定基金訊息」列表）。
 
-2027-01-01 起由 fetch.yml 每天抓（原本是 news.yml 的 news.py）；輸出路徑、格式與 meta 的 news/nsf 都沒變：
+由 fetch.yml 每天抓（2026-11-06 起原本是 news.yml 的 news.py，2027-01-01 改到這裡；新聞標題同日停抓、news.yml 移除）。輸出路徑、格式與 meta 的 news/nsf 都沒變：
   data/news/nsf.json   generated_at_taipei、source、attribution、items[]（date、title、link，新的在前，最新 nsf_max 則）
   meta datasets news/nsf  status、source、last（最新一則的日期）、checked_at_taipei、items
 
 設定在 config.json 的 news.nsf_url、news.nsf_max。讀不到就保留上一次的檔案，meta 標 stale（沒有舊檔則 fail）。
 資料出處：財政部；政府資料開放授權條款第 1 版，使用時註明出處。
-
-fetch.yml 與 news.yml 都會推送 data/news：nsf.json 與 news/nsf 只歸 fetch.yml（news.yml 的 publish 排除它們），
-對應 publish.py 的 --paths 明列檔案、--take 指定 meta 資料集。
 """
 import html
 import os

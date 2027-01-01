@@ -11,12 +11,12 @@
 
 GitHub 的排程常延遲（實測 2.5～5 小時），偶爾整個漏跑，所以排多次。另外由 cron-job.org 在**美東 17:15（週一～五，America/New_York）**用 workflow_dispatch 準時觸發一次完整抓取（2026-10-20 設定；token 只限本 repo 的 Actions 讀寫，2027-10-20 到期），期貨能在 17:10～18:00 收到當天收盤。需要立刻更新時，到 Actions → fetch-market-data → Run workflow。
 
-另外兩個只由 cron-job.org（或手動）觸發的 workflow，不排程，也不影響上面的略過判斷（news 只更新 meta.json 的 news/*）：
-- `news-headlines`（`news.yml` → `news.py`）：台北 08:20 與 11:10（週一～五；11:10 是 2026-11-03 為 11:30 的第二次新聞晨報加的），更新 `data/news/`，給 08:40 的「新聞與社群晨報」排程讀。
+另外兩個只由 cron-job.org（或手動）觸發的 workflow，不排程，也不影響上面的略過判斷；另有一個已停用、移除的 news：
+- ~~`news-headlines`（`news.yml` → `news.py`）~~：**2027-01-01 停用並移除**（網站改成「市場」頁，不再放新聞；新聞晨報排程停用）。`data/news/` 的 headlines.json、headlines.md、topics.json、topic_history.json、fed.json 與 meta 的 `news/headlines`、`news/cna`、`news/topics`、`news/fed` 一併刪除（git 歷史仍查得到）；cron-job.org 上觸發它的五個工作（台北 08:20、11:10、13:40、16:30、21:00）要先關掉。`data/news/` 只剩 `nsf.json`，改由 fetch.yml 抓。
 - `intraday-snapshot`（`intraday.yml`）：**2026-11-03 停用**（MIS 網站條款禁止程式下載；檔案保留停用前內容、不再更新，meta 標 `disabled`）：workflow 只留手動觸發、什麼都不做，請在 cron-job.org 暫停 intraday 三個工作。盤中價改由網站在使用者瀏覽器自己查（富果，不轉發）。
 - `longterm-macro`（`longterm.yml` → `longterm.py`）：GitHub 排程（2026-10-29 使用者同意加入，cron-job.org 沒設）：景氣燈號每月 27 日～次月 3 日台北 17:40、巴菲特指標每週六台北 09:40；已經有該有的月份／季度就略過、不 commit。也可手動觸發（兩份都重抓）。更新 `data/longterm/`（回測用的長週期資料），meta 只更新 longterm/*。只抓資料，不接進晨報。
 
-會推送的 workflow（fetch、news、longterm）都用 `publish.py`：每次從最新的 main 重新套用自己的檔案與自己負責的 meta 資料集（fetch 負責 news/*、longterm/* 以外的全部，news 只負責 news/*，longterm 只負責 longterm/*），被拒就重來（最多 5 次），不會衝突，也不會蓋掉別人的更新。
+會推送的 workflow（fetch、longterm）都用 `publish.py`：每次從最新的 main 重新套用自己的檔案與自己負責的 meta 資料集（fetch 負責 longterm/* 以外的全部，longterm 只負責 longterm/*），被拒就重來（最多 5 次），不會衝突，也不會蓋掉別人的更新。
 
 ## 檔案
 
@@ -48,11 +48,7 @@ GitHub 的排程常延遲（實測 2.5～5 小時），偶爾整個漏跑，所�
 | `data/fundamentals/tw_revenue.csv` | 個股月營收：month,code,revenue（營收所屬月份 YYYY-MM、元；每次重抓兩年合併） | FinMind TaiwanStockMonthRevenue（`stocks.py`，2026-11-07 起） |
 | `data/holdings/<代號>.json` | **2026-11-06 停用，保留到停用前**（投信網站寫明不得轉載，持股改放私人 repo，見下方「注意」）。主動式 ETF（00981A、00411A）最新持股：資料日、每單位淨值、全部持股與權重、期貨與現金、前十大，以及與前一資料日比較（前十大新進／退出、權重變動 ≥1 個百分點、新增／出清）。00411A 持有美股，資料日通常晚一天 | 統一投信 ezmoney / 淨值與 nav_history 核對、權重加總與股票市值核對 |
 | `data/holdings/<代號>_history.csv` | 每日持股：date,code,name,shares,weight（逐日累積；2026-11-06 停用，同上） | 同上 |
-| `data/news/headlines.json` | 新聞標題（最近 72 小時），格式見下方「新聞標題格式」。約 1.5～2.5 MB（2026-11-24 起已解出原文網址的 Google News 項目 `link` 寫成 `null`，每版比之前小約 20%），讀取時請用程式篩選 | Google News RSS（每個查詢跑兩次：限定白名單網站與不限定；2026-11-03 加半導體供應鏈、Anthropic、OpenAI 查詢，symbols 多 `ANTHROPIC`、`OPENAI`）、中央社官方 RSS（財經、科技、國際、兩岸）、federalreserve.gov RSS（新聞稿、演講）；`news.py`，查詢詞、來源等級與主題詞在 `config.json` 的 `news` |
-| `data/news/topics.json` | 話題統計（每次 news.py 後更新，`topics.py`）：`topics[]`（`topic`、`label`、`count_1d` 最近 24 小時、`count_7d`、`count_30d`、`rise`＝(count_7d/7)÷(count_30d/30)、`sample_ids`）、`rising_topic`、`rising_terms[]`（標題詞近 24 小時相對 30 天日平均上升最多的：`term`、`count_1d`、`count_30d`、`score`、`sample_ids`）、`days_available`（2026-11-01 起累積，不足 30 天時 rise 的分母用已有天數）。固定規則計數，不做預測；`topic_history.json` 是逐日累積的計數 | `headlines.json` 的 topics 與標題 |
-| `data/news/fed.json` | Fed 新聞稿與演講（最近 7 天）：`items[]` 的 `date`（台北日期）、`title`、`link`、`type`（press／speech）、`published_taipei`、`published_utc` | federalreserve.gov RSS |
-| `data/news/nsf.json` | 國安基金官方新聞稿（財政部「國家金融安定基金訊息」列表，最新 10 則）：`items[]` 的 `date`、`title`、`link`；讀不到時保留上一次的檔案（meta `news/nsf` 標 stale）。2026-11-06 加入（news.yml），2027-01-01 起改由 `fetch.yml` 每天抓一次（`nsf.py`，news.yml 不再碰這個檔與 meta `news/nsf`），路徑與格式不變，同時新增中文查詢 `NSF`（國安基金、護盤、救市、限空令） | 財政部 mof.gov.tw（政府資料開放授權條款－第 1 版，出處：財政部）/ 無第二來源 |
-| `data/news/headlines.md` | 精簡版給人看：每個查詢列標題提到它的 T1～T2 新聞（最多 15 則）與 T3～T4 3 則 | 同上 |
+| `data/news/nsf.json` | 國安基金官方新聞稿（財政部「國家金融安定基金訊息」列表，最新 10 則）：`items[]` 的 `date`、`title`、`link`；讀不到時保留上一次的檔案（meta `news/nsf` 標 stale）。2026-11-06 加入（news.yml），2027-01-01 起改由 `fetch.yml` 每天抓一次（`nsf.py`），路徑與格式不變，同時新增中文查詢 `NSF`（國安基金、護盤、救市、限空令） | 財政部 mof.gov.tw（政府資料開放授權條款－第 1 版，出處：財政部）/ 無第二來源 |
 | `data/dividends/tw_etf.json` | ETF 配息（`config.json` 的 `dividend_etfs`：009816、00981A、0050、0056、00878、00919、00735、00679B），近 4 年起逐次累積：`etfs[代號].events[]` 的 `ex_date`（除息交易日）、`pay_date`（發放日，預告表補的事件為 null）、`cash`（每單位現金元）、`year`（民國年度）、`source`、`official_checked`（與證交所預告表核對過）；`ttm_cash`／`ttm_count`（除息日在最近 365 天）、`last`、`next`。009816 目前沒有配息紀錄。**2026-12-11 起 `config.json` 的 `ex_reference_etfs`（009816、00981A）的事件多一個 `reference_price`（除息參考價，元；還沒除息或 FinMind 查不到是 `null`，`last`／`next` 裡的同一個事件也有），其他 ETF 的事件不加這個欄位**；參考價這次查不到就沿用上一次檔案裡同一天的。meta 多 `reference_price_codes`、`reference_price_missing`（已除息但沒有參考價的日期）、`reference_failed_codes`（參考價那次請求失敗的代號，有就標 stale） | FinMind TaiwanStockDividend / 證交所 OpenAPI TWT48U_ALL（除權除息預告表，核對即將除息的日期與金額）/ FinMind TaiwanStockDividendResult（`reference_price`） |
 | `data/dividends/tw_stock.json` | 個股配息（2026-12-11 加，晨報算 2330 扣息後漲跌用）：`config.json` 的 `dividend_stocks`（目前只有 2330），**格式同 `tw_etf.json`（頂層鍵仍叫 `etfs`，內容是個股，另有 `kind: "stock"`）**，`etfs[代號].events[]` 每個事件都有 `reference_price`（除息參考價，元；還沒除息是 `null`）；`cash` 是每股現金（元），四捨五入到小數 4 位（FinMind 的 7.00000137 是股本變動的雜訊，公告是 7 元）。其餘流程、核對、`ttm_cash`／`last`／`next`、失敗沿用上一次都同 `tw_etf.json`。meta 是 `dividends/tw_stock`。例：2330 2026-12-10 除息 7 元、參考價 2112.99。`dividends.py` | 同上 |
 | `data/dividends/us.json` | 美股配息（`config.json` 的 `us` 裡 `role` 是 `buy` 的代號：VOO、GOOGL、NVDA、TSLA、SPCX、AAPL、ANT），近 5 年：`symbols[代號].events[]` 的 `ex_date`（除息日，美東日期）、`cash`（每股美元，稅前，已依拆股調整），依除息日排序；`ttm_cash`／`ttm_count`（除息日在最近 365 天，以美東日期算）、`last`（最近一次已除息的事件，沒有則 null）。沒有配息的代號（TSLA、SPCX、ANT）`events` 是空陣列。Yahoo 沒有發放日也沒有未來的除息日，所以沒有 `pay_date`、`next`（美股入帳日請用除息日＋約 7 天估）。某一檔抓不到就沿用上一次檔案裡那一檔的事件（回應全空但上一次有事件也視為抓不到），全部抓不到才把 `dividends/us` 標成失敗，meta 的 `failed_codes` 列出沿用的代號。`us_dividends.py`，2026-11-18 加 | Yahoo chart API `events=div`（`range=5y`）/ 單一來源 |
@@ -76,27 +72,6 @@ CSV 欄位：`date,volume,open,high,low,close`（無表頭），與排程任務�
 `cross_check_ok=false` 代表主來源與核對來源的收盤差超過 0.5%。美股（us/、macro/TSM）另有 `last_bar_source`（最後一根 K 棒採用的來源）、`last_bar_referee`（是否動用 Nasdaq 官方裁判）、`last_bar_votes`（各來源的值）、`history_mismatch`（保留期間兩家收盤差超過 0.5% 的根數）；只有 MoneyDJ 一票、Yahoo 與 Nasdaq 都還沒有那一天時，先收 MoneyDJ 的值並標 `last_bar_single_source=true`、`cross_check_ok=null`（尚未核對，不是核對失敗），日期記在 `single_source_days`；之後的抓取等 Yahoo 有了再核對（一致就清除標記，不一致照常請 Nasdaq 裁判、必要時改正，結果記在 `rechecked`；超過 10 天仍無法核對就停止追蹤）。有待核對的日子時不算「日線已完整」，後面的排程會再做一次完整抓取。裁判也無法判定時，那一根先不收，`last_bar_unresolved` 記日期、`cross_check_ok=false`。
 
 鉅亨網的美股最後一根 K 棒常停在盤中價（2026-10-16 檢查：ARKX、TSM 到台北中午仍未更新；過去一年 VOO、IAUM、ARK 系列、TSM 各有 5～9 根收盤錯 0.5% 以上，成交量也偏少），所以美股與 00411A 不再以鉅亨網為主。
-
-### 新聞標題格式（data/news/headlines.json）
-
-依 stock-dashboard `docs/NEWS_ROUTINE.md` 第 3.1 節的約定：
-
-- 頂層：`generated_at_taipei`、`window_hours`（72）、`feeds[]`（`name`、`ok`、`count`，失敗時多一個 `error`）、`errors[]`、`items[]`。
-- `items[]`：`id`（新抓到的標題：Google News 連結 SHA-1 的前 16 碼，沒有連結用標題；之後一律沿用上一份檔案裡存的值，所以 `link` 變成 `null` 後 `id` 不變）、`published_utc`、`published_taipei`、`source`、`tier`、`lang`、`title`、`link`（Google News 轉址連結；**已經解出 `url` 的 Google News 項目從 2026-11-24 起是 `null`**，鍵還在，讀取請用 `url || link`）、`symbols`、`topics`。
-- `url`：原文網址（出版商網址）。Tier 1～2、最近 36 小時（`config.json` 的 `news.url_hours`）的項目，把 Google News 轉址解開取得：先讀文章頁拿簽章，再呼叫 Google 的 batchexecute（一次 10 則）；解過的依 `id` 沿用到下一次；每次最多 600 則、240 秒，整批都解不開（多半是被限速）就停、剩下的留到下次。解不開或不在範圍內是 `null`（不會放 Google 網址）；Fed 與中央社的 `link` 本來就是原文，`url` 同 `link`，不動。已經解出 `url` 的 Google News 項目 `link` 寫成 `null`；解不開 `url` 的（`url` 是 `null`）保留 `link`。要判斷是不是 Google News 轉址：`link` 是 Google News 網址，或 `link` 是 `null` 而 `url` 有值。解碼狀況在 `stats.url`（`target` 範圍內則數、`ok` 有網址、`cached` 沿用、`new` 本次解開、`failed`、`left` 留到下次、`stopped`、`notes`），meta 的 `news/headlines` 有 `url_ok`／`url_total`。解不開不算進 `errors`，不影響 `status`。
-- **中央社官方 RSS**（2026-10-27 加入）：Google News 收中央社收得很少（72 小時內只有 2 則），所以另外讀中央社的分類 RSS （`config.json` 的 `news.cna_feeds`，目前是財經 `https://feeds.feedburner.com/rsscna/finance` 與科技 `…/rsscna/technology`；國際 `intworld`、兩岸 `mainland` 2026-11-03 起也開啟）。每個 feed 固定約 20 則、`pubDate` 帶 +0800 時區，連結就是 cna.com.tw 原文，所以 `url` 直接等於 `link`。`source` 是「中央社」、tier 2 rank A、`queries` 是 `cna_finance`／`cna_technology`；symbols 照標題規則對應（台股三檔 ETF、台積電與兩檔主動 ETF 前十大的台股名稱）。和 Google News 收到的同一篇（來源「中央社 CNA」）合併時以官方 RSS 為準（Google 那則的來源列在 `also`）。分類新聞不受「標題無關每個查詢最多 10 則」的上限影響。`feeds[]` 多 `中央社 RSS：finance` 等項，meta 多 `news/cna`（`status` ok／stale（這次失敗、沿用上一次的標題）／fail、`last` 最新一則的時間、`items`、`feeds_ok`）。依中央社 RSS 使用規範（同意個人、非營利組織之非商業用途；需標示出處「中央通訊社」；RSS 只提供標題、前言與連結，不得擅自引用全文；中央社保留隨時要求停止的權利），這裡只存標題與連結，頂層 `attribution` 標示出處。
-- **發布時間可疑**：Google News 重新索引時，會把同一來源的一批舊文標成同一個發布時間（2026-10-26：經濟日報 52 則都是 10/24 17:00，實際是 10/13～10/22）。同一次抓取中（加上上一次輸出留下、還沒改正過的項目，因為同一批舊文下一次可能被標成另一個時間），同一來源有 5 則以上（`news.time_suspect_min`）不同標題的發布時間完全相同，就當成可疑（tier 1 官方不檢查）：沒有原文網址的先解開，再讀原文頁找發布時間（依序 JSON-LD `datePublished`、`article:published_time`、`itemprop=datePublished`、`meta name=date`，最後是網址裡的日期）。找得回來就改正 `published_utc`／`published_taipei`，原本的時間記在 `time_fixed_from`（`published_utc`、`published_taipei`、`by`＝用哪個欄位找回的；其他項目是 `null`），改正後超出 72 小時窗的直接拿掉；找不回來的移出 `items`、放到頂層 `suspect_items`（多 `time_suspect: true`、`suspect_reason`），所以讀 `items` 的程式不會讀到。每次最多 200 則、120 秒（`time_check_max`、`time_check_seconds`），結果依 `id` 存在頂層 `time_check_cache`（保留 14 天，失敗的最多重試 3 次）。統計在 `stats.time_check`（`groups` 哪幾批、`detected`、`fixed`、`changed` 時間真的被改、`fixed_out_of_window`、`removed`、`cached`），meta 的 `news/headlines` 有 `time_suspect_detected`、`time_fixed`、`time_removed`。報紙版只有日期的文章（例如 Taipei Times、聯合的民意論壇標 00:00）也會被偵測，但原文頁確認日期沒錯，時間不變、只多 `time_fixed_from`。
-- `tier`：1 官方（Fed、政府與監管機關、交易所、公司 IR 與新聞稿、PR Newswire 等新聞稿通路）、2 主要媒體、3 第一手發言（公司部落格等）、4 其他。依 RSS 的來源網址對照 `config.json` 的 `news.tiers` 判斷。2026-11-06 起財政部（mof.gov.tw）、行政院（ey.gov.tw）列為 tier 1；2026-11-05 起鉅亨網、MoneyDJ、Yahoo股市（tw.stock.yahoo.com）列為 tier 2（rank B），也加進中文的白名單查詢；00981A 的查詢加暱稱「瑤池金母」（標題比對另含「統一台股增長」）。
-- `symbols`：只看標題——提到查詢的關鍵字（Nvidia → NVDA、台積電 → 2330 與 TSM 等），或兩檔主動 ETF 前十大的台股名稱（台光電 → 2383）。沒有 symbols 的也保留。
-- `topics`：依 `news.topic_rules` 的標題關鍵字（中英文），目前有 fed、tariff、export_controls、china、taiwan、oil、war、cpi、jobs、earnings、antitrust、merger。
-- 同標題或字詞重疊 ≥ 80% 的合併成一則，保留等級最高、最早的那則，其他來源列在 `also`。
-
-和約定不同或多出來的地方：
-
-- `window_hours` 是 72（約定範例寫 36）：第二層自己依時間窗篩選。Fed 的 tier 1 項目一律保留 7 天，不受 72 小時限制。
-- 多出的欄位：頂層 `generated_at_utc`、`status`（ok／partial）、`tiers`（等級說明）、`stats`（依等級、標的、主題的則數）、`sec_8k`（目前「未啟用」）；`items[]` 的 `source_url`、`rank`（tier 2 再分 A 通訊社與一線財經媒體、B 其他主要財經媒體）、`queries`（找到它的查詢）、`title_queries`（標題提到的查詢）、`title_match`（標題有沒有提到查詢關鍵字或成分股；false 是 Google 依內文找到的，每個查詢最多留 10 則）、`also`。
-- tier 3（第一手發言）只能從來源網址判斷（目前是 NVIDIA Blog、NVIDIA Developer 這類），川普 Truth Social、X 不在 RSS 裡，仍要第二層自己查。
-- `meta.json` 的 `news/headlines`：`status`、`last`（＝`generated_at_taipei`）、`items`、`by_tier`、`feeds_ok`、`errors`、`url_ok`、`url_total`；`news/fed`：`status`、`last`（最新一則的日期）、`checked_at_taipei`、`items`。meta 只由 news.yml 更新這兩項；fetch.yml 推送時保留它們（`publish.py`）。
 
 ### 長週期資料（data/longterm/，回測用）
 
@@ -147,7 +122,7 @@ CSV 欄位：`date,volume,open,high,low,close`（無表頭），與排程任務�
 python -m unittest discover -s tests
 ```
 
-用假資料測多數決、單一來源補核對、24 小時品項的收盤截止與週末列、略過判斷、新聞整理、盤中快照、長週期資料的解析與計算（初值寫入、修正不覆蓋初值、重跑不重複寫入、排程略過）、候選 ETF 的類別與排除規則、民國日期與上市滿一年、排名與 window_days、名單變動、成交金額只留 90 天、合併檔表頭與留空、沿用 tw 的日線、抓失敗保留舊檔與 FinMind 節流，不連網；`test_publish.py` 用暫存的 git repo 模擬三個 workflow 同時推送。
+用假資料測多數決、單一來源補核對、24 小時品項的收盤截止與週末列、略過判斷、國安基金新聞稿、盤中快照、長週期資料的解析與計算（初值寫入、修正不覆蓋初值、重跑不重複寫入、排程略過）、候選 ETF 的類別與排除規則、民國日期與上市滿一年、排名與 window_days、名單變動、成交金額只留 90 天、合併檔表頭與留空、沿用 tw 的日線、抓失敗保留舊檔與 FinMind 節流，不連網；`test_publish.py` 用暫存的 git repo 模擬三個 workflow 同時推送。
 
 ## 讀取方式
 

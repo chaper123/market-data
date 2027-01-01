@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # fetch、news、intraday、longterm 四個 workflow 都會推送：publish.py 每次從最新的 main 重新套用
+          # fetch、longterm（intraday 已停用）workflow 都會推送：publish.py 每次從最新的 main 重新套用
           # 自己的檔案與自己負責的 meta 資料集，被拒就重來，不會衝突或蓋掉別人的更新
-          # 2027-01-01 起國安基金新聞稿（data/news/nsf.json、meta 的 news/nsf）改由這裡抓：--paths 明列檔案（--exclude data/news 不擋）、--take 指定 meta
-          python publish.py --message "data $(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')" --paths data data/news/nsf.json --exclude data/news data/tw/intraday.json data/longterm --meta-all --keep news/ longterm/ --take news/nsf
+          # 2027-01-01 起新聞標題停抓（news.yml 移除）；data/news/ 只剩國安基金新聞稿 nsf.json，由這裡抓
+          python publish.py --message "data $(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')" --paths data --exclude data/tw/intraday.json data/longterm --meta-all --keep longterm/

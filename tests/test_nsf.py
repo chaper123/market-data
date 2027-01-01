@@ -14,7 +14,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 import fetch  # noqa: E402
-import news  # noqa: E402
 import nsf  # noqa: E402
 
 URL = "https://www.mof.gov.tw/multiplehtml/383"
@@ -93,54 +92,37 @@ class NsfTest(unittest.TestCase):
         self.assertFalse(os.path.exists(self.path))
 
 
-class OwnershipTest(unittest.TestCase):
-    """fetch.yml 抓、news.yml 不碰：兩邊不會互相蓋掉 nsf.json 與 news/nsf。"""
+class NewsRetiredTest(unittest.TestCase):
+    """2027-01-01 起新聞標題停抓：data/news/ 只剩 nsf.json，由 fetch.yml 的 nsf 步驟產生。"""
 
     def test_step_registered_in_full_fetch(self):
         self.assertIn(nsf.fetch_nsf, fetch.PHASE1_STEPS)
 
-    def test_news_py_no_longer_touches_nsf(self):
-        self.assertFalse(hasattr(news, "nsf") or hasattr(news, "parse_nsf") or hasattr(news, "OUT_NSF"))
+    def test_news_code_and_workflow_removed(self):
+        for name in ("news.py", "topics.py", os.path.join(".github", "workflows", "news.yml")):
+            self.assertFalse(os.path.exists(os.path.join(ROOT, name)), name)
 
-    def test_news_update_meta_leaves_nsf_entry_alone(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            meta_path = os.path.join(tmp, "meta.json")
-            old = {"status": "ok", "source": "財政部 國家金融安定基金訊息", "last": "2026-12-23"}
-            with open(meta_path, "w", encoding="utf-8") as fh:
-                json.dump({"datasets": {"news/nsf": old}, "errors": []}, fh)
-            doc = {"status": "ok", "generated_at_taipei": "2027-01-02 13:20",
-                   "stats": {"total": 0, "by_tier": {}, "url": {"ok": 0, "target": 0},
-                             "time_check": {"detected": 0, "fixed": 0, "removed": 0}},
-                   "feeds": [], "items": [], "errors": []}
-            fed = {"generated_at_taipei": "2027-01-02 13:20", "feeds": [], "items": []}
-            with mock.patch.object(news, "META", meta_path):
-                news.update_meta(doc, fed)
-            with open(meta_path, encoding="utf-8") as fh:
-                ds = json.load(fh)["datasets"]
-            self.assertEqual(ds["news/nsf"], old)
-            self.assertIn("news/headlines", ds)
+    def test_only_nsf_left_in_data_news_and_meta(self):
+        self.assertEqual(os.listdir(os.path.join(ROOT, "data", "news")), ["nsf.json"])
+        with open(os.path.join(ROOT, "data", "meta.json"), encoding="utf-8") as fh:
+            ds = json.load(fh)["datasets"]
+        self.assertEqual([k for k in ds if k.startswith("news/")], ["news/nsf"])
+
+    def test_config_news_only_has_nsf_settings(self):
+        with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as fh:
+            self.assertEqual(sorted(json.load(fh)["news"]), ["nsf_max", "nsf_url"])
 
 
 class WorkflowWiringTest(unittest.TestCase):
-    """workflow 檔的 publish 參數：nsf.json 與 news/nsf 只歸 fetch.yml。"""
+    """fetch.yml 的 publish 參數：data 整個推（含 data/news/nsf.json），meta 用這次的整份，只保留 longterm/。"""
 
-    def read(self, name):
-        with open(os.path.join(ROOT, ".github", "workflows", name), encoding="utf-8") as fh:
-            return [ln.strip() for ln in fh if "publish.py" in ln and not ln.strip().startswith("#")]
-
-    def test_fetch_publishes_nsf_file_and_meta(self):
-        (cmd,) = self.read("fetch.yml")
-        self.assertIn("--paths data data/news/nsf.json", cmd)
-        self.assertIn("--exclude data/news ", cmd)
-        self.assertIn("--meta-all --keep news/ longterm/ --take news/nsf", cmd)
-
-    def test_news_excludes_nsf_file_and_meta(self):
-        (cmd,) = self.read("news.yml")
-        self.assertIn("--exclude data/news/nsf.json", cmd)
-        self.assertNotIn("--meta-own news/ ", cmd + " ")  # 不能再用整個 news/ 前綴
-        for prefix in ("news/headlines", "news/cna", "news/topics", "news/fed"):
-            self.assertIn(prefix, cmd)
-        self.assertNotIn("news/nsf", cmd.split("--meta-own")[1])  # 只看 meta 那段；上面的 --exclude 本來就有 nsf.json
+    def test_fetch_publish_command(self):
+        with open(os.path.join(ROOT, ".github", "workflows", "fetch.yml"), encoding="utf-8") as fh:
+            cmds = [ln.strip() for ln in fh if "publish.py" in ln and not ln.strip().startswith("#")]
+        (cmd,) = cmds
+        self.assertIn("--paths data --exclude data/tw/intraday.json data/longterm --meta-all --keep longterm/", cmd)
+        self.assertNotIn("data/news", cmd)  # nsf.json 跟著 data 一起推、meta 的 news/nsf 用這次的
+        self.assertNotIn("news/", cmd)
 
 
 if __name__ == "__main__":
