@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2027-01-01 18:21",
+ "fetched_at_taipei": "2027-01-01 20:44",
  "tw_bar_is_intraday": false,
  "us_bar_is_intraday": false,
  "note": "TradingView 匿名存取只有日線。*_bar_is_intraday=true 代表該市場當日 K 棒尚未收盤。",
@@ -217,7 +217,7 @@
    "EMA200": 380.0469023416943,
    "SMA200": 378.750425,
    "Ichimoku.BLine": 387.0475,
-   "VWMA": 376.7330635202965,
+   "VWMA": 376.7330641349425,
    "HullMA9": 385.7802592592593,
    "Pivot.M.Classic.R1": 441.10333333333347,
    "Pivot.M.Classic.Middle": 389.6266666666667,
