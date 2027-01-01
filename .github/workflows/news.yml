@@ -1,7 +1,8 @@
 name: news-headlines
 
 # 新聞三層架構的第一層：整理 Google News RSS 與 Fed 新聞稿標題（news.py → data/news/）。
-# 只由 cron-job.org（台北 08:20、11:10，2026-11-06 起加 13:40、16:30、21:00）或手動觸發，不排程。meta.json 只更新 news/*，不影響 fetch.yml 的略過判斷。
+# 只由 cron-job.org（台北 08:20、11:10，2026-11-06 起加 13:40、16:30、21:00）或手動觸發，不排程。meta.json 只更新 news/headlines、cna、topics、fed，不影響 fetch.yml 的略過判斷。
+# 國安基金新聞稿（nsf.json）2027-01-01 起改由 fetch.yml 抓，這裡不碰。
 on:
   workflow_dispatch: {}
 
@@ -32,4 +33,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # fetch、news、intraday、longterm 四個 workflow 都會推送：publish.py 每次從最新的 main 重新套用
           # 自己的檔案與自己負責的 meta 資料集，被拒就重來，不會衝突或蓋掉別人的更新
-          python publish.py --message "news $(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')" --paths data/news --meta-own news/
+          # nsf.json 與 meta 的 news/nsf 2027-01-01 起歸 fetch.yml：這裡排除檔案、meta 只列自己的資料集
+          python publish.py --message "news $(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')" --paths data/news --exclude data/news/nsf.json --meta-own news/headlines news/cna news/topics news/fed

@@ -20,6 +20,7 @@ Phase 1 新資料由各模組產生（只在完整抓取時執行，失敗不影
   twwatch.py               data/tw/<tw_watch 代號>_norm.csv（0056、00878、00919、00735、00679B 日線，FinMind＋證交所／櫃買 OpenAPI）
   candidates.py            data/candidates/（機會頁的候選 ETF：名單、成交金額、每檔日線、收盤合併檔；放在最後，重用 twwatch 抓的 STOCK_DAY_ALL）
   chips.py                 data/chips/（關注代號三大法人、集中市場三大法人金額、融資）
+  nsf.py                   data/news/nsf.json（國安基金新聞稿，財政部；2027-01-01 起由這裡抓，news.yml 不再碰）
   holdings.py              2026-11-06 停用（只在私人 repo 執行，見 DISABLED 與 holdings.py 說明）
 
 用法：python fetch.py [--skip-if-fresh]
@@ -43,6 +44,7 @@ import chips
 import dividends
 import fxbot
 import macro
+import nsf
 import stocks
 import twindex
 import twwatch
@@ -56,7 +58,7 @@ PHASE1_STEPS = (macro.fetch_macro, macro.fetch_cnn, fxbot.fetch_bot_fx,
                 chips.fetch_chips, twindex.fetch_index,
                 dividends.fetch_dividends, dividends.fetch_stock_dividends,
                 us_dividends.fetch_us_dividends, us_dividends.fetch_us_extra_dividends, twwatch.fetch_watch, stocks.fetch_stocks,
-                candidates.fetch_candidates, tx_night.fetch_tx_night)
+                candidates.fetch_candidates, tx_night.fetch_tx_night, nsf.fetch_nsf)
 
 # 停用的資料集：meta 照樣列出（status＝disabled、原因、停用前最後一次的 latest），檔案保留停用前的內容、不再更新
 DISABLED = {
