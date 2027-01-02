@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T01:56:56Z",
- "generated_at_taipei": "2027-01-02 09:56",
+ "generated_at_utc": "2027-01-02T02:53:17Z",
+ "generated_at_taipei": "2027-01-02 10:53",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -419,17 +419,9 @@
    "cross_check_ok": true
   },
   "valuation/earnings": {
-   "status": "ok",
-   "source": "Yahoo quoteSummary calendarEvents",
-   "symbols": 5,
-   "missing": [],
-   "next": {
-    "GOOGL": "2027-02-03",
-    "NVDA": "2027-02-24",
-    "TSLA": "2027-01-27",
-    "SPCX": "2027-02-09",
-    "AAPL": "2027-01-28"
-   }
+   "status": "stale",
+   "error": "https://query1.finance.yahoo.com/v1/test/getcrumb -> HTTP 429",
+   "source": "Yahoo quoteSummary calendarEvents"
   },
   "valuation/VOO": {
    "status": "ok",
@@ -800,7 +792,7 @@
    "last_close": 38366,
    "last_change": -509,
    "last_change_pct": -1.31,
-   "checked_at_taipei": "2027-01-02 09:56",
+   "checked_at_taipei": "2027-01-02 10:53",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
@@ -809,7 +801,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2027-01-02 09:56",
+   "checked_at_taipei": "2027-01-02 10:53",
    "items": 10
   },
   "tw/nav": {
@@ -911,12 +903,14 @@
    "checked_at_taipei": "2026-12-13 00:01"
   }
  },
- "errors": [],
+ "errors": [
+  "Yahoo earnings: https://query1.finance.yahoo.com/v1/test/getcrumb -> HTTP 429"
+ ],
  "us_cutoff_ny": "2027-01-01",
  "tw_cutoff_taipei": "2027-01-01",
  "summary": {
-  "ok": 64,
-  "stale": 0,
+  "ok": 63,
+  "stale": 1,
   "fail": 0
  },
  "cross_check_conflicts": []

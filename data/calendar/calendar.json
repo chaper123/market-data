@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2027-01-02 09:56",
+ "generated_at_taipei": "2027-01-02 10:53",
  "tw_market": {
   "source": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
   "entries": [
@@ -432,42 +432,42 @@
  ],
  "earnings": {
   "source": "Yahoo quoteSummary（經 data/valuation/us.json）",
-  "fetched_at_taipei": "2027-01-02 09:56",
+  "fetched_at_taipei": "2027-01-02 10:53",
   "symbols": {
    "GOOGL": {
     "dates": [
      "2027-02-03"
     ],
     "is_estimate": true,
-    "stale": false
+    "stale": true
    },
    "NVDA": {
     "dates": [
      "2027-02-24"
     ],
     "is_estimate": true,
-    "stale": false
+    "stale": true
    },
    "TSLA": {
     "dates": [
      "2027-01-27"
     ],
     "is_estimate": true,
-    "stale": false
+    "stale": true
    },
    "SPCX": {
     "dates": [
      "2027-02-09"
     ],
     "is_estimate": true,
-    "stale": false
+    "stale": true
    },
    "AAPL": {
     "dates": [
      "2027-01-28"
     ],
     "is_estimate": true,
-    "stale": false
+    "stale": true
    }
   }
  },

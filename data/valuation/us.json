@@ -1,5 +1,5 @@
 {
- "fetched_at_taipei": "2027-01-02 09:56",
+ "fetched_at_taipei": "2027-01-02 10:53",
  "week_limit_pct": 20,
  "symbols": {
   "VOO": {
@@ -38,7 +38,8 @@
    "earnings_dates": [
     "2027-02-03"
    ],
-   "is_estimate": true
+   "is_estimate": true,
+   "earnings_stale": true
   },
   "NVDA": {
    "kind": "stock",
@@ -59,7 +60,8 @@
    "earnings_dates": [
     "2027-02-24"
    ],
-   "is_estimate": true
+   "is_estimate": true,
+   "earnings_stale": true
   },
   "TSLA": {
    "kind": "stock",
@@ -80,7 +82,8 @@
    "earnings_dates": [
     "2027-01-27"
    ],
-   "is_estimate": true
+   "is_estimate": true,
+   "earnings_stale": true
   },
   "SPCX": {
    "kind": "stock",
@@ -101,7 +104,8 @@
    "earnings_dates": [
     "2027-02-09"
    ],
-   "is_estimate": true
+   "is_estimate": true,
+   "earnings_stale": true
   },
   "AAPL": {
    "kind": "stock",
@@ -122,7 +126,8 @@
    "earnings_dates": [
     "2027-01-28"
    ],
-   "is_estimate": true
+   "is_estimate": true,
+   "earnings_stale": true
   }
  }
 }
