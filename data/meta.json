@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T07:04:15Z",
- "generated_at_taipei": "2027-01-02 15:04",
+ "generated_at_utc": "2027-01-02T08:29:29Z",
+ "generated_at_taipei": "2027-01-02 16:29",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -800,7 +800,7 @@
    "last_close": 38366,
    "last_change": -509,
    "last_change_pct": -1.31,
-   "checked_at_taipei": "2027-01-02 15:04",
+   "checked_at_taipei": "2027-01-02 16:29",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
@@ -809,7 +809,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2027-01-02 15:04",
+   "checked_at_taipei": "2027-01-02 16:29",
    "items": 10
   },
   "tw/nav": {
