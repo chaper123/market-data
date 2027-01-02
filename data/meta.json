@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2027-01-02T03:55:38Z",
- "generated_at_taipei": "2027-01-02 11:55",
+ "generated_at_utc": "2027-01-02T07:04:15Z",
+ "generated_at_taipei": "2027-01-02 15:04",
  "datasets": {
   "us/VOO": {
    "status": "ok",
@@ -334,7 +334,7 @@
    "last_close": 107.44000244140625,
    "prev_close": 107.0,
    "name": "美元指數",
-   "cutoff": "2026-12-31",
+   "cutoff": "2027-01-01",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "2026-12-31 收盤 107.44000244140625 vs cnyes 107.44（差 +0.00%）",
    "cross_check_ok": true
@@ -348,7 +348,7 @@
    "last_close": 3596.699951171875,
    "prev_close": 3533.60009765625,
    "name": "COMEX 黃金期貨（近月）",
-   "cutoff": "2026-12-31",
+   "cutoff": "2027-01-01",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
@@ -361,7 +361,7 @@
    "last_close": 80.87000274658203,
    "prev_close": 76.36000061035156,
    "name": "WTI 原油期貨（近月）",
-   "cutoff": "2026-12-31",
+   "cutoff": "2027-01-01",
    "cutoff_rule": "24h-v1：美東 17:10～18:00 收當天，其餘只收到前一天；不收週末",
    "cross_check": "無第二來源，未核對"
   },
@@ -800,7 +800,7 @@
    "last_close": 38366,
    "last_change": -509,
    "last_change_pct": -1.31,
-   "checked_at_taipei": "2027-01-02 11:55",
+   "checked_at_taipei": "2027-01-02 15:04",
    "cross_check": "夜盤收盤減漲跌＝前一個日盤同合約結算價，全部一致",
    "cross_check_ok": true,
    "warnings": []
@@ -809,7 +809,7 @@
    "status": "ok",
    "source": "財政部 國家金融安定基金訊息",
    "last": "2026-12-23",
-   "checked_at_taipei": "2027-01-02 11:55",
+   "checked_at_taipei": "2027-01-02 15:04",
    "items": 10
   },
   "tw/nav": {
@@ -913,7 +913,7 @@
  },
  "errors": [],
  "us_cutoff_ny": "2027-01-01",
- "tw_cutoff_taipei": "2027-01-01",
+ "tw_cutoff_taipei": "2027-01-02",
  "summary": {
   "ok": 64,
   "stale": 0,
